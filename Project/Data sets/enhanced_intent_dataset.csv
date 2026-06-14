@@ -1,0 +1,67 @@
+text,intent
+hello,greeting
+hi,greeting
+hey,greeting
+good morning,greeting
+good evening,greeting
+hello there,greeting
+hi support,greeting
+hey bot,greeting
+greetings,greeting
+good afternoon,greeting
+
+how are you,small_talk
+what's up,small_talk
+how is it going,small_talk
+are you real,small_talk
+who are you,small_talk
+what can you do,small_talk
+tell me about yourself,small_talk
+are you a human,small_talk
+how do you work,small_talk
+what is your purpose,small_talk
+
+track order,track_order
+track my order,track_order
+where is my order,track_order
+check my order status,track_order
+order status,track_order
+track 1001,track_order
+check order 1002,track_order
+order 1003 status,track_order
+i want to track my package,track_order
+follow my order,track_order
+
+show me laptops,product_search
+i want a backpack,product_search
+search bluetooth speaker,product_search
+find gaming laptop,product_search
+show electronics products,product_search
+i need headphones,product_search
+show available bags,product_search
+find me a speaker,product_search
+search for shoes,product_search
+show mobile phones,product_search
+
+thank you,thanks
+thanks,thanks
+thanks a lot,thanks
+appreciate it,thanks
+great thanks,thanks
+much appreciated,thanks
+thanks for the help,thanks
+
+bye,goodbye
+goodbye,goodbye
+see you,goodbye
+talk later,goodbye
+have a nice day,goodbye
+see you soon,goodbye
+
+i need help,help
+can you help me,help
+help me with order,help
+support needed,help
+assist me,help
+i require assistance,help
+i need support,help

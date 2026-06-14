@@ -1,0 +1,301 @@
+query,intent
+hi,greeting
+hello,greeting
+hey,greeting
+good morning,greeting
+good evening,greeting
+hii,greeting
+helo,greeting
+hey there,greeting
+hi there,greeting
+hello there,greeting
+good afternoon,greeting
+morning,greeting
+evening,greeting
+hey buddy,greeting
+hi bro,greeting
+hello bot,greeting
+hey assistant,greeting
+good day,greeting
+yo,greeting
+what's up,greeting
+show my orders,show_orders
+my orders,show_orders
+list my orders,show_orders
+order history,show_orders
+display my orders,show_orders
+what have i ordered,show_orders
+show all my purchases,show_orders
+list all orders,show_orders
+see my orders,show_orders
+get my orders,show_orders
+show previous orders,show_orders
+view orders,show_orders
+show order list,show_orders
+display order history,show_orders
+check my orders,show_orders
+see purchase history,show_orders
+list purchases,show_orders
+show bought items,show_orders
+my purchase history,show_orders
+orders list,show_orders
+track my order,track_order
+where is my order,track_order
+order status,track_order
+track order O12345,track_order
+check delivery status,track_order
+when will my order arrive,track_order
+track shipment,track_order
+track my package,track_order
+delivery status,track_order
+check order progress,track_order
+order tracking,track_order
+track my delivery,track_order
+where is my package,track_order
+check tracking status,track_order
+track order now,track_order
+delivery tracking,track_order
+status of my order,track_order
+track shipment status,track_order
+check order delivery,track_order
+track parcel,track_order
+cancel my order,cancel_order
+i want to cancel order,cancel_order
+stop my order,cancel_order
+cancel order O12345,cancel_order
+please cancel my order,cancel_order
+cancel this purchase,cancel_order
+i need to cancel,cancel_order
+cancel order now,cancel_order
+abort my order,cancel_order
+cancel shipment,cancel_order
+stop delivery,cancel_order
+cancel item,cancel_order
+cancel purchase,cancel_order
+i don't want this order,cancel_order
+terminate my order,cancel_order
+cancel my purchase,cancel_order
+stop this order,cancel_order
+cancel request,cancel_order
+remove my order,cancel_order
+cancel delivery,cancel_order
+refund my order,refund
+i want refund,refund
+give my money back,refund
+request refund,refund
+refund for my purchase,refund
+i need a refund,refund
+money back please,refund
+refund request,refund
+return money,refund
+refund amount,refund
+process refund,refund
+refund this order,refund
+initiate refund,refund
+refund payment,refund
+get refund,refund
+refund my money,refund
+request money back,refund
+refund transaction,refund
+refund item cost,refund
+refund purchase,refund
+return this product,return
+i want to return item,return
+send back product,return
+return my order,return
+initiate return,return
+return purchase,return
+i need to return,return
+return item now,return
+send item back,return
+return request,return
+return my product,return
+product return,return
+return this item,return
+i want to send back,return
+start return process,return
+return order now,return
+return damaged product,return
+return unwanted item,return
+return bought product,return
+return shipment,return
+i need a car,product_search
+i want a toy,product_search
+looking for a laptop,product_search
+show me bikes,product_search
+find shoes,product_search
+suggest phones,product_search
+search for headphones,product_search
+show available products,product_search
+find a mobile phone,product_search
+i want to see products,product_search
+show laptops,product_search
+search mobiles,product_search
+find cars,product_search
+show toys,product_search
+i need a phone,product_search
+looking for shoes,product_search
+find gadgets,product_search
+suggest laptops,product_search
+search items,product_search
+browse products,product_search
+show electronics,product_search
+find accessories,product_search
+search gadgets,product_search
+i need headphones,product_search
+show items,product_search
+find smart devices,product_search
+suggest electronics,product_search
+show products,product_search
+find toys,product_search
+browse items,product_search
+search car,product_search
+show bikes,product_search
+find laptops,product_search
+i need electronics,product_search
+looking for gadgets,product_search
+search for phone,product_search
+show mobiles,product_search
+find computers,product_search
+browse gadgets,product_search
+suggest items,product_search
+show details of product 1,product_details
+product details,product_details
+tell me about this product,product_details
+more info about item,product_details
+details of product,product_details
+describe product,product_details
+give product info,product_details
+product information,product_details
+tell details,product_details
+info about item,product_details
+show item details,product_details
+describe item,product_details
+details please,product_details
+product description,product_details
+item description,product_details
+explain product,product_details
+show description,product_details
+info please,product_details
+details about item,product_details
+tell more,product_details
+price of product 1,product_price
+what is the price,product_price
+tell me price,product_price
+how much does it cost,product_price
+price details,product_price
+cost of item,product_price
+product price,product_price
+show price,product_price
+price info,product_price
+tell cost,product_price
+how much is this,product_price
+item price,product_price
+show cost,product_price
+price please,product_price
+what's the cost,product_price
+price of item,product_price
+cost details,product_price
+product cost,product_price
+tell price,product_price
+price info please,product_price
+buy this product,product_buy
+i want to buy,product_buy
+purchase item,product_buy
+order this product,product_buy
+buy item,product_buy
+i want to purchase,product_buy
+place order,product_buy
+buy now,product_buy
+order item,product_buy
+purchase now,product_buy
+buy this,product_buy
+get this item,product_buy
+i need to buy,product_buy
+buy product,product_buy
+order now,product_buy
+purchase product,product_buy
+buy goods,product_buy
+place purchase,product_buy
+buy something,product_buy
+order goods,product_buy
+compare product 1 and 2,product_compare
+compare items,product_compare
+difference between products,product_compare
+which is better,product_compare
+compare these two,product_compare
+compare phones,product_compare
+compare laptops,product_compare
+product comparison,product_compare
+compare gadgets,product_compare
+difference between items,product_compare
+compare models,product_compare
+which one is best,product_compare
+compare features,product_compare
+compare prices,product_compare
+compare specs,product_compare
+compare products,product_compare
+product vs product,product_compare
+compare choices,product_compare
+compare options,product_compare
+compare items now,product_compare
+help me,help
+what can you do,help
+how does this work,help
+assist me,help
+i need help,help
+can you help me,help
+support needed,help
+guide me,help
+help required,help
+need assistance,help
+help please,help
+assist now,help
+give help,help
+help me out,help
+i want help,help
+provide assistance,help
+help support,help
+guide me please,help
+assist please,help
+need support,help
+thanks,thanks
+thank you,thanks
+thanks a lot,thanks
+appreciate it,thanks
+many thanks,thanks
+thanks buddy,thanks
+thanks bro,thanks
+thank you so much,thanks
+thanks a ton,thanks
+appreciate your help,thanks
+thanks again,thanks
+thank you very much,thanks
+thanks a bunch,thanks
+thanks dear,thanks
+thank you buddy,thanks
+thanks mate,thanks
+thank you assistant,thanks
+thanks for help,thanks
+appreciate support,thanks
+thanks for assistance,thanks
+bye,goodbye
+goodbye,goodbye
+see you,goodbye
+talk later,goodbye
+bye bye,goodbye
+see you later,goodbye
+catch you later,goodbye
+good night,goodbye
+take care,goodbye
+bye for now,goodbye
+see ya,goodbye
+later,goodbye
+goodbye friend,goodbye
+bye friend,goodbye
+have a good day,goodbye
+see you soon,goodbye
+bye assistant,goodbye
+goodbye buddy,goodbye
+farewell,goodbye
+exit,goodbye

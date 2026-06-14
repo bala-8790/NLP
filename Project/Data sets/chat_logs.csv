@@ -1,0 +1,256 @@
+conversation_id,user_id,message,reply,timestamp
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,hello,Hello 👋 How can I assist you today?,23-04-2026 14:28
+1853f360-a1ff-4984-a1e1-75454969115a,U02,show my orders,"📦 Your Orders:
+
+O00043624 | Product P000864 | Qty: 123
+O00043626 | Product P001185 | Qty: 15
+O00043629 | Product P000019 | Qty: 55
+O00043627 | Product P001693 | Qty: 151
+O00043629 | Product P001683 | Qty: 21
+O00043630 | Product P001400 | Qty: 9
+O00043631 | Product P001683 | Qty: 21
+O00043632 | Product P000614 | Qty: 12
+O00043634 | Product P000614 | Qty: 12
+",23-04-2026 14:28
+1853f360-a1ff-4984-a1e1-75454969115a,U02,track orders,Do you know the Order ID you want to track? (yes/no),23-04-2026 14:28
+1853f360-a1ff-4984-a1e1-75454969115a,U02,no,"📦 Recent Orders:
+
+1. O00043629 | Product P001683
+2. O00043630 | Product P001400
+3. O00043631 | Product P001683
+4. O00043632 | Product P000614
+5. O00043634 | Product P000614
+
+👉 Reply like: track 1",23-04-2026 14:28
+1853f360-a1ff-4984-a1e1-75454969115a,U02,track 3,"
+📦 Order ID: O00043631
+Status: Processing
+Expected delivery in 3-5 days 🚚",23-04-2026 14:28
+40ffc5c9-22e8-4b11-a86f-c87350bdb05d,U02,show a cars,"Here are some products you might like:
+
+1. NeoTech Car (Brand: NeoTech) – ₹19.55 ⭐4.17
+2. Solace Show (Brand: Solace) – ₹874.11 ⭐3.87
+3. NeoTech Camera (Brand: NeoTech) – ₹74.61 ⭐3.79
+4. Acme Live (Brand: Acme) – ₹225.87 ⭐3.04
+5. NeoTech Reveal (Brand: NeoTech) – ₹229.68 ⭐2.97
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+",23-04-2026 14:35
+40ffc5c9-22e8-4b11-a86f-c87350bdb05d,U02,info 3,"
+📦 Product Details
+
+Name: NeoTech Camera
+Brand: NeoTech
+Category: Automotive
+Price: ₹74.61
+Rating: ⭐3.79
+",23-04-2026 14:36
+40ffc5c9-22e8-4b11-a86f-c87350bdb05d,U02,statistics 5,"📦 Your Orders:
+
+O00043624 | Product P000864 | Qty: 123
+O00043626 | Product P001185 | Qty: 15
+O00043629 | Product P000019 | Qty: 55
+O00043627 | Product P001693 | Qty: 151
+O00043629 | Product P001683 | Qty: 21
+O00043630 | Product P001400 | Qty: 9
+O00043631 | Product P001683 | Qty: 21
+O00043632 | Product P000614 | Qty: 12
+O00043634 | Product P000614 | Qty: 12
+",23-04-2026 14:36
+40ffc5c9-22e8-4b11-a86f-c87350bdb05d,U02,statistics 1,"
+📦 Product Details
+
+Name: NeoTech Car
+Brand: NeoTech
+Category: Home & Kitchen
+Price: ₹19.55
+Rating: ⭐4.17
+",23-04-2026 14:36
+08365efc-6b9e-4d75-a6f9-dc62c8b99da6,U05,show my orders,"📦 Your Orders:
+
+O00043529 | Product P000349 | Qty: 1
+O00043530 | Product P001103 | Qty: 1
+O00043531 | Product P000052 | Qty: 1
+O00043532 | Product P001100 | Qty: 1
+O00043533 | Product P000516 | Qty: 1
+O00043534 | Product P000098 | Qty: 1
+O00043535 | Product P000002 | Qty: 1
+O00043536 | Product P000002 | Qty: 1
+O00043537 | Product P000002 | Qty: 1
+O00043538 | Product P001242 | Qty: 1
+O00043539 | Product P001242 | Qty: 1
+O00043540 | Product P001242 | Qty: 1
+O00043541 | Product P001242 | Qty: 1
+O00043542 | Product P001242 | Qty: 1
+O00043621 | Product P000728 | Qty: 15
+O00043622 | Product P000283 | Qty: 12
+O00043633 | Product P000574 | Qty: 5
+O00043635 | Product P000283 | Qty: 12
+",2026-04-23 14:41:41
+08365efc-6b9e-4d75-a6f9-dc62c8b99da6,U05,repeat last one,"📦 Recent Orders:
+
+1. O00043542 | Product P001242
+2. O00043621 | Product P000728
+3. O00043622 | Product P000283
+4. O00043633 | Product P000574
+5. O00043635 | Product P000283
+
+👉 Reply like: repeat 1",2026-04-23 14:41:49
+08365efc-6b9e-4d75-a6f9-dc62c8b99da6,U05,repeat 5,"🔁 Reorder successful
+New Order ID: O00043633",2026-04-23 14:41:56
+08365efc-6b9e-4d75-a6f9-dc62c8b99da6,U05,track,Do you know the Order ID you want to track? (yes/no),2026-04-23 14:42:00
+08365efc-6b9e-4d75-a6f9-dc62c8b99da6,U05,no,"📦 Recent Orders:
+
+1. O00043621 | Product P000728
+2. O00043622 | Product P000283
+3. O00043633 | Product P000574
+4. O00043635 | Product P000283
+5. O00043633 | Product P000283
+
+👉 Reply like: track 1",2026-04-23 14:42:04
+08365efc-6b9e-4d75-a6f9-dc62c8b99da6,U05,track 2,"
+📦 Order ID: O00043622
+Status: Processing
+Expected delivery in 3-5 days 🚚",2026-04-23 14:42:07
+87486aa5-bb5a-4d16-a60b-2777c92c920d,U05,hi,Hello 👋 How can I assist you today?,2026-04-23 14:42:19
+87486aa5-bb5a-4d16-a60b-2777c92c920d,U05,how are you,Hello 👋 How can I assist you today?,2026-04-23 14:42:23
+87486aa5-bb5a-4d16-a60b-2777c92c920d,U05,hey buddy,Hello 👋 How can I assist you today?,2026-04-23 14:42:27
+87486aa5-bb5a-4d16-a60b-2777c92c920d,U05,can you show me the cars,"Here are some products you might like:
+
+1. GreenLeaf Different (Brand: GreenLeaf) – ₹140.52 ⭐4.33
+2. NeoTech Car (Brand: NeoTech) – ₹19.55 ⭐4.17
+3. Solace Show (Brand: Solace) – ₹874.11 ⭐3.87
+4. Solace Car (Brand: Solace) – ₹135.38 ⭐3.3
+5. NeoTech Reveal (Brand: NeoTech) – ₹229.68 ⭐2.97
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+",2026-04-23 14:42:41
+5fd00a26-350d-4091-9a35-c5519e3de559,U03,hi,Hello 👋 How can I assist you today?,2026-04-23 14:43:12
+5fd00a26-350d-4091-9a35-c5519e3de559,U03,jahkjvhlavhlakhlkvhLSKSLKVHLA,"🤖 I understand you want to fallback, but I'm still learning how to do that!",2026-04-23 14:43:15
+42c5d5f4-ff87-44b4-891b-fd5920618d2d,U04,hello,Hello 👋 How can I assist you today?,2026-04-24 15:48:41
+42c5d5f4-ff87-44b4-891b-fd5920618d2d,U04,repeat last order,You have no previous orders to repeat.,2026-04-24 15:48:49
+42c5d5f4-ff87-44b4-891b-fd5920618d2d,U04,show my orders,You have no orders yet.,2026-04-24 15:49:27
+42c5d5f4-ff87-44b4-891b-fd5920618d2d,U04,buy a laptop,"Here are some products you might like:
+
+1. Acme Computer (Brand: Acme) – ₹401.3 ⭐4.38
+2. Nimbus Computer (Brand: Nimbus) – ₹63.31 ⭐3.94
+3. Everest Budget (Brand: Everest) – ₹1217.83 ⭐3.3
+4. GreenLeaf Computer (Brand: GreenLeaf) – ₹8.2 ⭐3.02
+5. Astra Computer (Brand: Astra) – ₹121.03 ⭐2.74
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+",2026-04-24 15:49:36
+42c5d5f4-ff87-44b4-891b-fd5920618d2d,U04,buy 3,How many units of 'Everest Budget' would you like to order?,2026-04-24 15:50:15
+42c5d5f4-ff87-44b4-891b-fd5920618d2d,U04,45,"✅ **Order Successful!**
+Order ID: O00043634
+Product: Everest Budget
+Quantity: 45
+
+Thank you for shopping! 🛍️",2026-04-24 15:50:30
+42c5d5f4-ff87-44b4-891b-fd5920618d2d,U04,repeat last order,"📦 Recent Orders:
+
+1. O00043634 | Product P001872
+
+👉 Reply like: repeat 1",2026-04-24 15:51:01
+42c5d5f4-ff87-44b4-891b-fd5920618d2d,U04,repeat 1,"🔁 Reorder successful
+New Order ID: O00043635",2026-04-24 15:51:17
+2e44a8bd-2d55-43eb-9b09-df2b6051cfe5,U16,hlo,"🤖 I understand you want to fallback, but I'm still learning how to do that!
+
+📞 Escalated to human support.
+Ticket ID: ESC-7365A6C8",2026-04-25 00:31:17
+2e44a8bd-2d55-43eb-9b09-df2b6051cfe5,U16,value of 2+3,"🤖 I understand you want to product price, but I'm still learning how to do that!
+
+📞 Escalated to human support.
+Ticket ID: ESC-BBC5226C",2026-04-25 00:31:28
+2e44a8bd-2d55-43eb-9b09-df2b6051cfe5,U16,hi,Hello 👋 How can I assist you today?,2026-04-25 00:32:07
+2e44a8bd-2d55-43eb-9b09-df2b6051cfe5,U16,i want know about my orders,You have no orders yet.,2026-04-25 00:32:30
+c3f1327c-877d-476c-aa8a-fe245e0c2a88,U01,show my orders,You have no orders yet.,2026-04-25 07:59:41
+c3f1327c-877d-476c-aa8a-fe245e0c2a88,U01,suggest some laptops,You haven't ordered anything yet! Here are some of our top products instead.,2026-04-25 07:59:55
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,can you list out my orders,"📦 Your Orders:
+
+O00043624 | Product P000864 | Qty: 123
+O00043626 | Product P001185 | Qty: 15
+O00043629 | Product P000019 | Qty: 55
+O00043627 | Product P001693 | Qty: 151
+O00043629 | Product P001683 | Qty: 21
+O00043630 | Product P001400 | Qty: 9
+O00043631 | Product P001683 | Qty: 21
+O00043632 | Product P000614 | Qty: 12
+O00043634 | Product P000614 | Qty: 12
+",2026-04-25 08:03:06
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,repeat my last order,"📦 Recent Orders:
+
+1. O00043629 | Product P001683
+2. O00043630 | Product P001400
+3. O00043631 | Product P001683
+4. O00043632 | Product P000614
+5. O00043634 | Product P000614
+
+👉 Reply like: repeat 1",2026-04-25 08:05:05
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,repat 4,"🔁 Reorder successful
+New Order ID: O00043636",2026-04-25 08:05:12
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,track my order,Do you know the Order ID you want to track? (yes/no),2026-04-25 08:06:10
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,yes,Please provide your Order ID,2026-04-25 08:06:21
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,O00043629,"
+📦 Order ID: O00043629
+Status: Processing
+Expected delivery in 3-5 days 🚚",2026-04-25 08:06:40
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,cancel my last order,Do you know the Order ID you want to cancel? (yes/no),2026-04-25 08:07:08
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,no,"📦 Recent Orders:
+
+1. O00043630 | Product P001400
+2. O00043631 | Product P001683
+3. O00043632 | Product P000614
+4. O00043634 | Product P000614
+5. O00043636 | Product P000614
+
+👉 Reply like: cancel 1",2026-04-25 08:07:12
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,cancel 5,Please provide reason for cancellation,2026-04-25 08:07:26
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,not good product,"❌ Cancelled orders: O00043636
+Reason: not good product",2026-04-25 08:08:37
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,show me products on laptops,"Here are some products you might like:
+
+1. Nimbus Computer (Brand: Nimbus) – ₹63.31 ⭐3.94
+2. NeoTech Watch (Brand: NeoTech) – ₹77.28 ⭐3.83
+3. NeoTech Bring (Brand: NeoTech) – ₹1206.17 ⭐3.35
+4. GreenLeaf Idea (Brand: GreenLeaf) – ₹279.09 ⭐3.32
+5. Astra Computer (Brand: Astra) – ₹121.03 ⭐2.74
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+",2026-04-25 08:09:58
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,details 3,"
+📦 Product Details
+
+Name: NeoTech Bring
+Brand: NeoTech
+Category: Electronics
+Price: ₹1206.17
+Rating: ⭐3.35
+",2026-04-25 08:14:43
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,what is price of 1,💰 The price of Nimbus Computer is ₹63.31.,2026-04-25 08:15:05
+929bfaf4-ea87-4fbf-9b39-98f227a459d7,U02,compare 5 2,"
+📊 Product Comparison
+
+Astra Computer  VS  NeoTech Watch
+-------------------------------------------
+Brand:   Astra | NeoTech
+Price:   ₹121.03 | ₹77.28
+Rating:  ⭐2.74 | ⭐3.83
+Category:Beauty | Books
+",2026-04-25 08:15:30

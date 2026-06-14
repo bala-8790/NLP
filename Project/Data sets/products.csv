@@ -1,0 +1,11 @@
+product_id,name,category,price,stock
+P101,Wireless Headphones,Electronics,1999,50
+P102,Smartphone X,Electronics,15999,30
+P103,Laptop Pro,Electronics,54999,20
+P104,Running Shoes,Fashion,2499,60
+P105,Men T-Shirt,Fashion,799,100
+P106,Backpack,Bags,1299,40
+P107,Smart Watch,Electronics,3999,35
+P108,Bluetooth Speaker,Electronics,1499,70
+P109,Office Chair,Furniture,6999,15
+P110,Water Bottle,Accessories,299,150

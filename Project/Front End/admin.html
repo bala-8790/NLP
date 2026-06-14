@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard Pro</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--bg:#0b1220;--panel:#111827;--card:#1f2937;--text:#f8fafc;--muted:#94a3b8;--accent:#3b82f6;--green:#10b981;--red:#ef4444;--amber:#f59e0b}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:linear-gradient(135deg,#0b1220,#111827);color:var(--text)}
+.layout{display:grid;grid-template-columns:260px 1fr;min-height:100vh}.side{background:#0f172a;padding:24px;border-right:1px solid #243041}.brand{font-size:22px;font-weight:800;margin-bottom:24px}.nav a{display:flex;gap:12px;color:var(--muted);padding:12px 14px;border-radius:12px;text-decoration:none;margin-bottom:8px}.nav a:hover,.nav a.active{background:#172033;color:#fff}.logout{margin-top:24px;width:100%;padding:12px;border:none;border-radius:12px;background:var(--red);color:#fff;font-weight:700}
+.main{padding:24px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px}.search{background:var(--panel);border:1px solid #243041;border-radius:12px;padding:10px 14px;color:#fff;min-width:280px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:20px 0}.card{background:rgba(17,24,39,.9);border:1px solid #243041;border-radius:18px;padding:18px}.stat{font-size:28px;font-weight:800}.muted{color:var(--muted)}.charts{display:grid;grid-template-columns:2fr 1fr;gap:16px}.tables{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}table{width:100%;border-collapse:collapse}th,td{padding:10px;border-bottom:1px solid #243041;text-align:left;font-size:14px}th{color:#cbd5e1}.tag{padding:4px 8px;border-radius:999px;font-size:12px}.ok{background:rgba(16,185,129,.15);color:#10b981}.warn{background:rgba(245,158,11,.15);color:#f59e0b}.bad{background:rgba(239,68,68,.15);color:#ef4444}.toolbar{display:flex;gap:10px;margin:10px 0}.btn{padding:10px 14px;border:none;border-radius:10px;background:var(--accent);color:#fff;font-weight:700}.scroll{max-height:360px;overflow:auto}@media(max-width:1100px){.grid{grid-template-columns:repeat(2,1fr)}.charts,.tables{grid-template-columns:1fr}.layout{grid-template-columns:1fr}.side{display:none}}
+</style>
+</head>
+<body>
+<div class='layout'>
+<aside class='side'>
+<div class='brand'><i class='fa-solid fa-shield-halved'></i> Admin Pro</div>
+<nav class='nav'>
+<a href='#' class='active'><i class='fa-solid fa-chart-line'></i> Dashboard</a>
+<a href='#logs'><i class='fa-solid fa-comments'></i> Chat Logs</a>
+<a href='#esc'><i class='fa-solid fa-triangle-exclamation'></i> Escalations</a>
+</nav>
+<button class='logout' onclick='logout()'>Logout</button>
+</aside>
+<main class='main'>
+<div class='top'>
+<div><h1 style='margin:0'>Admin Dashboard</h1><div class='muted'>Live analytics & moderation</div></div>
+<input id='search' class='search' placeholder='Search user / message...' oninput='filterChats()'>
+</div>
+<div class='grid'>
+<div class='card'><div class='muted'>Total Chats</div><div id='totalChats' class='stat'>0</div></div>
+<div class='card'><div class='muted'>Users</div><div id='totalUsers' class='stat'>0</div></div>
+<div class='card'><div class='muted'>Escalations</div><div id='totalEsc' class='stat'>0</div></div>
+<div class='card'><div class='muted'>Health</div><div class='stat' style='color:#10b981'>ONLINE</div></div>
+</div>
+<div class='charts'>
+<div class='card'><canvas id='replyChart' height='120'></canvas></div>
+<div class='card'><canvas id='userChart' height='120'></canvas></div>
+</div>
+<div class='tables'>
+<div class='card' id='logs'>
+<div class='toolbar'><button class='btn' onclick='loadChats()'>Refresh Chats</button></div>
+<div class='scroll'><table id='chatTable'></table></div>
+</div>
+<div class='card' id='esc'>
+<div class='toolbar'><button class='btn' onclick='loadEscalations()'>Refresh Escalations</button></div>
+<div class='scroll'><table id='escTable'></table></div>
+</div>
+</div>
+</main></div>
+<script>
+if(localStorage.getItem('role')!=='admin'){window.location='login.html'}
+let chats=[];let escalations=[];let replyChart,userChart;
+function logout(){localStorage.clear();window.location='login.html'}
+async function loadChats(){const r=await fetch('http://127.0.0.1:8000/admin/chats');chats=await r.json();renderChats(chats);updateStats();drawCharts()}
+async function loadEscalations(){const r=await fetch('http://127.0.0.1:8000/admin/escalations');escalations=await r.json();renderEsc();updateStats()}
+function renderChats(rows){let h='<tr><th>User</th><th>Message</th><th>Reply</th></tr>';rows.forEach(x=>h+=`<tr><td>${x.user_id}</td><td>${x.message}</td><td>${x.reply}</td></tr>`);document.getElementById('chatTable').innerHTML=h}
+function renderEsc(){let h='<tr><th>User</th><th>Message</th><th>Confidence</th></tr>';escalations.forEach(x=>h+=`<tr><td>${x.user_id}</td><td>${x.message}</td><td><span class="tag warn">${x.confidence}</span></td></tr>`);document.getElementById('escTable').innerHTML=h}
+function updateStats(){document.getElementById('totalChats').textContent=chats.length;document.getElementById('totalUsers').textContent=new Set(chats.map(x=>x.user_id)).size;document.getElementById('totalEsc').textContent=escalations.length}
+function drawCharts(){const counts={}; chats.forEach(x=>counts[x.reply]=(counts[x.reply]||0)+1); const labels=Object.keys(counts).slice(0,8); const vals=labels.map(k=>counts[k]); if(replyChart)replyChart.destroy(); replyChart=new Chart(document.getElementById('replyChart'),{type:'bar',data:{labels,datasets:[{data:vals}]},options:{plugins:{legend:{display:false}}}}); const users={}; chats.forEach(x=>users[x.user_id]=(users[x.user_id]||0)+1); const ul=Object.keys(users).slice(0,6); const uv=ul.map(k=>users[k]); if(userChart)userChart.destroy(); userChart=new Chart(document.getElementById('userChart'),{type:'doughnut',data:{labels:ul,datasets:[{data:uv}]},options:{plugins:{legend:{labels:{color:'#fff'}}}}})}
+function filterChats(){const q=document.getElementById('search').value.toLowerCase();renderChats(chats.filter(x=>String(x.user_id).toLowerCase().includes(q)||String(x.message).toLowerCase().includes(q)||String(x.reply).toLowerCase().includes(q)))}
+window.onload=async()=>{await loadChats();await loadEscalations();setInterval(loadChats,10000)}
+</script>
+</body>
+</html>

@@ -1,0 +1,3218 @@
+query,intent
+tell keyboard cost,product_price
+full product info,product_details
+buy best laptop,buy_products
+reorder recent product,order_again
+repeat same product,order_again
+show sofas please,product_search
+hi how's it,greeting
+order tracking status,track_order
+hey how's your day,greeting
+repeat last purchase,order_again
+show internal product details,product_details
+search bottles now,product_search
+list returned products now,return_orders
+can you compare products,compare_product
+price asap,product_price
+product complete data,product_details
+search headphones,product_search
+suggest good mouse under budget,product_recommendation
+describe full item details,product_details
+order item,buy_products
+hi good morning,greeting
+tablet vs laptop,compare_product
+reorder quickly please,order_again
+search speaker,product_search
+quick product info,product_details
+find smart tv under budget,product_search
+order tablet,buy_products
+item attributes list,product_details
+keyboard under budget,product_search
+ordersinfo,know_orders
+keyboard price,product_price
+features quickly,product_details
+need to buy product,buy_products
+suggest tablet under budget,product_recommendation
+headphone pricing details,product_price
+repeat product right now please,order_again
+tablet for students,product_search
+buy laptop for me,buy_products
+show order list,know_orders
+find cheap laptop asap,product_search
+hi how have you,greeting
+orders,know_orders
+want to buy again,order_again
+tell me product info,product_details
+compare products now,compare_product
+returned items list,return_orders
+compare phone price,product_price
+track my order please,track_order
+buy tv urgently,product_search
+purchase sale items now,buy_products
+recommend urgently,product_recommendation
+keyboard price breakdown,product_price
+returns asap,return_orders
+hey how are you,greeting
+iphone vs samsung,compare_product
+abort req,cancel_order
+display recent orders,know_orders
+stop process,cancel_order
+show returned orders with status,return_orders
+track my order status,track_order
+order again order id asap,order_again
+recommend top monitors now,product_recommendation
+check return order id,return_orders
+buy best headphones under budget,product_search
+buy again my last product please,order_again
+list my returns,return_orders
+track shipment asap,track_order
+order again please,order_again
+which is better between two,compare_product
+can i see my orders,know_orders
+reorder again this item,order_again
+tell me product price,product_price
+buy item urgently now,buy_products
+cancel it,cancel_order
+compare product price,compare_product
+recommend good products,product_recommendation
+view full return details,return_orders
+show orders pls,know_orders
+track shipment,track_order
+cancel process,cancel_order
+view all orders,know_orders
+tablet price range,product_price
+bluetooth speaker cheap,product_search
+cancel my recent order,cancel_order
+order product please now,buy_products
+specs of product,product_details
+compare right now,compare_product
+view return history right now,return_orders
+track my purchase,track_order
+cost right now,product_price
+compare products,compare_product
+display returns by order id,return_orders
+buy same item now,order_again
+can you give full specs,product_details
+display return history urgently,return_orders
+can you check order,track_order
+list order history,know_orders
+suggest trending tv,product_recommendation
+list return orders,return_orders
+hello how you doing,greeting
+show item specs,product_details
+mouse cost breakdown,product_price
+check order progress,track_order
+show return history,return_orders
+budget tablet price,product_price
+display orders asap,know_orders
+show charger asap,product_search
+i want product features,product_details
+want to reorder item,order_again
+check shipment now,track_order
+history,know_orders
+buy popular headphones now,buy_products
+list my purchase history,know_orders
+cost for headphone,product_price
+nike vs adidas shoes,compare_product
+monitor cost range,product_price
+sony vs bose headphones,compare_product
+hey you,greeting
+suggest reliable products,product_recommendation
+explain cost,product_price
+i want to compare products,compare_product
+phone asap,product_search
+suggest based on rating,product_recommendation
+canon vs nikon camera,compare_product
+find product price,product_price
+cancel order right now,cancel_order
+buy selected item again,order_again
+hey how are things,greeting
+recommend cheap monitor,product_recommendation
+show product comparison,compare_product
+keyboard cost comparison,product_price
+buy laptop under 50000,buy_products
+recommend latest cameras,product_recommendation
+show sofas please,product_search
+compare product a and b,compare_product
+tell phone price,product_price
+display recent orders,know_orders
+headphone price now,product_price
+item internal features,product_details
+hi folks,greeting
+show all returned items,return_orders
+cancel it,cancel_order
+buy products,buy_products
+oneplus vs samsung phone,compare_product
+buy keyboard under budget,buy_products
+track my package now,track_order
+open product details,product_details
+tell tablet price,product_price
+list order history,know_orders
+best laptop coding,product_search
+cost details,product_price
+recommend shoes,product_recommendation
+phone under 20k,product_search
+suggest popular headphones,product_recommendation
+orders,know_orders
+double door fridge,product_search
+what is tablet cost,product_price
+buy tv urgently,product_search
+repeat last order,order_again
+display my orders,know_orders
+hi how have you,greeting
+track my item now,track_order
+compareproducts,compare_product
+buy recent order now,order_again
+track package now,track_order
+view last purchases,know_orders
+search affordable watches,product_search
+mouse price comparison,product_price
+buy again for this item,order_again
+hey how are things,greeting
+display complete return list,return_orders
+compare best phones,compare_product
+give deep item info,product_details
+please buy again last product,order_again
+check my orders now,know_orders
+hello how you doing,greeting
+view return history,return_orders
+i want laptop,product_search
+view order list,know_orders
+price quickly,product_price
+search phone below 20000,product_search
+show cost summary,product_price
+compare product asap,compare_product
+track shipment now,track_order
+product detail page,product_details
+best tablet price,product_price
+purchase watch under budget,buy_products
+buy previous order now,order_again
+list my orders now,know_orders
+buy best headphones now,buy_products
+hi good morning,greeting
+show deep item details,product_details
+hi how's everything going,greeting
+suggest items for travel,product_recommendation
+tablet vs laptop,compare_product
+view return history asap,return_orders
+compare,compare_product
+track my order please,track_order
+purchase under price,buy_products
+cancel order request,cancel_order
+android vs ios phone,compare_product
+buy laptop under budget now,buy_products
+show my returned items,return_orders
+hi team,greeting
+track shipment,track_order
+hi good evening,greeting
+cancel it,cancel_order
+show delivery status now,track_order
+list all orders,know_orders
+remove my order,cancel_order
+can you recommend products,product_recommendation
+show pricing details,product_price
+order my previous order again,order_again
+buy monitor for office work,product_search
+track current order,track_order
+reorder item right now please,order_again
+view my returned products,return_orders
+hello how's it,greeting
+suggest something affordable,product_recommendation
+repeat my last item,order_again
+i want my order list,know_orders
+hi how you doing,greeting
+need to repeat order,order_again
+last returned items,return_orders
+i want to repeat order,order_again
+compare cheap products,compare_product
+monitor price please,product_price
+headphone details,product_details
+need my orders now,know_orders
+show technical product details,product_details
+stop my item,cancel_order
+search product price,product_price
+buy last purchase again,order_again
+order items for me,buy_products
+can you check order,track_order
+suggest something,product_recommendation
+item cost now,product_price
+display return history now,return_orders
+suggest popular tablets,product_recommendation
+display my purchase history,know_orders
+item internal specs,product_details
+buy previous product again,order_again
+i want my order list,know_orders
+compare gaming laptops,compare_product
+stop process,cancel_order
+buy comfortable sofa set,product_search
+hello how are you,greeting
+buy product again now,order_again
+show technical item details,product_details
+hi friend,greeting
+show return orders asap,return_orders
+track my package now,track_order
+display my returned items,return_orders
+suggest trending mouse,product_recommendation
+hi how is everything,greeting
+recommend best camera,product_recommendation
+please show product price,product_price
+hi bro,greeting
+which is better product,compare_product
+compare item price,product_price
+fast product specs,product_details
+show last returns,return_orders
+canon vs nikon camera,compare_product
+track current order,track_order
+purchase item with discount,buy_products
+check my order status,track_order
+show deep product details,product_details
+product price,product_price
+search tablet quickly,product_search
+hello greeting,greeting
+cancel order,cancel_order
+tell keyboard price,product_price
+reorder for this item,order_again
+diff,compare_product
+search fridge double door,product_search
+check my return status now,return_orders
+oneplus vs samsung phone,compare_product
+where is order,track_order
+hey good to connect,greeting
+show product overview,product_details
+reorder same item,order_again
+compare both asap,compare_product
+item deep explanation,product_details
+find cheap clothes online,product_search
+list my returned items,return_orders
+order charger,buy_products
+delete now,cancel_order
+compare headphones for gaming,compare_product
+view return status history,return_orders
+give internal product info,product_details
+get my returns,return_orders
+buy tablet for students,product_search
+hi folks,greeting
+cost for mouse,product_price
+display my returns now please,return_orders
+stop req,cancel_order
+monitor details,product_details
+compare budget items,compare_product
+can you buy again,order_again
+buy tablet,product_search
+repeat using order id,order_again
+headphone price range,product_price
+complete product details,product_details
+hello good to see you,greeting
+recommend top cameras now,product_recommendation
+hi how's your day,greeting
+kids toys buy,product_search
+reorder item asap now,order_again
+delete now,cancel_order
+recommend products for gaming,product_recommendation
+display my orders now,know_orders
+package info,track_order
+item cost,product_price
+suggest products for daily use,product_recommendation
+order again this item,order_again
+cancel purchase,cancel_order
+compareproducts,compare_product
+track package,track_order
+show all return orders,return_orders
+hi how have you,greeting
+display full return details,return_orders
+cost for tv,product_price
+show returns now,return_orders
+hey man,greeting
+mouse cost range,product_price
+gaming phone best,product_search
+sony vs bose headphones,compare_product
+suggest best items,product_recommendation
+repeat selected item again,order_again
+i need clothes,product_search
+watch features,product_details
+search phone below 20000,product_search
+show camera price,product_price
+show watches asap,product_search
+repeat item fast now,order_again
+find laptop asap,product_search
+list returns by order id,return_orders
+repeat same item,order_again
+suggest based on budget,product_recommendation
+returns urgently,return_orders
+buy item please now,buy_products
+suggest items for me,product_recommendation
+buy monitor,product_search
+hey there,greeting
+explain product details,product_details
+hi mate,greeting
+recommend reliable options for me,product_recommendation
+hi how have you,greeting
+track purchase,track_order
+good evening,greeting
+buy item now,buy_products
+order update,track_order
+suggest headphone under budget,product_recommendation
+track my order status,track_order
+order previous product,order_again
+what is watch price,product_price
+order monitor under budget now,buy_products
+price breakdown,product_price
+show my return status now,return_orders
+list my orders now,know_orders
+buy again asap,order_again
+previous return items history,return_orders
+can you reorder item,order_again
+list orders asap,know_orders
+track order live,track_order
+item info,product_details
+buy headphones asap,product_search
+reorder using order id,order_again
+product full data,product_details
+mouse price now,product_price
+camera under 30k,product_search
+show recommendations,product_recommendation
+laptop vs phone,compare_product
+specs quickly,product_details
+repeat again quickly now,order_again
+suggest best phone,product_recommendation
+cancel order 12345,cancel_order
+repeat specific item again,order_again
+hello how's it,greeting
+suggest watch,product_recommendation
+track delivery asap,track_order
+remove order,cancel_order
+check delivery status,track_order
+suggest cheap tv,product_recommendation
+display order list,know_orders
+product attributes list,product_details
+track order,track_order
+check my orders,know_orders
+abort now,cancel_order
+buy again quickly now,order_again
+please display my orders,know_orders
+need cost info,product_price
+track order live,track_order
+tell camera price,product_price
+ordersinfo,know_orders
+where is order now,track_order
+i want product info,product_details
+show return orders immediately,return_orders
+describe product details,product_details
+show purchase history,know_orders
+keyboard cost range,product_price
+repeat product again now,order_again
+show price summary,product_price
+please buy product,buy_products
+search best phone for gaming,product_search
+show returns by order id,return_orders
+view my orders now,know_orders
+view return status list,return_orders
+track my purchase,track_order
+display return history immediately,return_orders
+compare items,compare_product
+hey greeting,greeting
+can you show orders,know_orders
+buy for me,buy_products
+track my package now,track_order
+suggest products under 50000,product_recommendation
+reorder now,order_again
+check order,track_order
+cost for keyboard,product_price
+cancel it,cancel_order
+order again,order_again
+track package,track_order
+cheap price laptop,product_price
+view recent orders,know_orders
+show item details,product_details
+compare cheap products,compare_product
+view product details,product_details
+what is camera price,product_price
+show delivery status now,track_order
+product detailed breakdown,product_details
+list last purchases,know_orders
+reorder product fast now,order_again
+i need a mouse,product_search
+show last orders,know_orders
+order best monitor,buy_products
+keyboard under budget,product_search
+show recent return orders,return_orders
+cancel this order,cancel_order
+purchase latest mouse now,buy_products
+show returned items with status,return_orders
+cost urgently,product_price
+display my orders now,know_orders
+search bottle,product_search
+want to order again,order_again
+show returns with order id,return_orders
+orders please,know_orders
+purchase item,buy_products
+best laptop coding,product_search
+remove order,cancel_order
+cost now,product_price
+find best laptop for coding,product_search
+product detailed explanation,product_details
+show watches asap,product_search
+compare phone asap,compare_product
+tablet cost comparison,product_price
+recommend top products now,product_recommendation
+stop my purchase,cancel_order
+track package asap,track_order
+return history urgently,return_orders
+track goods,track_order
+tv features,product_details
+show watches please,product_search
+reorder this item,order_again
+track current order,track_order
+learning books online,product_search
+can you show orders,know_orders
+rate,product_price
+recommend something top rated,product_recommendation
+order sale products now,buy_products
+hey good to connect,greeting
+track info,track_order
+list returns,return_orders
+compare this and that,compare_product
+recommend good watches under budget,product_recommendation
+track order live,track_order
+hey nice to meet you,greeting
+order last purchased item,order_again
+what is mouse price,product_price
+find smart tv under budget,product_search
+track delivery,track_order
+compare reviews of products,compare_product
+where is my order,track_order
+order item fast,buy_products
+cancel request,cancel_order
+buy popular keyboard now,buy_products
+please provide product info,product_details
+hey good to see you,greeting
+buy laptop now please,buy_products
+recent returns,return_orders
+stop order,cancel_order
+hey long time,greeting
+list recent return orders,return_orders
+hi how are you,greeting
+show product full breakdown,product_details
+my returns,return_orders
+compare phone asap,compare_product
+hey how are things,greeting
+reorder my last item please,order_again
+show me my orders,know_orders
+compare items quickly,compare_product
+cancel order id now,cancel_order
+productcompare,compare_product
+list all returns,return_orders
+purchase item urgently now,buy_products
+buy again recent product please,order_again
+recommend high rated products,product_recommendation
+affordable watch online,product_search
+track my item now,track_order
+compare both asap,compare_product
+delete order,cancel_order
+product configuration details,product_details
+help me buy product,buy_products
+abort my purchase,cancel_order
+track package now,track_order
+compare product a and b,compare_product
+my orders,know_orders
+quick product details,product_details
+monitor price range,product_price
+mypurchases,know_orders
+recommend trending keyboards,product_recommendation
+buy cheap tv now,buy_products
+show laptops asap,product_search
+buy item quickly now,buy_products
+display product full description,product_details
+track order info now,track_order
+display cost info,product_price
+view recent orders,know_orders
+track my item now,track_order
+can you show product features,product_details
+cost breakdown,product_price
+view all orders,know_orders
+get returns,return_orders
+full cost details,product_price
+suggest right now,product_recommendation
+price for tv,product_price
+hi help,greeting
+bluetooth speaker cheap,product_search
+recommend products under 50000,product_recommendation
+purchase item right now please,buy_products
+show orders immediately,know_orders
+order tracking,track_order
+repeat previous order please,order_again
+view returns,return_orders
+item attribute details,product_details
+recommend keyboard under budget,product_recommendation
+what is difference between products,compare_product
+hi man,greeting
+display returned items with status,return_orders
+mouse price breakdown,product_price
+buy headphones now please,buy_products
+display return items history,return_orders
+laptop under 50k,product_search
+buy sale products now,buy_products
+show phone price,product_price
+camera under 30k,product_search
+cancel process,cancel_order
+price right now,product_price
+track my delivery,track_order
+compare budget items,compare_product
+tablet pricing details,product_price
+purchase phone under budget now,buy_products
+show orders pls,know_orders
+show returns,return_orders
+show my orders now,know_orders
+all features about product,product_details
+hi help,greeting
+display recent orders,know_orders
+cancel req,cancel_order
+compare camera under budget,compare_product
+item full breakdown,product_details
+search speakers now,product_search
+dell vs hp laptop,compare_product
+track purchase,track_order
+abort my order now,cancel_order
+hey you,greeting
+show monitors please,product_search
+track item,track_order
+search camera under budget,product_search
+show my orders asap,know_orders
+productcompare,compare_product
+repeat recent purchase,order_again
+view my orders,know_orders
+fetch my returns,return_orders
+recommend top laptops now,product_recommendation
+list returns now,return_orders
+what are product features,product_details
+price now,product_price
+buy best laptop now,buy_products
+what is this product,product_details
+view my returns,return_orders
+order same item now,order_again
+delete my order now,cancel_order
+compare tv price,product_price
+order monitor now please,buy_products
+recommend popular products now,product_recommendation
+return orders right now,return_orders
+where is order,track_order
+buy shoes under 3000,product_search
+diff,compare_product
+order last purchase again,order_again
+recommend products under 20000,product_recommendation
+hey long time,greeting
+buy product with discount,buy_products
+hi good morning,greeting
+reorder order id asap,order_again
+history,know_orders
+compare tv under budget,compare_product
+track order now,track_order
+myorders,know_orders
+repeat item right now please,order_again
+recommend trending monitors,product_recommendation
+stop purchase,cancel_order
+view returns for last month,return_orders
+cancel order quickly please,cancel_order
+purchase latest phone now,buy_products
+list orders,know_orders
+track my package,track_order
+check price,product_price
+compare phone asap,compare_product
+order product asap,buy_products
+recent returned items,return_orders
+stop order urgently,cancel_order
+track info,track_order
+affordable watch online,product_search
+recommend best laptops for coding,product_recommendation
+order check,track_order
+repeat this product,order_again
+cost for tablet,product_price
+hey everyone,greeting
+order status now please,track_order
+stop now,cancel_order
+compare laptop price,product_price
+specs asap,product_details
+track my shipment please,track_order
+show recent orders,know_orders
+check returns now,return_orders
+track progress,track_order
+stop it,cancel_order
+return order id details,return_orders
+contrast,compare_product
+recommend latest laptops,product_recommendation
+stop it,cancel_order
+suggest top tv now,product_recommendation
+return history,return_orders
+i want my order list,know_orders
+order cheap monitor now,buy_products
+hello friend,greeting
+recommend something for travel,product_recommendation
+product specs asap,product_details
+recommend quality options for me,product_recommendation
+show product details now,product_details
+orders,know_orders
+order camera under budget now,buy_products
+find smart tv under budget,product_search
+reorder order id now,order_again
+purchase affordable items,buy_products
+suggest items for office use,product_recommendation
+reorder recent item please,order_again
+display product full specs,product_details
+price info,product_price
+show recent returns,return_orders
+phone price,product_price
+hi folks,greeting
+bluetooth speaker cheap,product_search
+suggest latest items now,product_recommendation
+purchase trending mouse now,buy_products
+recommend cheap keyboard,product_recommendation
+compare specs of products,compare_product
+product info please now,product_details
+compare quickly,compare_product
+specs now,product_details
+tablet cost breakdown,product_price
+abort order quickly,cancel_order
+tell me everything about product,product_details
+list previous return orders,return_orders
+full info about product,product_details
+recommend camera under budget,product_recommendation
+what's app,greeting
+find gaming mouse under price,product_search
+cancel order right now,cancel_order
+purchase this product,buy_products
+compare products urgently,compare_product
+hi how's everything going,greeting
+cancel this order now,cancel_order
+buy cheap headphones,buy_products
+suggest tv under budget,product_recommendation
+list detailed returns,return_orders
+can you show product description,product_details
+hi nice to meet,greeting
+order best monitor now,buy_products
+recommend items for students,product_recommendation
+display order list,know_orders
+buy item again now,order_again
+show tv price,product_price
+cheap clothes buy,product_search
+show complete return history,return_orders
+hello there,greeting
+reorder recent purchase,order_again
+recommend best options for me,product_recommendation
+product description asap,product_details
+display my return history now please,return_orders
+tablet cost details,product_price
+buy last purchased item,order_again
+list my returned products,return_orders
+compare cheap products,compare_product
+show previous orders,know_orders
+track goods,track_order
+i need return history,return_orders
+abort my order,cancel_order
+what is phone price,product_price
+show orders asap,know_orders
+find cheap clothes online,product_search
+reorder my last order,order_again
+compare watch price,product_price
+purchase cheap phone,buy_products
+view returned orders with status,return_orders
+give product features,product_details
+order status,track_order
+cancel placed order,cancel_order
+show product data,product_details
+show recent orders,know_orders
+repeat last purchase again,order_again
+returns now,return_orders
+cheap shoes online,product_search
+track package now,track_order
+please order again last product,order_again
+headphone cost please,product_price
+show returns for today,return_orders
+sofa set buy,product_search
+compare best laptops,compare_product
+display product price,product_price
+hey everyone,greeting
+show product specs,product_details
+compare product a and b,compare_product
+hello friend,greeting
+stop req,cancel_order
+hi how's your day,greeting
+purchase discounted items,buy_products
+view returns for last week,return_orders
+purchase best phone,buy_products
+hi nice seeing you,greeting
+show item comparison,compare_product
+buy my last item again,order_again
+show recent orders,know_orders
+order camera under budget,buy_products
+track my package now,track_order
+hello how you doing,greeting
+cancel it,cancel_order
+search clothes quickly,product_search
+features of item,product_details
+show order list,know_orders
+hi how is everything,greeting
+check delivery status,track_order
+cost summary,product_price
+description please,product_details
+cancel order id now,cancel_order
+suggest mouse under budget,product_recommendation
+abort purchase,cancel_order
+repeat again immediately now,order_again
+i want product description,product_details
+compare price of products,compare_product
+search bluetooth speaker cheap,product_search
+suggest products for students,product_recommendation
+get product details now,product_details
+suggest popular mouse,product_recommendation
+budget keyboard price,product_price
+compare items fast,compare_product
+cancel item,cancel_order
+buy budget keyboard,product_search
+buy again this product,order_again
+track parcel,track_order
+laptop vs phone,compare_product
+cost for watch,product_price
+track my package,track_order
+buy item fast now,order_again
+display recent orders,know_orders
+comparison,compare_product
+suggest trending phones,product_recommendation
+cost for laptop,product_price
+purchase items for me,buy_products
+hey how are you,greeting
+mouse details,product_details
+headphone cost range,product_price
+purchases,know_orders
+track parcel,track_order
+reorder last purchase,order_again
+compare price of products,compare_product
+cheap headphone price,product_price
+reorder last order now,order_again
+suggest products under 20000,product_recommendation
+buy best headphones under budget,product_search
+order product with discount,buy_products
+order same product now,order_again
+cancel order asap,cancel_order
+find monitor asap,product_search
+show my purchase history,know_orders
+buy product quickly,buy_products
+buy again quickly please,order_again
+need to purchase item,buy_products
+hey greeting,greeting
+order trending tablet now,buy_products
+stop process,cancel_order
+show previous orders,know_orders
+compare reviews of products,compare_product
+kids toys buy,product_search
+cancel my item now,cancel_order
+suggest new arrivals,product_recommendation
+show orders quickly,know_orders
+check order status,track_order
+repeat order immediately please,order_again
+suggest latest phones,product_recommendation
+hi team,greeting
+repeat order id asap,order_again
+headphone cost details,product_price
+cheap clothes buy,product_search
+description now,product_details
+purchase phone for me,buy_products
+show item attributes list,product_details
+can you reorder,order_again
+hi how's everything going,greeting
+specs of item,product_details
+i want to order product,buy_products
+list orders asap,know_orders
+buy my previous order again,order_again
+recommend based on rating,product_recommendation
+tell laptop price,product_price
+show my orders asap,know_orders
+item detailed explanation,product_details
+cheap clothes buy,product_search
+abort order now,cancel_order
+track my order please,track_order
+recommend something good,product_recommendation
+can you show product details,product_details
+show returned items,return_orders
+stop now,cancel_order
+suggest immediately,product_recommendation
+hey nice to meet you,greeting
+show my return history now please,return_orders
+cancel order,cancel_order
+display returned products now,return_orders
+recommend products for travel,product_recommendation
+buy my previous item now,order_again
+hey good to see,greeting
+order check,track_order
+show cameras please,product_search
+price difference,product_price
+buy previous order again,order_again
+display my purchase history,know_orders
+buy comfortable sofa set,product_search
+recommend products for me,product_recommendation
+hi help,greeting
+give suggestions,product_recommendation
+tablet price,product_price
+order product again now,order_again
+check delivery status,track_order
+item comparison,compare_product
+please show my orders,know_orders
+order this item,buy_products
+hello how are things,greeting
+display recent returns,return_orders
+compare both asap,compare_product
+return orders asap,return_orders
+order tablet under budget,buy_products
+list my orders,know_orders
+return history right now,return_orders
+abort my order,cancel_order
+hey nice seeing you,greeting
+show return history urgently,return_orders
+headphone price,product_price
+view orders asap,know_orders
+purchase item using id,buy_products
+view complete return list,return_orders
+suggest good phones under budget,product_recommendation
+find laptop under 50000,product_search
+buy latest products,buy_products
+cheap phone price,product_price
+myorders,know_orders
+list returns for last month,return_orders
+show item features,product_details
+hey there,greeting
+how much watch cost,product_price
+order product quickly now,buy_products
+order my last item again,order_again
+tablet for students,product_search
+which is better between two,compare_product
+hey bot,greeting
+display return orders now,return_orders
+buy this item,buy_products
+monitor cost details,product_price
+suggest popular phones,product_recommendation
+view return items history,return_orders
+buy phone now,product_search
+suggest phone under 20000,product_recommendation
+order popular products,buy_products
+keyboard cost now,product_price
+previous returned items,return_orders
+where is order now,track_order
+suggest products for me,product_recommendation
+cancel item,cancel_order
+display returns with order id,return_orders
+cancel it,cancel_order
+tell price now,product_price
+monitor for office,product_search
+cheap tablet price,product_price
+display returns for last week,return_orders
+sofa set buy,product_search
+show my returns,return_orders
+purchase new arrivals,buy_products
+track order live,track_order
+repeat my last product now,order_again
+list orders,know_orders
+difference between items,compare_product
+hey what's up,greeting
+price of this product,product_price
+i want to see orders,know_orders
+stop now,cancel_order
+cost details please,product_price
+track current order,track_order
+suggest best headphones for music,product_recommendation
+track order now,track_order
+recommend items for travel,product_recommendation
+where is order,track_order
+suggest good options,product_recommendation
+view orders asap,know_orders
+order high rated products,buy_products
+display orders fast,know_orders
+list last return orders,return_orders
+suggest something for home use,product_recommendation
+buy right now,buy_products
+mouse full price,product_price
+order popular camera now,buy_products
+track order details,track_order
+hello everyone,greeting
+show orders immediately,know_orders
+tell tv price,product_price
+track item,track_order
+buy again order id now,order_again
+what is keyboard price,product_price
+give internal item info,product_details
+cancel order right now,cancel_order
+show sofas please,product_search
+check order status,track_order
+my orders pls,know_orders
+budget monitor price,product_price
+order status,track_order
+check my orders,know_orders
+track now,track_order
+can i see my returns,return_orders
+can you show price,product_price
+abort order quickly,cancel_order
+order camera now please,buy_products
+pricing,product_price
+buy my last product now,order_again
+show last orders,know_orders
+track order please,track_order
+view recent return orders,return_orders
+item technical features,product_details
+hey long time,greeting
+cancel item,cancel_order
+hi good to see you,greeting
+can you purchase item,buy_products
+compare these two items,compare_product
+suggest phone,product_recommendation
+my orders pls,know_orders
+repeat item from history,order_again
+list returns for today,return_orders
+cancel this order now,cancel_order
+compare reviews of products,compare_product
+return orders list,return_orders
+info please,product_details
+i want my order list,know_orders
+repeat order now,order_again
+order product quickly,buy_products
+list returned orders with status,return_orders
+compare quickly,compare_product
+price information please,product_price
+view last return orders,return_orders
+versus,compare_product
+history,know_orders
+delete my order now,cancel_order
+order this again,order_again
+compare laptop pls,compare_product
+give product full breakdown,product_details
+cancel placed order,cancel_order
+recommend best laptop,product_recommendation
+track current order,track_order
+hi team,greeting
+learning books online,product_search
+tablet cost now,product_price
+all details about product,product_details
+track item,track_order
+reorder same item now,order_again
+cancel request,cancel_order
+track my item now,track_order
+buy again urgently now,order_again
+hi good morning,greeting
+show my returns now please,return_orders
+suggest affordable products,product_recommendation
+please display my orders,know_orders
+need speaker now,product_search
+give item full breakdown,product_details
+keyboard full price,product_price
+abort my purchase,cancel_order
+order camera for me,buy_products
+hello how's it,greeting
+cancel order id now,cancel_order
+search affordable watches,product_search
+track purchase,track_order
+laptop pls,product_search
+track delivery,track_order
+delete now,cancel_order
+track order live,track_order
+order again this product,order_again
+hey how are you,greeting
+buy same product now,order_again
+cost quickly,product_price
+fetch returns,return_orders
+order tracking,track_order
+purchase best phone now,buy_products
+display orders asap,know_orders
+purchase product quickly now,buy_products
+recommend items for home,product_recommendation
+hey what's up,greeting
+track order 12345,track_order
+purchase trending items,buy_products
+show returns for yesterday,return_orders
+need product specs,product_details
+recommend top options for me,product_recommendation
+search for headphones,product_search
+repeat order for this item,order_again
+recommend trending items now,product_recommendation
+hello how's it,greeting
+can you show product specs,product_details
+view order list,know_orders
+hi what's going on,greeting
+show product info,product_details
+order tracking,track_order
+cost comparison,product_price
+check orders,know_orders
+track parcel,track_order
+find charger,product_search
+show previous orders,know_orders
+cancel it,cancel_order
+reorder same product,order_again
+show returns for last week,return_orders
+buy best headphones under budget,product_search
+hi bro,greeting
+load my returns,return_orders
+buy item asap now,buy_products
+give me suggestions,product_recommendation
+specs please,product_details
+track parcel,track_order
+returns right now,return_orders
+buy same product,order_again
+list recent orders,know_orders
+order this product again,order_again
+compare tv under budget,compare_product
+last return items history,return_orders
+compare,compare_product
+order monitor,buy_products
+dell vs hp laptop,compare_product
+track order please,track_order
+view return orders,return_orders
+compare product price,compare_product
+cancel order instantly,cancel_order
+display last return orders,return_orders
+item deep specs,product_details
+hello good morning,greeting
+buy camera urgently,product_search
+compare gaming laptops,compare_product
+stop it,cancel_order
+recommend something affordable now,product_recommendation
+find cheap clothes online,product_search
+track order now,track_order
+price urgently,product_price
+hello friend,greeting
+find books for learning,product_search
+keyboard cost details,product_price
+track package now,track_order
+mouse for gaming,product_search
+compare,compare_product
+stop order immediately,cancel_order
+i want to order again,order_again
+show my purchase history,know_orders
+show detailed returns,return_orders
+need product features,product_details
+camera under 30k,product_search
+dell vs hp laptop,compare_product
+abort order,cancel_order
+display return history asap,return_orders
+track delivery asap,track_order
+keyboard price comparison,product_price
+compare these two products,compare_product
+find mouse,product_search
+order status,track_order
+show orders,know_orders
+track purchase,track_order
+explain full product details,product_details
+buy trending keyboard now,buy_products
+compare products now,compare_product
+product deep features,product_details
+remove now,cancel_order
+tv price,product_price
+buy again now,order_again
+show orders,know_orders
+tell me product specs,product_details
+hi good morning,greeting
+recommend good keyboards under budget,product_recommendation
+i want to see orders,know_orders
+cancel my item now,cancel_order
+track order please,track_order
+buy popular products,buy_products
+compare laptop pls,compare_product
+repeat order asap now,order_again
+show orders asap,know_orders
+compare two products for me,compare_product
+view all return history now,return_orders
+hi how have you,greeting
+explain price,product_price
+display complete return history,return_orders
+hi how you doing,greeting
+order check,track_order
+show return history right now,return_orders
+how much phone cost,product_price
+hi how have you,greeting
+find laptop asap,product_search
+compare headphones for gaming,compare_product
+buy best keyboard,buy_products
+list return history,return_orders
+cancel request,cancel_order
+track delivery,track_order
+suggest trending headphones,product_recommendation
+repeat product from history,order_again
+purchase right now,buy_products
+view recent orders,know_orders
+buy now,buy_products
+give product data,product_details
+cancel my order,cancel_order
+order now,buy_products
+buy best headphones under budget,product_search
+tell mouse cost,product_price
+track shipment,track_order
+buy item using id,buy_products
+show complete product description,product_details
+compare both products now,compare_product
+reorder chosen item again,order_again
+stop my order,cancel_order
+recommend items for me,product_recommendation
+laptop under 50k,product_search
+list recent returns,return_orders
+cancel order asap,cancel_order
+track order now,track_order
+show return orders now,return_orders
+buy again previous product please,order_again
+find books for me,product_search
+where is package,track_order
+show complete product specs,product_details
+recommend good options,product_recommendation
+buy headphones under budget,buy_products
+cancel it,cancel_order
+recommend cheap laptop,product_recommendation
+order again asap,order_again
+recommend popular monitors,product_recommendation
+tablet for students,product_search
+buy cheap products,buy_products
+need phone urgently,product_search
+compare products now,compare_product
+product internal specs,product_details
+hello there,greeting
+give item data,product_details
+compare products,compare_product
+buy product right now please,buy_products
+list all orders,know_orders
+suggest asap,product_recommendation
+display previous return orders,return_orders
+compare ratings of items,compare_product
+repeat recent order now,order_again
+track parcel,track_order
+list orders,know_orders
+phone specs,product_details
+recommend durable products,product_recommendation
+please compare these items,compare_product
+cancel my order now,cancel_order
+order info,track_order
+find tv,product_search
+buy again right now,order_again
+order product using id,buy_products
+show all orders,know_orders
+order item urgently now,buy_products
+hey how's your day,greeting
+compare laptops,compare_product
+recommend items under 50000,product_recommendation
+which is better between two,compare_product
+show recent orders,know_orders
+find books for learning,product_search
+show all returns,return_orders
+reorder immediately please,order_again
+recommend tv,product_recommendation
+good morning,greeting
+buy trending products,buy_products
+list recent orders,know_orders
+headphone specs,product_details
+i want cancel order,cancel_order
+suggest items for gaming,product_recommendation
+show my orders now,know_orders
+hi how have you,greeting
+cancel order quickly,cancel_order
+track info,track_order
+cancel order fast,cancel_order
+compare best laptops,compare_product
+hello how you been,greeting
+cancel it,cancel_order
+hey glad to meet,greeting
+cancel order asap,cancel_order
+buy monitor for office work,product_search
+suggest latest mouse,product_recommendation
+show price,product_price
+list return history asap,return_orders
+find charger compatible device,product_search
+compare these items,compare_product
+show laptops asap,product_search
+hello good to see you,greeting
+can you compare products,compare_product
+buy tv under budget now,buy_products
+last returns,return_orders
+recommend good laptops under budget,product_recommendation
+list my orders,know_orders
+show full return details,return_orders
+order product fast now,order_again
+budget mouse price,product_price
+suggest cheap mouse,product_recommendation
+hey you,greeting
+track progress,track_order
+return list,return_orders
+orders please,know_orders
+monitor pricing details,product_price
+abort purchase,cancel_order
+fast product description,product_details
+repeat order for this product,order_again
+compare products urgently,compare_product
+please show product description,product_details
+buy product on sale,buy_products
+repeat previous order now,order_again
+check delivery status,track_order
+purchase item fast,buy_products
+compare cheap products,compare_product
+track item,track_order
+cancel request,cancel_order
+check returned items,return_orders
+track my shipment,track_order
+headphone price comparison,product_price
+track shipment,track_order
+hi folks,greeting
+view returns with details,return_orders
+tablet price please,product_price
+order cheap camera now,buy_products
+mouse features,product_details
+show monitor price,product_price
+show item comparison,compare_product
+search bottles now,product_search
+hi nice seeing you,greeting
+android vs ios phone,compare_product
+please show product details,product_details
+order product fast,buy_products
+please compare these items,compare_product
+order tablet for me,buy_products
+track order please,track_order
+show orders quickly,know_orders
+reorder,order_again
+cancel it,cancel_order
+can you check order,track_order
+stop now,cancel_order
+show product details,product_details
+order last order now,order_again
+stop order,cancel_order
+order product now,buy_products
+compare product features,compare_product
+view my orders,know_orders
+need to reorder item,order_again
+stop process,cancel_order
+hi nice to meet,greeting
+buy tablet for students,product_search
+need product description,product_details
+productcompare,compare_product
+check my order,track_order
+order new arrivals,buy_products
+find bags for me,product_search
+android vs ios phone,compare_product
+check my orders now,know_orders
+abort now,cancel_order
+hello there,greeting
+buy this product,buy_products
+repeat my previous order,order_again
+macbook vs windows laptop,compare_product
+reorder this product,order_again
+track order now,track_order
+stop purchase,cancel_order
+hey bot,greeting
+compare these two items,compare_product
+recommend durable options for me,product_recommendation
+buy toy,product_search
+cancel this order,cancel_order
+list returns for last week,return_orders
+give product full explanation,product_details
+search clothes quickly,product_search
+show me order status,track_order
+camera price,product_price
+sony vs bose headphones,compare_product
+show returned products now,return_orders
+recommend for me,product_recommendation
+hello how's it,greeting
+search phone below 20000,product_search
+track info,track_order
+order item using id,buy_products
+display orders asap,know_orders
+stop it,cancel_order
+want returns now,return_orders
+recommend based on need,product_recommendation
+repeat order fast,order_again
+tell monitor price,product_price
+i want to compare products,compare_product
+double door fridge,product_search
+show last purchases,know_orders
+track shipment,track_order
+fast product details,product_details
+compare headphones for gaming,compare_product
+find charger compatible device,product_search
+price for monitor,product_price
+buy item from history,order_again
+recommend something for home use,product_recommendation
+show return history immediately,return_orders
+compare these two products,compare_product
+need shoes now,product_search
+track order please,track_order
+product cost,product_price
+canon vs nikon camera,compare_product
+recommend products now,product_recommendation
+check my return history now please,return_orders
+order tracking,track_order
+compare items fast,compare_product
+lowest tablet price,product_price
+return orders urgently,return_orders
+reorder previous item please,order_again
+hello everyone,greeting
+cancel order quickly,cancel_order
+compare both products now,compare_product
+suggest quality options for me,product_recommendation
+what is headphone price,product_price
+search phone below 20000,product_search
+i want to buy again,order_again
+purchase item quickly now,buy_products
+remove my order,cancel_order
+recommend items for daily use,product_recommendation
+monitor price now,product_price
+compare specs of products,compare_product
+can you show orders,know_orders
+laptop pls,product_search
+reorder selected item again,order_again
+track goods,track_order
+suggest items for home,product_recommendation
+purchase cheap mouse,buy_products
+hi help,greeting
+difference,compare_product
+repeat same product now,order_again
+good afternoon,greeting
+suggest based on reviews,product_recommendation
+track order please,track_order
+please order again,order_again
+order tracking info,track_order
+suggest something popular now,product_recommendation
+cancel this order,cancel_order
+can you repeat order,order_again
+track shipment now,track_order
+repeat last purchased item,order_again
+package tracking,track_order
+hello how you been,greeting
+my orders pls,know_orders
+cancel my item,cancel_order
+display my returned products,return_orders
+order budget products,buy_products
+good evening,greeting
+reorder again immediately now,order_again
+hello there,greeting
+product details please now,product_details
+show suggested products,product_recommendation
+hello man,greeting
+repeat order quickly please,order_again
+search fridge double door,product_search
+reorder my previous order,order_again
+give cost list,product_price
+show sofas please,product_search
+reorder product from history,order_again
+show purchase history,know_orders
+macbook vs windows laptop,compare_product
+product specifications,product_details
+hello how are you,greeting
+phone features,product_details
+best laptop price,product_price
+abort my order,cancel_order
+fast charger buy,product_search
+compare laptop models,compare_product
+stop order urgently,cancel_order
+kids toys buy,product_search
+reorder item again now,order_again
+get product price,product_price
+order again right now,order_again
+track shipment now,track_order
+give product description,product_details
+buy product right now please,order_again
+view returns for yesterday,return_orders
+compare best laptops,compare_product
+tablet for students,product_search
+lowest laptop price,product_price
+compare these two items,compare_product
+view returned products now,return_orders
+purchase product,buy_products
+compare phone models,compare_product
+orderlist,know_orders
+delivery status,track_order
+search toys for kids,product_search
+track progress,track_order
+show returns asap,return_orders
+buy trending laptop now,buy_products
+price explanation,product_price
+difference between two products,compare_product
+list return history right now,return_orders
+hi how's your day,greeting
+search fridge double door,product_search
+purchase item asap,buy_products
+recommend laptop under 50000,product_recommendation
+delete my order now,cancel_order
+buy popular tv now,buy_products
+view all orders,know_orders
+view all returns,return_orders
+order previous item,order_again
+full price details,product_price
+list return history now,return_orders
+show charger asap,product_search
+please display returns,return_orders
+product cost now,product_price
+display returns for today,return_orders
+search laptop,product_search
+tablet vs laptop,compare_product
+track order,track_order
+item full data,product_details
+compare two products for me,compare_product
+what is tv price,product_price
+view my return status now,return_orders
+track delivery asap,track_order
+want to buy product,buy_products
+tablet vs laptop,compare_product
+remove now,cancel_order
+hey what's up,greeting
+compare laptop under 50000,compare_product
+laptop details,product_details
+smart tv cheap,product_search
+versus,compare_product
+buy again urgent,order_again
+search camera under budget,product_search
+cancel req,cancel_order
+display all orders,know_orders
+show cheapest price,product_price
+phone under 20k,product_search
+buy best tv,buy_products
+which is better product,compare_product
+purchase mouse under budget now,buy_products
+suggest trending tablets,product_recommendation
+cheap shoes online,product_search
+mouse price range,product_price
+show my orders now,know_orders
+find tablets for me,product_search
+laptop features,product_details
+reorder again quickly now,order_again
+search affordable watches,product_search
+check order status,track_order
+dell vs hp laptop,compare_product
+hello what's up,greeting
+item description,product_details
+recommend good monitors under budget,product_recommendation
+compare headphones for gaming,compare_product
+list return orders now,return_orders
+buy previous item,order_again
+buy cheap keyboard,buy_products
+hey good to see,greeting
+buy same item again,order_again
+i want to compare products,compare_product
+list my purchase history,know_orders
+suggest items for students,product_recommendation
+features please,product_details
+purchase phone,buy_products
+give my returns,return_orders
+give item specification list,product_details
+suggest top headphones now,product_recommendation
+purchase popular mouse now,buy_products
+where is order,track_order
+compare items quickly,compare_product
+recommend items under 10000,product_recommendation
+hello how are you,greeting
+purchase product immediately,buy_products
+show my purchase history,know_orders
+purchase item now,buy_products
+good afternoon,greeting
+show last orders,know_orders
+view detailed returns,return_orders
+compare shoes,compare_product
+can i see my orders,know_orders
+stop item,cancel_order
+search best phone for gaming,product_search
+suggest keyboard,product_recommendation
+display my returns,return_orders
+need to order product,buy_products
+hey what's going on,greeting
+details asap,product_details
+price please,product_price
+affordable watch online,product_search
+compare phones,compare_product
+hi nice to meet,greeting
+recommend latest watches,product_recommendation
+track shipment,track_order
+compare quickly,compare_product
+reorder right now,order_again
+hey nice to meet you,greeting
+find book,product_search
+show keyboard price,product_price
+order monitor under budget,buy_products
+show item data,product_details
+cancel order id now,cancel_order
+product technical features,product_details
+suggest best tv for movies,product_recommendation
+display last purchases,know_orders
+hey greeting,greeting
+suggest good options for me,product_recommendation
+want to order product,buy_products
+compare gaming laptops,compare_product
+show charger asap,product_search
+track package,track_order
+buy cheap headphones now,buy_products
+budget phone price,product_price
+recommend based on price,product_recommendation
+explain full item details,product_details
+what's app,greeting
+compare specs of products,compare_product
+repeat again this product,order_again
+suggest good tv under budget,product_recommendation
+cancel purchase,cancel_order
+hey glad to meet,greeting
+order my last product now,order_again
+purchase trending watch now,buy_products
+hi team,greeting
+compare item features,compare_product
+hey how are you,greeting
+list all orders,know_orders
+keyboard price please,product_price
+help me purchase item,buy_products
+mouse cost details,product_price
+info now,product_details
+need my orders now,know_orders
+compare ratings of items,compare_product
+smart tv cheap,product_search
+i want product specs,product_details
+recommend me products,product_recommendation
+check my orders now,know_orders
+buy again immediately please,order_again
+order tracking,track_order
+buy again order id,order_again
+difference between two products,compare_product
+track order,track_order
+purchase cheap watch,buy_products
+cancel it,cancel_order
+buy item fast,buy_products
+buy again for this product,order_again
+hello mate,greeting
+show delivery status now,track_order
+product recommendation,product_recommendation
+hello man,greeting
+product features please now,product_details
+please cancel my order,cancel_order
+hi nice seeing you,greeting
+display all return orders,return_orders
+find books for me,product_search
+please provide product description,product_details
+buy product immediately now,buy_products
+order specific item again,order_again
+tell cost now,product_price
+suggest cheap headphone,product_recommendation
+show item info,product_details
+search camera under budget,product_search
+need product info,product_details
+suggest something useful,product_recommendation
+order again immediately please,order_again
+list return items history,return_orders
+track order now,track_order
+view recent returns,return_orders
+give technical product info,product_details
+order item right now please,buy_products
+hello friend,greeting
+recommend something,product_recommendation
+where is package,track_order
+buy product now,buy_products
+stop req,cancel_order
+view orders urgently,know_orders
+order status,track_order
+recommend items under 20000,product_recommendation
+best headphone price,product_price
+orders please,know_orders
+phone asap,product_search
+delete order,cancel_order
+repeat this item again,order_again
+search toys for kids,product_search
+track shipment,track_order
+reorder please,order_again
+monitor for office,product_search
+hello long time,greeting
+repeat same item now,order_again
+view last purchases,know_orders
+find gaming mouse asap,product_search
+repeat order id,order_again
+order status now please,track_order
+cancel it,cancel_order
+buy cheap laptop now,buy_products
+show purchase history,know_orders
+mouse cost comparison,product_price
+stop item,cancel_order
+hey how are you,greeting
+buy headphones for me,buy_products
+quick product features,product_details
+can i see my orders,know_orders
+suggest top options for me,product_recommendation
+abort my order now,cancel_order
+track purchase,track_order
+keyboard price range,product_price
+show orders asap,know_orders
+price comparison,product_price
+order product,buy_products
+display last purchases,know_orders
+track my order status,track_order
+price for camera,product_price
+purchase popular watch now,buy_products
+hi bro,greeting
+give product specification list,product_details
+mypurchases,know_orders
+cancel req,cancel_order
+reorder my last product now,order_again
+suggest monitor,product_recommendation
+cancel order asap,cancel_order
+track info,track_order
+display return history,return_orders
+purchase phone under 20000,buy_products
+suggest top tablets now,product_recommendation
+display my orders now,know_orders
+remove order,cancel_order
+show returns for last month,return_orders
+recommend quality products,product_recommendation
+hello how are you,greeting
+track info,track_order
+repeat again urgently now,order_again
+show orders asap,know_orders
+shipment tracking,track_order
+orderhistory,know_orders
+price for phone,product_price
+suggest good headphones under budget,product_recommendation
+display orders fast,know_orders
+recommend good options for me,product_recommendation
+buy specific item again,order_again
+show return orders,return_orders
+show order list,know_orders
+abort order now,cancel_order
+show product description,product_details
+cancel my order,cancel_order
+track my item now,track_order
+list orders,know_orders
+check my returned products,return_orders
+hello man,greeting
+check product price,product_price
+buy item right now please,order_again
+compare right now,compare_product
+hi good morning,greeting
+track shipment now,track_order
+best monitor price,product_price
+view orders asap,know_orders
+product attribute details,product_details
+order best tablet,buy_products
+view my orders now,know_orders
+i need full details,product_details
+track shipment,track_order
+compare ratings of items,compare_product
+display orders fast,know_orders
+hello how you been,greeting
+tell everything about product,product_details
+hi long time,greeting
+laptop vs phone,compare_product
+recommend something latest now,product_recommendation
+product features,product_details
+help me order again,order_again
+show item comparison,compare_product
+buy camera urgently,product_search
+what is keyboard cost,product_price
+recommend latest keyboards,product_recommendation
+reorder fast,order_again
+myorders,know_orders
+cancel request,cancel_order
+give item description,product_details
+order last bought product,order_again
+hello dude,greeting
+where is order now,track_order
+cancel this order now,cancel_order
+hi good to connect,greeting
+show orders immediately,know_orders
+item specification list,product_details
+delivery status,track_order
+stop order,cancel_order
+buy headphones asap,product_search
+suggest something trending now,product_recommendation
+list last purchases,know_orders
+buy cheap keyboard now,buy_products
+abort order now,cancel_order
+order cheap tablet,buy_products
+recommend something for office,product_recommendation
+search shoes quickly,product_search
+hi good morning,greeting
+compare best phones,compare_product
+check my order,track_order
+cancel recent order,cancel_order
+purchase product fast,buy_products
+show headphone price,product_price
+product full explanation,product_details
+what is monitor price,product_price
+item comparison,compare_product
+cheap shoes online,product_search
+detailed price info,product_price
+track order with id,track_order
+load product details,product_details
+display all returns,return_orders
+sony vs bose headphones,compare_product
+list all return history now,return_orders
+keyboard under budget,product_search
+repeat last order now,order_again
+give cost details,product_price
+what is difference between products,compare_product
+suggest quality products,product_recommendation
+buy again immediately now,order_again
+show orders pls,know_orders
+macbook vs windows laptop,compare_product
+display returned orders with status,return_orders
+i want to compare products,compare_product
+order recent product again,order_again
+recommend something popular,product_recommendation
+hello good to see you,greeting
+suggest items under 50000,product_recommendation
+buy products for me,buy_products
+give me everything about product,product_details
+compare camera under budget,compare_product
+recommend best watch,product_recommendation
+need speaker now,product_search
+suggest products under 10000,product_recommendation
+stop now,cancel_order
+need phone urgently,product_search
+buy keyboard for me,buy_products
+recommend popular laptops,product_recommendation
+cancel order today,cancel_order
+view order list,know_orders
+tell me about product,product_details
+how much is this product,product_price
+hello good morning,greeting
+monitor price comparison,product_price
+history,know_orders
+cancel process,cancel_order
+find best laptop for coding,product_search
+show best products,product_recommendation
+hey good to see you,greeting
+item price,product_price
+purchase speaker,buy_products
+hello man,greeting
+find monitor asap,product_search
+track parcel,track_order
+view returns for today,return_orders
+where is order now,track_order
+give cost quickly,product_price
+buy monitor for office work,product_search
+track goods,track_order
+show order list,know_orders
+price for keyboard,product_price
+order under budget,buy_products
+track current order,track_order
+list my return history now please,return_orders
+reorder my previous item now,order_again
+tablet price breakdown,product_price
+abort order asap,cancel_order
+buy again please now,order_again
+purchase watch for me,buy_products
+compare tv under budget,compare_product
+show item full explanation,product_details
+hello friend,greeting
+cheap monitor price,product_price
+compare products fast,compare_product
+order same item again,order_again
+check orders,know_orders
+abort order now,cancel_order
+compare phone under 20000,compare_product
+hey good to see,greeting
+show cost list,product_price
+purchase popular phone now,buy_products
+display return history quickly,return_orders
+track progress,track_order
+suggest best tv,product_recommendation
+repeat order urgent,order_again
+hey nice seeing you,greeting
+lowest headphone price,product_price
+abort request,cancel_order
+search shoes quickly,product_search
+compare items fast,compare_product
+abort purchase,cancel_order
+hey there,greeting
+list complete return list,return_orders
+help me repeat order,order_again
+find shoes,product_search
+track shipment,track_order
+tablet price comparison,product_price
+show me my orders,know_orders
+hello nice to meet you,greeting
+order trending monitor now,buy_products
+delete now,cancel_order
+track delivery asap,track_order
+list returned items with status,return_orders
+compareitems,compare_product
+buy tv now please,buy_products
+reorder previous order now,order_again
+suggest urgently,product_recommendation
+abort now,cancel_order
+view last purchases,know_orders
+need keyboard now,product_search
+recommend latest items now,product_recommendation
+cancel my order,cancel_order
+order again immediately now,order_again
+compare item features,compare_product
+reorder product right now please,order_again
+please provide product details,product_details
+stop it,cancel_order
+list my return status now,return_orders
+cost for camera,product_price
+suggest products for office use,product_recommendation
+track order immediately,track_order
+order for me,buy_products
+order again my last product please,order_again
+track my purchase,track_order
+hello friend,greeting
+reorder item from history,order_again
+buy monitor for office work,product_search
+compare both asap,compare_product
+best laptop coding,product_search
+cost range,product_price
+track shipment,track_order
+find books for me,product_search
+compare two items,compare_product
+find books for learning,product_search
+show me product specs,product_details
+canon vs nikon camera,compare_product
+view returns now,return_orders
+cost list,product_price
+stop my purchase,cancel_order
+order cheap tablet now,buy_products
+orders right now,know_orders
+recommend popular cameras,product_recommendation
+reorder last purchased item,order_again
+show return history now,return_orders
+package tracking,track_order
+suggest for me,product_recommendation
+track current order,track_order
+list orders asap,know_orders
+show me returns,return_orders
+delete my order,cancel_order
+order same item,order_again
+recommend best monitor,product_recommendation
+return,return_orders
+show everything about product,product_details
+track order please,track_order
+hey you,greeting
+cancel recent order,cancel_order
+i need toys,product_search
+hi nice seeing you,greeting
+track delivery,track_order
+hello good morning,greeting
+cost for phone,product_price
+suggest something under budget,product_recommendation
+cancel it,cancel_order
+recommend based on budget,product_recommendation
+buy product from history,order_again
+hello man,greeting
+compare both products now,compare_product
+cancel order quickly,cancel_order
+display detailed returns,return_orders
+cancel order,cancel_order
+buy again order id asap,order_again
+cancel my item now,cancel_order
+find monitor asap,product_search
+recommend latest products,product_recommendation
+view orders,know_orders
+good morning,greeting
+suggest cheap phone,product_recommendation
+i need fridge,product_search
+stop order urgently,cancel_order
+hey good to connect,greeting
+show last purchases,know_orders
+what is product price,product_price
+purchase this item,buy_products
+suggest durable options for me,product_recommendation
+hey glad to meet,greeting
+vs,compare_product
+list my orders now,know_orders
+compare specs of items,compare_product
+headphone price please,product_price
+purchase cheap mouse now,buy_products
+track current order,track_order
+repeat previous item,order_again
+hi good to see you,greeting
+purchase product asap now,buy_products
+best laptop coding,product_search
+compare camera under budget,compare_product
+cancel order before dispatch,cancel_order
+buy budget keyboard,product_search
+order tracking,track_order
+show me my orders,know_orders
+hey nice seeing you,greeting
+buy last bought product,order_again
+view orders urgently,know_orders
+search tablet quickly,product_search
+order previous order now,order_again
+buy item immediately now,buy_products
+order again quickly,order_again
+display returns with details,return_orders
+description of product,product_details
+compare items,compare_product
+reorder recent order now,order_again
+please show product features,product_details
+order items,buy_products
+show me order status,track_order
+compare both asap,compare_product
+show order list,know_orders
+order item immediately,buy_products
+keyboard cost please,product_price
+double door fridge,product_search
+hello hope you're well,greeting
+repeat recent product,order_again
+find smart tv under budget,product_search
+give price summary,product_price
+recommend something popular now,product_recommendation
+camera under 30k,product_search
+cancel order,cancel_order
+cost please,product_price
+search shoes quickly,product_search
+order status,track_order
+cancel it,cancel_order
+complete info about product,product_details
+show my orders asap,know_orders
+gaming phone best,product_search
+track shipment asap,track_order
+recommend products for daily use,product_recommendation
+cancel my order,cancel_order
+hi how's it,greeting
+where my order now,track_order
+suggest quickly,product_recommendation
+lowest phone price,product_price
+suggest best options for me,product_recommendation
+tell watch price,product_price
+compare products now,compare_product
+list return history urgently,return_orders
+show laptops asap,product_search
+compare phone models,compare_product
+show previous orders,know_orders
+order latest camera now,buy_products
+reorder my last item,order_again
+buy camera urgently,product_search
+stop order now,cancel_order
+nike vs adidas shoes,compare_product
+recommend best under budget,product_recommendation
+display all returned items,return_orders
+detailed product specs,product_details
+how much laptop cost,product_price
+compare items quickly,compare_product
+show return history quickly,return_orders
+buy tv urgently,product_search
+buy recent item again,order_again
+monitor features,product_details
+order tracking update now,track_order
+reorder urgent,order_again
+what is difference between products,compare_product
+view recent orders,know_orders
+hi how is everything,greeting
+buy budget keyboard,product_search
+repeat previous product,order_again
+show complete return list,return_orders
+search bluetooth speaker cheap,product_search
+show last return orders,return_orders
+order popular monitor now,buy_products
+buy again using order id,order_again
+buy budget keyboard,product_search
+item complete data,product_details
+buy same product again,order_again
+watch price,product_price
+track progress,track_order
+list orders asap,know_orders
+display return history right now,return_orders
+show product features,product_details
+compare this and that,compare_product
+please show returns,return_orders
+abort purchase,cancel_order
+display order list,know_orders
+purchase products for me,buy_products
+i want cancel order,cancel_order
+cheap clothes buy,product_search
+mouse price,product_price
+stop my order,cancel_order
+show previous return orders,return_orders
+remove now,cancel_order
+lowest keyboard price,product_price
+budget headphones buy,product_search
+item technical details,product_details
+cancel req,cancel_order
+difference between two products,compare_product
+list full return details,return_orders
+what is laptop price,product_price
+hey good to connect,greeting
+display returned items,return_orders
+suggest top products now,product_recommendation
+monitor cost breakdown,product_price
+suggest something for office,product_recommendation
+hi good to see you,greeting
+display returns for last month,return_orders
+shipment status,track_order
+buy tv,buy_products
+hey what's going on,greeting
+cost info,product_price
+orders,know_orders
+order recent order now,order_again
+show product comparison,compare_product
+order again please now,order_again
+order trending products,buy_products
+display last purchases,know_orders
+recommend top watches now,product_recommendation
+compare item features,compare_product
+suggest popular items,product_recommendation
+list return history quickly,return_orders
+abort now,cancel_order
+display orders,know_orders
+cancel it,cancel_order
+track order now,track_order
+can you compare products,compare_product
+delete my order now,cancel_order
+order again order id,order_again
+i want to see orders,know_orders
+track goods,track_order
+monitor specs,product_details
+order latest monitor now,buy_products
+track progress,track_order
+reorder item please now,order_again
+track shipment asap,track_order
+gaming phone best,product_search
+order again quickly please,order_again
+hi what's going on,greeting
+order same again,order_again
+view my orders now,know_orders
+order again order id now,order_again
+hey good to see,greeting
+what is tablet price,product_price
+show orders,know_orders
+order product from history,order_again
+buy product asap,buy_products
+buy this product again,order_again
+stop my order,cancel_order
+i want to see orders,know_orders
+oneplus vs samsung phone,compare_product
+item data details,product_details
+orders right now,know_orders
+give everything about product,product_details
+recommend based on reviews,product_recommendation
+compare item price,compare_product
+what is monitor cost,product_price
+check my returns now please,return_orders
+stop order now,cancel_order
+buy again asap now,order_again
+list return status list,return_orders
+buy headphones,buy_products
+hello how you doing,greeting
+can you check order,track_order
+suggest me items,product_recommendation
+buy headphones asap,product_search
+purchase cheap watch now,buy_products
+stop now,cancel_order
+search best phone for gaming,product_search
+reorder asap,order_again
+track delivery,track_order
+view complete return history,return_orders
+all specs about product,product_details
+purchase watch now please,buy_products
+recommend monitor under budget,product_recommendation
+search keyboards now,product_search
+buy product quickly now,buy_products
+what is difference between products,compare_product
+show mouse price,product_price
+hi how's it,greeting
+recommend asap,product_recommendation
+previous returns,return_orders
+monitor for office,product_search
+delivery status,track_order
+display my return status now,return_orders
+can you give full info,product_details
+purchase popular items,buy_products
+hi how is everything,greeting
+quick product description,product_details
+buy tablet for students,product_search
+check returns,return_orders
+purchase item immediately now,buy_products
+show return history asap,return_orders
+headphone cost breakdown,product_price
+buy product asap now,buy_products
+track order please,track_order
+hey how are you,greeting
+cancel my item now,cancel_order
+list my purchase history,know_orders
+suggest products,product_recommendation
+order item please now,buy_products
+my return items,return_orders
+i want to buy product,buy_products
+gaming phone best,product_search
+order product on sale,buy_products
+hi nice seeing you,greeting
+list complete return history,return_orders
+show product full explanation,product_details
+recommend products for office use,product_recommendation
+check my order status,track_order
+price for laptop,product_price
+recommend latest monitors,product_recommendation
+can you compare products,compare_product
+best keyboard price,product_price
+cancel order today,cancel_order
+buy comfortable sofa set,product_search
+item comparison,compare_product
+can you order product,buy_products
+hi what's going on,greeting
+suggest cheap products,product_recommendation
+order status now please,track_order
+stop purchase,cancel_order
+recommend top keyboards now,product_recommendation
+vs,compare_product
+load returns,return_orders
+suggest best options now,product_recommendation
+hi bro,greeting
+repeat this order,order_again
+item full attributes,product_details
+track info,track_order
+tablet cost please,product_price
+purchase best watch now,buy_products
+show returns immediately,return_orders
+repeat order,order_again
+hello good morning,greeting
+please order product,buy_products
+need my orders now,know_orders
+laptop under 50k,product_search
+buy last product,order_again
+order update,track_order
+purchase item quickly,buy_products
+view last purchases,know_orders
+compare phone asap,compare_product
+price for mouse,product_price
+please show my orders,know_orders
+show product specification list,product_details
+stop my purchase,cancel_order
+buy cheap laptop,buy_products
+give product details,product_details
+cost for monitor,product_price
+show my returned products,return_orders
+compare features of items,compare_product
+show return status history,return_orders
+track my purchase,track_order
+item technical specs,product_details
+order item fast now,order_again
+track delivery,track_order
+show price list,product_price
+suggest popular tv,product_recommendation
+search toys for kids,product_search
+display my orders,know_orders
+tv specs,product_details
+hey how's your day,greeting
+orders right now,know_orders
+give item details,product_details
+reorder again this product,order_again
+give price list,product_price
+give returns list,return_orders
+compare this and that,compare_product
+show me product details,product_details
+stop order now,cancel_order
+hi folks,greeting
+recommend items,product_recommendation
+track my order status,track_order
+hello friend,greeting
+buy this again,order_again
+show item price,product_price
+purchase phone now please,buy_products
+headphone cost comparison,product_price
+cancel purchase,cancel_order
+suggest trending items now,product_recommendation
+order product asap now,buy_products
+repeat again please now,order_again
+suggest something for travel,product_recommendation
+order status,track_order
+fast product info,product_details
+purchase watch,buy_products
+view my orders now,know_orders
+list all returned items,return_orders
+oneplus vs samsung phone,compare_product
+budget laptop price,product_price
+hi folks,greeting
+suggest latest headphones,product_recommendation
+monitor cost comparison,product_price
+search tablet quickly,product_search
+hello long time,greeting
+compare quickly,compare_product
+abort my purchase,cancel_order
+need shoes now,product_search
+purchase items,buy_products
+compare item price,compare_product
+search bluetooth speaker cheap,product_search
+repeat last bought product,order_again
+show last purchases,know_orders
+view return history now,return_orders
+suggest durable products,product_recommendation
+list orders,know_orders
+buy shoes under 3000,product_search
+compare item price,compare_product
+cancel order asap,cancel_order
+view all returned items,return_orders
+recommend tablet,product_recommendation
+abort my order now,cancel_order
+track info,track_order
+hey how are things,greeting
+i want to see orders,know_orders
+hi long time,greeting
+buy again,order_again
+phone asap,product_search
+reorder item,order_again
+view returns by order id,return_orders
+suggest something high rated,product_recommendation
+find gaming mouse under price,product_search
+order product urgently,buy_products
+compare laptop under 50000,compare_product
+hello good evening,greeting
+show my orders asap,know_orders
+order best tablet now,buy_products
+budget headphones buy,product_search
+give price quickly,product_price
+smart tv cheap,product_search
+mouse cost now,product_price
+compare two products for me,compare_product
+list returned items,return_orders
+recommend something trending now,product_recommendation
+find laptop under 50000,product_search
+view my returned items,return_orders
+purchase mouse,buy_products
+show complete product features,product_details
+display returns,return_orders
+buy product fast now,order_again
+recommend items for office use,product_recommendation
+can i see my orders,know_orders
+hello everyone,greeting
+i need charger,product_search
+view returned items with status,return_orders
+hi how are you,greeting
+display orders,know_orders
+how much is this item,product_price
+reorder specific item again,order_again
+cancel item,cancel_order
+find cheap clothes online,product_search
+buy best headphones,buy_products
+hello there,greeting
+show lowest price,product_price
+compare right now,compare_product
+give technical item info,product_details
+best mouse price,product_price
+reorder again please now,order_again
+compare laptop pls,compare_product
+please suggest products,product_recommendation
+stop my order,cancel_order
+buy item with discount,buy_products
+please compare these items,compare_product
+buy again please now,order_again
+remove now,cancel_order
+keyboard pricing details,product_price
+abort request,cancel_order
+show product comparison,compare_product
+item full explanation,product_details
+price list,product_price
+reorder again urgently now,order_again
+find best laptop for coding,product_search
+show my orders now,know_orders
+order again please now,order_again
+find gaming mouse asap,product_search
+monitor cost now,product_price
+what's app,greeting
+recommend best monitors for work,product_recommendation
+purchase product right now please,buy_products
+suggest items for daily use,product_recommendation
+display all return history now,return_orders
+track progress,track_order
+can you show returns,return_orders
+order selected item again,order_again
+suggest products now,product_recommendation
+cancel order today,cancel_order
+hey everyone,greeting
+cancel my item,cancel_order
+order tracking,track_order
+cancel order asap,cancel_order
+track my order status,track_order
+view return history quickly,return_orders
+where is my package,track_order
+help me order product,buy_products
+view my returns now please,return_orders
+tell me product features,product_details
+recent return items history,return_orders
+tablet price now,product_price
+track my purchase,track_order
+stop it,cancel_order
+hey what's up,greeting
+buy again this item,order_again
+purchase mouse under budget,buy_products
+track order immediately,track_order
+buy sofa,product_search
+show delivery status now,track_order
+purchase,buy_products
+display orders asap,know_orders
+purchase cheap phone now,buy_products
+give item info,product_details
+help me buy again,order_again
+show return status list,return_orders
+price,product_price
+quick product specs,product_details
+buy last order now,order_again
+purchase item on sale,buy_products
+hello how's it,greeting
+want price details,product_price
+suggest good tablets under budget,product_recommendation
+i want cancel order,cancel_order
+buy comfortable sofa set,product_search
+camera details,product_details
+order again now,order_again
+product deep explanation,product_details
+buy again fast,order_again
+list returns with order id,return_orders
+tell mouse price,product_price
+remove now,cancel_order
+suggest best tablets for students,product_recommendation
+features of product,product_details
+track my order please,track_order
+view return history immediately,return_orders
+show me my orders,know_orders
+hey good to see,greeting
+order again urgently now,order_again
+track purchase,track_order
+list returns with details,return_orders
+mouse cost please,product_price
+need to order again,order_again
+return history immediately,return_orders
+compare right now,compare_product
+purchase best mouse,buy_products
+reorder same product now,order_again
+budget headphone price,product_price
+show last orders,know_orders
+compare products,compare_product
+fast charger buy,product_search
+hey long time,greeting
+return items history,return_orders
+track order immediately,track_order
+show tablet price,product_price
+buy new arrivals,buy_products
+recommend mouse,product_recommendation
+buy phone now,product_search
+track my order,track_order
+order again previous product please,order_again
+product info,product_details
+stop my purchase,cancel_order
+reorder product again now,order_again
+search camera under budget,product_search
+compare items,compare_product
+details please,product_details
+cost immediately,product_price
+order tracking status,track_order
+mouse price please,product_price
+order again quickly now,order_again
+please show product info,product_details
+cancel my last order,cancel_order
+track delivery asap,track_order
+laptop pls,product_search
+greetings,greeting
+iphone vs samsung,compare_product
+details quickly,product_details
+suggest top rated items,product_recommendation
+order status now please,track_order
+order item with offer,buy_products
+show product attributes list,product_details
+compare product price,compare_product
+buy product id now,buy_products
+display recent return orders,return_orders
+hey how's it,greeting
+track my order,track_order
+compare price of products,compare_product
+check my order,track_order
+suggest something for gaming,product_recommendation
+i want to reorder item,order_again
+comparison,compare_product
+check order using id,track_order
+i want to see returns,return_orders
+which is better between two,compare_product
+cheap mouse price,product_price
+display return status history,return_orders
+track my order status,track_order
+recommend watch under budget,product_recommendation
+list my purchase history,know_orders
+compare laptop under 50000,compare_product
+minimum price,product_price
+hey good to see,greeting
+cancel placed order,cancel_order
+compare product,compare_product
+recommend reliable products,product_recommendation
+buy discounted products,buy_products
+product details,product_details
+stop order,cancel_order
+view return orders now,return_orders
+purchase mouse now please,buy_products
+repeat order right now,order_again
+track my item now,track_order
+hi how are you,greeting
+sofa set buy,product_search
+order recent item again,order_again
+find laptop asap,product_search
+track my shipment,track_order
+cost,product_price
+order again urgent,order_again
+stop my purchase,cancel_order
+track delivery,track_order
+recommend something for gaming,product_recommendation
+learning books online,product_search
+reorder order id,order_again
+tablet features,product_details
+find best laptop for coding,product_search
+suggest top phones now,product_recommendation
+tablet full price,product_price
+hello what's up,greeting
+tell headphone price,product_price
+recommend best keyboards for typing,product_recommendation
+laptop under 50k,product_search
+cancel it,cancel_order
+delivery status,track_order
+search clothes quickly,product_search
+buy keyboard,buy_products
+stop req,cancel_order
+good afternoon,greeting
+show best price,product_price
+reorder item fast now,order_again
+track item,track_order
+suggest items under 10000,product_recommendation
+repeat purchase,order_again
+check orders,know_orders
+give product price,product_price
+hey good to see,greeting
+track my shipment,track_order
+view orders asap,know_orders
+contrast,compare_product
+compare product price,product_price
+order check,track_order
+want to purchase item,buy_products
+price summary,product_price
+list return status history,return_orders
+purchase for me,buy_products
+display return orders,return_orders
+list last purchases,know_orders
+find gaming mouse asap,product_search
+list returns for yesterday,return_orders
+laptop vs phone,compare_product
+i need toys,product_search
+compare price of products,compare_product
+hi man,greeting
+repeat again this item,order_again
+description quickly,product_details
+suggest something affordable now,product_recommendation
+product full breakdown,product_details
+can you show orders,know_orders
+view returns with order id,return_orders
+purchase item please now,buy_products
+cheap shoes online,product_search
+which is better product,compare_product
+order item immediately now,buy_products
+need returns asap,return_orders
+affordable watch online,product_search
+hello good evening,greeting
+show complete product details,product_details
+want cost details,product_price
+repeat item again now,order_again
+purchase product immediately now,buy_products
+can you show product info,product_details
+best phone price,product_price
+product internal details,product_details
+track current order,track_order
+please purchase item,buy_products
+list all return orders,return_orders
+item features,product_details
+suggest latest tablets,product_recommendation
+price immediately,product_price
+track package,track_order
+compare products urgently,compare_product
+recommend items for gaming,product_recommendation
+give deep product info,product_details
+order product urgently now,buy_products
+what is headphone cost,product_price
+return orders now,return_orders
+recommend popular watches,product_recommendation
+tell tablet cost,product_price
+recommend products,product_recommendation
+stop now,cancel_order
+show return items history,return_orders
+tablet details,product_details
+order again asap now,order_again
+compare gaming laptops,compare_product
+recommend something affordable,product_recommendation
+please compare these items,compare_product
+need keyboard now,product_search
+view my return history now please,return_orders
+show last orders,know_orders
+hey folks,greeting
+buy best keyboard now,buy_products
+repeat my last order please,order_again
+watch details,product_details
+recommend best keyboard,product_recommendation
+view return history urgently,return_orders
+abort request,cancel_order
+view previous return orders,return_orders
+info about item,product_details
+track package,track_order
+what's app,greeting
+repeat my purchase,order_again
+cost difference,product_price
+suggest popular products now,product_recommendation
+delete now,cancel_order
+amount,product_price
+cancel this order,cancel_order
+track my order,track_order
+abort order asap,cancel_order
+compare these two items,compare_product
+show purchase history,know_orders
+order again recent product please,order_again
+show returns with details,return_orders
+compare product features,compare_product
+buy laptop,buy_products
+need phone urgently,product_search
+order tracking info,track_order
+list my orders now,know_orders
+display returns now,return_orders
+hello how are you,greeting
+show item comparison,compare_product
+search bottles now,product_search
+list return history immediately,return_orders
+check order progress,track_order
+view returned items,return_orders
+purchase latest watch now,buy_products
+buy tablet for students,product_search
+buy chosen item again,order_again
+buy product urgently,buy_products
+phone under 20k,product_search
+reorder last bought product,order_again
+give cost summary,product_price
+cancel order instantly,cancel_order
+list recent orders,know_orders
+repeat recent order please,order_again
+give product info,product_details
+track delivery,track_order
+hey nice to meet you,greeting
+show purchase history,know_orders
+i need full info,product_details
+show orders quickly,know_orders
+price range,product_price
+order item from history,order_again
+hey good to see you,greeting
+budget headphones buy,product_search
+show all return history now,return_orders
+product full attributes,product_details
+remove now,cancel_order
+lowest monitor price,product_price
+search affordable watches,product_search
+order item right now please,order_again
+abort my purchase,cancel_order
+order check,track_order
+compare laptop pls,compare_product
+order best camera now,buy_products
+display return status list,return_orders
+hi how's it,greeting
+suggest best tablet,product_recommendation
+purchase watch under budget now,buy_products
+need my orders now,know_orders
+stop order,cancel_order
+compareproducts,compare_product
+recommend best watches for men,product_recommendation
+orderhistory,know_orders
+compare products now,compare_product
+abort my order,cancel_order
+order tracking,track_order
+hi help,greeting
+cost of this item,product_price
+display returns for yesterday,return_orders
+cheap keyboard price,product_price
+order status now please,track_order
+product features asap,product_details
+compare these two products,compare_product
+order latest products,buy_products
+list my returns now please,return_orders
+view order list,know_orders
+find cheap laptop asap,product_search
+give item attributes,product_details
+check order status,track_order
+cancel placed order,cancel_order
+hey everyone,greeting
+order again for this item,order_again
+hello good to see you,greeting
+repeat my order,order_again
+what are product specs,product_details
+hello there,greeting
+purchase best watch,buy_products
+recommend cheap watch,product_recommendation
+list orders asap,know_orders
+suggest latest tv,product_recommendation
+buy latest headphones now,buy_products
+search bottles now,product_search
+stop item,cancel_order
+comparison,compare_product
+want to repeat order,order_again
+suggest something cheap,product_recommendation
+product overview,product_details
+display my purchase history,know_orders
+hey how are you,greeting
+check my order,track_order
+stop process,cancel_order
+order item again now,order_again
+cancel my item,cancel_order
+recommend right now,product_recommendation
+bluetooth speaker cheap,product_search
+headphone cost now,product_price
+description of item,product_details
+recommend trending watches,product_recommendation
+order best camera,buy_products
+show me phones,product_search
+hi long time,greeting
+view all return orders,return_orders
+show orders immediately,know_orders
+hey glad to meet,greeting
+product description please now,product_details
+abort request,cancel_order
+suggest based on need,product_recommendation
+compare both products now,compare_product
+help me reorder item,order_again
+track progress,track_order
+tablet specs,product_details
+difference between items,compare_product
+please show my orders,know_orders
+kids toys buy,product_search
+show product comparison,compare_product
+cancel it,cancel_order
+compare reviews of products,compare_product
+remove my order,cancel_order
+find charger compatible device,product_search
+what is mouse cost,product_price
+hey everyone,greeting
+track order immediately,track_order
+buy tv under budget,buy_products
+check delivery status,track_order
+can you order again,order_again
+need product details,product_details
+recommend something high rated,product_recommendation
+item detailed breakdown,product_details
+order item asap now,buy_products
+how much tv cost,product_price
+reorder urgently,order_again
+find cheap laptop asap,product_search
+suggest best headphone,product_recommendation
+my orders,know_orders
+delete order,cancel_order
+recommend budget items,product_recommendation
+compare laptop models,compare_product
+repeat order please now,order_again
+cancel order asap,cancel_order
+product comparison,compare_product
+hey buddy,greeting
+suggest something good,product_recommendation
+keyboard cost breakdown,product_price
+hi man,greeting
+order chosen item again,order_again
+buy product urgently now,buy_products
+compare items quickly,compare_product
+purchase best mouse now,buy_products
+compare two products,compare_product
+order cheap monitor,buy_products
+give product details now,product_details
+macbook vs windows laptop,compare_product
+find laptop under 50000,product_search
+suggest something popular,product_recommendation
+need price info,product_price
+please provide product specs,product_details
+show orders quickly,know_orders
+cancel current order,cancel_order
+recommend laptop,product_recommendation
+compare specs of products,compare_product
+item deep features,product_details
+compare laptop under 50000,compare_product
+hi folks,greeting
+suggest products for gaming,product_recommendation
+compare camera under budget,compare_product
+order item quickly now,buy_products
+recommend products under 10000,product_recommendation
+compareitems,compare_product
+price for tablet,product_price
+buy trending headphones now,buy_products
+track parcel,track_order
+i want reorder,order_again
+compare tv under budget,compare_product
+tell headphone cost,product_price
+buy latest keyboard now,buy_products
+track my package,track_order
+suggest best mouse,product_recommendation
+show me order status,track_order
+hi what's going on,greeting
+order tablet under budget now,buy_products
+order product right now please,order_again
+compare best phones,compare_product
+find gaming mouse under price,product_search
+good evening,greeting
+order discounted products,buy_products
+i need full specs,product_details
+order popular tablet now,buy_products
+repeat chosen item again,order_again
+tv details,product_details
+order cheap camera,buy_products
+show last purchases,know_orders
+suggest something top rated,product_recommendation
+i want product price,product_price
+buy latest laptop now,buy_products
+product specification list,product_details
+order monitor for me,buy_products
+compare features of items,compare_product
+can you show orders,know_orders
+product deep specs,product_details
+order again fast,order_again
+order status now please,track_order
+search bluetooth speaker cheap,product_search
+tell monitor cost,product_price
+show item full breakdown,product_details
+abort my order,cancel_order
+recommend something under budget,product_recommendation
+delete now,cancel_order
+buy product using id,buy_products
+recommend headphone,product_recommendation
+where is package,track_order
+hello how are things,greeting
+order last item,order_again
+please show my orders,know_orders
+cancel order immediately,cancel_order
+maximum price,product_price
+fast charger buy,product_search
+show last purchases,know_orders
+suggest best phones for gaming,product_recommendation
+repeat my previous item now,order_again
+keyboard features,product_details
+order tracking info,track_order
+hello how's it,greeting
+order again using order id,order_again
+find charger compatible device,product_search
+price details now,product_price
+stop my order,cancel_order
+hey everyone,greeting
+recommend products for home,product_recommendation
+please reorder my last item,order_again
+display all orders,know_orders
+buy cheap tv,buy_products
+info quickly,product_details
+track my order status,track_order
+cost details now,product_price
+repeat product fast now,order_again
+abort now,cancel_order
+show me product description,product_details
+monitor price,product_price
+need to buy again,order_again
+show orders pls,know_orders
+please repeat my last order,order_again
+hi long time,greeting
+product comparison,compare_product
+stop req,cancel_order
+suggest something latest now,product_recommendation
+repeat order id now,order_again
+recommend best options now,product_recommendation
+delete my order,cancel_order
+cost information please,product_price
+suggest items,product_recommendation
+orderslist,know_orders
+track goods,track_order
+recommend items now,product_recommendation
+order product immediately now,buy_products
+hi good to see you,greeting
+mouse for gaming,product_search
+show previous orders,know_orders
+order my previous item now,order_again
+recommend something useful,product_recommendation
+difference,compare_product
+price details,product_price
+track it,track_order
+price for watch,product_price
+list last purchases,know_orders
+compare product features,compare_product
+mouse specs,product_details
+order status,track_order
+nike vs adidas shoes,compare_product
+please show my orders,know_orders
+suggest based on price,product_recommendation
+cancel recent order,cancel_order
+buy recent product again,order_again
+keyboard under budget,product_search
+suggest items now,product_recommendation
+track info,track_order
+double door fridge,product_search
+compare phone models,compare_product
+abort my order,cancel_order
+recommend best cameras for photography,product_recommendation
+product info asap,product_details
+i need toys,product_search
+hi folks,greeting
+display orders fast,know_orders
+compare these products,compare_product
+show laptop price,product_price
+check my order status,track_order
+product comparison,compare_product
+list last purchases,know_orders
+laptop specs,product_details
+reorder for this product,order_again
+contrast,compare_product
+order again for this product,order_again
+suggest top mouse now,product_recommendation
+abort req,cancel_order
+sofa set buy,product_search
+how much camera cost,product_price
+check order progress,track_order
+vs,compare_product
+order tracking status,track_order
+display order list,know_orders
+hi good to see you,greeting
+show product price,product_price
+buy shoes under 3000,product_search
+view all orders,know_orders
+buy best tv now,buy_products
+view all orders,know_orders
+reorder previous product,order_again
+order update,track_order
+order again immediately,order_again
+delete order,cancel_order
+i need fridge,product_search
+package tracking,track_order
+need speaker now,product_search
+product information,product_details
+hey bot,greeting
+i want recommendations,product_recommendation
+i want cancel order,cancel_order
+hello man,greeting
+recommend something cheap,product_recommendation
+order tracking status,track_order
+item specification details,product_details
+recommend trending products,product_recommendation
+track order,track_order
+search best phone for gaming,product_search
+hi team,greeting
+recommend quickly,product_recommendation
+order same product again,order_again
+hey you,greeting
+cancel now,cancel_order
+show watch price,product_price
+item internal details,product_details
+cost explanation,product_price
+stop req,cancel_order
+buy trending tv now,buy_products
+compare products urgently,compare_product
+hi how are you,greeting
+need keyboard now,product_search
+abort request,cancel_order
+detailed cost info,product_price
+recommend good cameras under budget,product_recommendation
+product specs please now,product_details
+track order now,track_order
+purchase mouse for me,buy_products
+headphone price breakdown,product_price
+stop order asap,cancel_order
+view orders urgently,know_orders
+package tracking,track_order
+hi help,greeting
+recommend trending cameras,product_recommendation
+phone under 20k,product_search
+track shipment asap,track_order
+price details please,product_price
+show all orders,know_orders
+cancel it,cancel_order
+iphone vs samsung,compare_product
+describe full product details,product_details
+compare these two products,compare_product
+price for headphone,product_price
+show me order status,track_order
+give item specs,product_details
+compare product,compare_product
+display all orders,know_orders
+cancel order instantly,cancel_order
+find tv for me,product_search
+track progress,track_order
+hey everyone,greeting
+show recent orders,know_orders
+mouse for gaming,product_search
+tablet cost range,product_price
+show me product features,product_details
+fast charger buy,product_search
+view last purchases,know_orders
+track progress,track_order
+hello what's up,greeting
+show my purchase history,know_orders
+buy phone now,product_search
+track shipment now,track_order
+stop req,cancel_order
+show my orders,know_orders
+android vs ios phone,compare_product
+ordersdata,know_orders
+monitor price breakdown,product_price
+hello friend,greeting
+features asap,product_details
+search fridge,product_search
+where is package,track_order
+display product full details,product_details
+view recent orders,know_orders
+hello how's it,greeting
+stop my order,cancel_order
+hey nice seeing you,greeting
+orders right now,know_orders
+suggest products for travel,product_recommendation
+buy clothes,product_search
+hello man,greeting
+track package,track_order
+search toys for kids,product_search
+compare features of items,compare_product
+keyboard details,product_details
+suggest low price items,product_recommendation
+abort request,cancel_order
+mouse for gaming,product_search
+cost asap,product_price
+compare phone under 20000,compare_product
+monitor for office,product_search
+suggest cheap tablet,product_recommendation
+tell me product details,product_details
+cancel my purchase now,cancel_order
+compare best laptops,compare_product
+track purchase,track_order
+mouse pricing details,product_price
+track package,track_order
+hello long time,greeting
+purchase product urgently now,buy_products
+suggest top items,product_recommendation
+track my item now,track_order
+purchase now,buy_products
+camera specs,product_details
+recommend trending laptops,product_recommendation
+hi what's up,greeting
+suggest camera,product_recommendation
+buy headphones under budget now,buy_products
+track shipment,track_order
+please display my orders,know_orders
+hi nice to meet,greeting
+track goods,track_order
+check my orders now,know_orders
+buy product please now,buy_products
+check my order status,track_order
+display order list,know_orders
+hey you,greeting
+show watches asap,product_search
+versus,compare_product
+purchase product with offer,buy_products
+laptop price,product_price
+suggest best mouse for gaming,product_recommendation
+features now,product_details
+find gaming mouse under price,product_search
+recommend popular keyboards,product_recommendation
+hey what's going on,greeting
+search camera,product_search
+track my order,track_order
+difference between two products,compare_product
+good morning,greeting
+cancel order today,cancel_order
+hi there,greeting
+track current order,track_order
+hello what's up,greeting
+find books for me,product_search
+recommend products for students,product_recommendation
+buy shoes under 3000,product_search
+purchase item urgently,buy_products
+stop my order,cancel_order
+lowest mouse price,product_price
+recommend cheap camera,product_recommendation
+compare laptop models,compare_product
+remove now,cancel_order
+compare items quickly,compare_product
+keyboard price now,product_price
+budget headphones buy,product_search
+good evening,greeting
+suggest products for home,product_recommendation
+cancel purchase,cancel_order
+suggest items under 20000,product_recommendation
+stop order,cancel_order
+iphone vs samsung,compare_product
+order tablet now please,buy_products
+show item specification list,product_details
+suggest reliable options for me,product_recommendation
+track my package,track_order
+i need toys,product_search
+buy product,buy_products
+check orders,know_orders
+track my shipment,track_order
+hi how's everything going,greeting
+monitor cost please,product_price
+hello good evening,greeting
+stop purchase,cancel_order
+recommend immediately,product_recommendation
+compare ratings of items,compare_product
+smart tv cheap,product_search
+buy product fast,buy_products
+show orders,know_orders
+hi how have you,greeting
+compare phone under 20000,compare_product
+cancel recent order,cancel_order
+buy under budget,buy_products
+hi help,greeting
+laptop pls,product_search
+stop now,cancel_order
+hey good to see you,greeting
+cancel process,cancel_order
+camera features,product_details
+list order history,know_orders
+hey what's going on,greeting
+stop it,cancel_order
+find books for learning,product_search
+buy latest tv now,buy_products
+compare budget items,compare_product
+find laptop under 50000,product_search
+compare two products for me,compare_product
+hello man,greeting
+difference between items,compare_product
+i want my order list,know_orders
+compare budget items,compare_product
+hi how you doing,greeting
+abort req,cancel_order
+please display my orders,know_orders
+compare features of items,compare_product
+hello there,greeting
+details of item,product_details
+remove order,cancel_order
+show me everything about product,product_details
+display my purchase history,know_orders
+product technical specs,product_details
+stop it,cancel_order
+hi help,greeting
+display recent orders,know_orders
+fast product features,product_details
+hello how are things,greeting
+list orders asap,know_orders
+find me shoes,product_search
+purchase product using id,buy_products
+abort order asap,cancel_order
+keyboard specs,product_details
+search fridge double door,product_search
+stop item,cancel_order
+compareitems,compare_product
+order camera,buy_products
+compare this and that,compare_product
+buy keyboard now please,buy_products
+abort order quickly,cancel_order
+show me product info,product_details
+order latest tablet now,buy_products
+good morning,greeting
+need shoes now,product_search
+display my purchase history,know_orders
+learning books online,product_search
+product data details,product_details
+can i see my orders,know_orders
+abort request,cancel_order
+compare best phones,compare_product
+my orders pls,know_orders
+buy item,buy_products
+which is better product,compare_product
+hey you,greeting
+product specification details,product_details
+view orders urgently,know_orders
+show item description,product_details
+difference,compare_product
+stop it,cancel_order
+item details,product_details
+list recent orders,know_orders
+product description,product_details
+cancel my purchase now,cancel_order
+view order list,know_orders
+hi good to see you,greeting
+buy best products,buy_products
+display all orders,know_orders
+order this product,buy_products
+cancel order before delivery,cancel_order
+buy tv for me,buy_products
+hey bot,greeting
+compare phone under 20000,compare_product
+stop order,cancel_order
+diff,compare_product
+purchase item asap now,buy_products
+show complete product info,product_details
+buy,buy_products
+hi how you doing,greeting
+can you buy product,buy_products
+view orders,know_orders
+cancel request,cancel_order
+list order history,know_orders
+difference between items,compare_product
+abort order quickly,cancel_order
+compare product,compare_product
+buy item right now please,buy_products
+list recent orders,know_orders
+item specs,product_details
+myorders,know_orders
+order products for me,buy_products
+check orders,know_orders
+hello good evening,greeting
+abort my order,cancel_order
+nike vs adidas shoes,compare_product
+hey how's your day,greeting
+product details asap,product_details
+good afternoon,greeting
+remove my order,cancel_order
+hello how you been,greeting
+display product full features,product_details
+hey greeting,greeting
+compare items fast,compare_product
+details of product,product_details
+abort request,cancel_order
+give item full explanation,product_details
+list my purchase history,know_orders
+purchase trending phone now,buy_products
+show internal item details,product_details
+cancel order right now,cancel_order
+buy popular laptop now,buy_products
+hi good to see you,greeting
+list order history,know_orders
+hey there,greeting
+description asap,product_details
+hi good morning,greeting
+remove now,cancel_order
+hi how's your day,greeting
+purchase top items,buy_products
+cancel my purchase now,cancel_order
+show my purchase history,know_orders
+buy keyboard under budget now,buy_products
+please show product specs,product_details
+hello folks,greeting
+show me my orders,know_orders
+buy items for me,buy_products
+watch specs,product_details
+display all orders,know_orders
+stop order urgently,cancel_order
+list orders asap,know_orders
+give item features,product_details
+order product right now please,buy_products
+hi good to see you,greeting
+give product specs,product_details
+purchase product please now,buy_products
+show my orders,know_orders
+can you give full details,product_details
+abort my order now,cancel_order
+orders please,know_orders
+product technical details,product_details
+list all orders,know_orders
+give product attributes,product_details
+abort order asap,cancel_order
+i want product details,product_details
+show me to buy product,buy_products
+cancel order instantly,cancel_order
+product specs,product_details
+please display my orders,know_orders
+details now,product_details
+list all orders,know_orders
+cancel this order now,cancel_order
+info asap,product_details
+cancel order asap,cancel_order
+headphone features,product_details
+ordersdata,know_orders
+remove now,cancel_order
+order right now,buy_products
+delete now,cancel_order
+info about product,product_details
+cancel request,cancel_order
+phone details,product_details
+i want to purchase item,buy_products
+display last purchases,know_orders
+stop it,cancel_order
+product internal features,product_details
+order trending camera now,buy_products
+please provide product features,product_details
+history,know_orders
+purchase latest items,buy_products
+display my orders now,know_orders
+display product full info,product_details
+list orders asap,know_orders
+cancel order before shipping,cancel_order
+stop my order,cancel_order
+stop req,cancel_order
+abort purchase,cancel_order
+stop order now,cancel_order
+delete my order,cancel_order
+delete now,cancel_order

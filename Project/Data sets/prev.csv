@@ -1,0 +1,1130 @@
+query,intent
+i need money back for order 3197,refund_request
+delivery is delayed,complaint
+hello,greeting
+how are you,small_talk
+good evening,greeting
+what's up,small_talk
+very bad quality product,complaint
+i want to return my item 2465,return_product
+track order number 1528,track_order
+i want a refund for order 8954,refund_request
+hello,greeting
+thank you,thanks
+can you assist me,help
+package arrived broken,complaint
+i want to cancel my order 1719,cancel_order
+order status,track_order
+please cancel order 2099,cancel_order
+i need help,help
+how's it going,small_talk
+i want to cancel my order 1991,cancel_order
+thank you,thanks
+how to return order 2023,return_product
+return product from order 9211,return_product
+i want to cancel my order 9365,cancel_order
+cancel order 8586,cancel_order
+very bad quality product,complaint
+looking for bluetooth speaker,product_search
+track my order,track_order
+do you have monitor,product_search
+how to return order 7495,return_product
+hey,greeting
+bye,goodbye
+show me monitor,product_search
+good afternoon,greeting
+cancel order 8207,cancel_order
+my product is damaged,complaint
+hello,greeting
+track my order,track_order
+have a good day,goodbye
+package arrived broken,complaint
+can you assist me,help
+how are you,small_talk
+i need help,help
+how are you,small_talk
+track order number 1462,track_order
+show me bluetooth speaker,product_search
+delivery is delayed,complaint
+what's up,small_talk
+i need money back for order 4691,refund_request
+track order number 7171,track_order
+see you,goodbye
+hey,greeting
+do you have phone,product_search
+i want to return my item 1743,return_product
+track order number 6625,track_order
+support please,help
+talk later,goodbye
+appreciate it,thanks
+looking for monitor,product_search
+please cancel order 4071,cancel_order
+cancel order 6582,cancel_order
+are you doing well,small_talk
+order status,track_order
+please cancel order 9017,cancel_order
+hello there,greeting
+thanks,thanks
+refund my order 7330,refund_request
+i want to return my item 2054,return_product
+what's up,small_talk
+check my order,track_order
+how's your day,small_talk
+i want to buy phone,product_search
+looking for keyboard,product_search
+very bad quality product,complaint
+i want to return my item 6710,return_product
+hi,greeting
+where is my order,track_order
+what's up,small_talk
+many thanks,thanks
+goodbye,goodbye
+see you,goodbye
+are you doing well,small_talk
+hi support,greeting
+have a good day,goodbye
+i want to buy gaming mouse,product_search
+return product from order 5883,return_product
+return product from order 3015,return_product
+hello,greeting
+where is my order,track_order
+good afternoon,greeting
+goodbye,goodbye
+bye,goodbye
+i need assistance,help
+i want to buy keyboard,product_search
+return product from order 5867,return_product
+cancel order 8287,cancel_order
+what's up,small_talk
+order status,track_order
+hello,greeting
+i want a refund for order 6070,refund_request
+search for phone,product_search
+hey team,greeting
+thank you,thanks
+can you assist me,help
+good afternoon,greeting
+looking for keyboard,product_search
+cancel order 7704,cancel_order
+goodbye,goodbye
+delivery is delayed,complaint
+delivery is delayed,complaint
+search for monitor,product_search
+are you doing well,small_talk
+hi,greeting
+i need money back for order 9677,refund_request
+thank you,thanks
+very bad quality product,complaint
+how to return order 2232,return_product
+i want to return my item 9798,return_product
+very bad quality product,complaint
+hello there,greeting
+good afternoon,greeting
+hello,greeting
+bye,goodbye
+support please,help
+cancel order 1156,cancel_order
+hi support,greeting
+track order number 1200,track_order
+i want to return my item 5800,return_product
+talk later,goodbye
+order status,track_order
+hey,greeting
+support please,help
+show me keyboard,product_search
+i want to return my item 6753,return_product
+track my order,track_order
+show me smartwatch,product_search
+search for monitor,product_search
+do you have keyboard,product_search
+do you have laptop,product_search
+return product from order 9067,return_product
+hello,greeting
+can you assist me,help
+can you assist me,help
+delivery is delayed,complaint
+check my order,track_order
+good morning,greeting
+are you doing well,small_talk
+bye,goodbye
+hey team,greeting
+how's it going,small_talk
+very bad quality product,complaint
+how to return order 9785,return_product
+cancel order 3737,cancel_order
+i need money back for order 7200,refund_request
+thanks,thanks
+i want a refund for order 1764,refund_request
+see you,goodbye
+how to return order 2074,return_product
+refund my order 6596,refund_request
+my product is damaged,complaint
+goodbye,goodbye
+can you assist me,help
+where is my order,track_order
+i want to cancel my order 4925,cancel_order
+i need help,help
+my order has not arrived yet,complaint
+hello,greeting
+help me with my order,help
+check my order,track_order
+talk later,goodbye
+i want to buy headphones,product_search
+appreciate it,thanks
+request refund for 1651,refund_request
+delivery is delayed,complaint
+i want a refund for order 7712,refund_request
+cancel order 6130,cancel_order
+please cancel order 9663,cancel_order
+goodbye,goodbye
+delivery is delayed,complaint
+please cancel order 9975,cancel_order
+help me with my order,help
+thanks a lot,thanks
+i want to return my item 1777,return_product
+see you,goodbye
+i want to return my item 2914,return_product
+delivery is delayed,complaint
+how's your day,small_talk
+where is my order,track_order
+request refund for 7991,refund_request
+are you doing well,small_talk
+support please,help
+my order has not arrived yet,complaint
+how's your day,small_talk
+track order number 8754,track_order
+track order number 4753,track_order
+i need assistance,help
+return product from order 9428,return_product
+support please,help
+where is my order,track_order
+hey team,greeting
+show me laptop,product_search
+hello there,greeting
+delivery is delayed,complaint
+cancel order 7683,cancel_order
+how's it going,small_talk
+package arrived broken,complaint
+what's up,small_talk
+package arrived broken,complaint
+i want to return my item 9928,return_product
+are you doing well,small_talk
+i need assistance,help
+package arrived broken,complaint
+package arrived broken,complaint
+how's your day,small_talk
+delivery is delayed,complaint
+cancel order 1320,cancel_order
+good morning,greeting
+request refund for 9571,refund_request
+how are you,small_talk
+search for headphones,product_search
+can you assist me,help
+thank you,thanks
+show me smartwatch,product_search
+request refund for 9298,refund_request
+delivery is delayed,complaint
+check my order,track_order
+see you,goodbye
+where is my order,track_order
+goodbye,goodbye
+request refund for 9782,refund_request
+good morning,greeting
+can you assist me,help
+what's up,small_talk
+appreciate it,thanks
+good evening,greeting
+i need help,help
+track my order,track_order
+many thanks,thanks
+i want a refund for order 2219,refund_request
+show me bluetooth speaker,product_search
+talk later,goodbye
+i want to return my item 8801,return_product
+return product from order 5299,return_product
+please cancel order 6194,cancel_order
+order status,track_order
+request refund for 3134,refund_request
+i want to return my item 9681,return_product
+thanks a lot,thanks
+show me bluetooth speaker,product_search
+please cancel order 5996,cancel_order
+i need help,help
+how are you,small_talk
+i want to return my item 1155,return_product
+what's up,small_talk
+bye,goodbye
+i need money back for order 9726,refund_request
+bye,goodbye
+good evening,greeting
+cancel order 4111,cancel_order
+check my order,track_order
+support please,help
+track my order,track_order
+i need assistance,help
+how's it going,small_talk
+track order number 8423,track_order
+refund my order 9829,refund_request
+return product from order 9852,return_product
+i want a refund for order 8407,refund_request
+how's it going,small_talk
+thanks,thanks
+how's it going,small_talk
+how to return order 5418,return_product
+hey,greeting
+delivery is delayed,complaint
+hello there,greeting
+return product from order 2291,return_product
+return product from order 3221,return_product
+my product is damaged,complaint
+how are you,small_talk
+how are you,small_talk
+i need money back for order 2326,refund_request
+appreciate it,thanks
+very bad quality product,complaint
+my product is damaged,complaint
+please cancel order 1823,cancel_order
+i want a refund for order 8261,refund_request
+return product from order 3883,return_product
+good morning,greeting
+i want to buy monitor,product_search
+see you,goodbye
+my product is damaged,complaint
+check my order,track_order
+check my order,track_order
+appreciate it,thanks
+refund my order 1948,refund_request
+my order has not arrived yet,complaint
+search for phone,product_search
+package arrived broken,complaint
+goodbye,goodbye
+track order number 5567,track_order
+i need money back for order 6856,refund_request
+bye,goodbye
+i want to cancel my order 7388,cancel_order
+my product is damaged,complaint
+i want to cancel my order 4598,cancel_order
+delivery is delayed,complaint
+package arrived broken,complaint
+thanks a lot,thanks
+many thanks,thanks
+my product is damaged,complaint
+goodbye,goodbye
+i need money back for order 3827,refund_request
+i need money back for order 7497,refund_request
+track my order,track_order
+help me with my order,help
+hi support,greeting
+goodbye,goodbye
+show me headphones,product_search
+please cancel order 5765,cancel_order
+cancel order 3152,cancel_order
+i want to buy keyboard,product_search
+how's it going,small_talk
+help me with my order,help
+good evening,greeting
+good afternoon,greeting
+what's up,small_talk
+cancel order 4510,cancel_order
+check my order,track_order
+are you doing well,small_talk
+delivery is delayed,complaint
+goodbye,goodbye
+do you have headphones,product_search
+i want to return my item 6672,return_product
+search for gaming mouse,product_search
+i want to cancel my order 6849,cancel_order
+order status,track_order
+are you doing well,small_talk
+i need money back for order 1457,refund_request
+how's it going,small_talk
+track order number 7830,track_order
+very bad quality product,complaint
+track order number 6987,track_order
+track my order,track_order
+how's your day,small_talk
+goodbye,goodbye
+good evening,greeting
+search for monitor,product_search
+i need money back for order 4952,refund_request
+i want to cancel my order 4178,cancel_order
+thanks,thanks
+do you have phone,product_search
+i need assistance,help
+how are you,small_talk
+talk later,goodbye
+refund my order 5114,refund_request
+bye,goodbye
+my product is damaged,complaint
+do you have keyboard,product_search
+goodbye,goodbye
+request refund for 7418,refund_request
+order status,track_order
+how's it going,small_talk
+my product is damaged,complaint
+please cancel order 1016,cancel_order
+delivery is delayed,complaint
+check my order,track_order
+cancel order 7710,cancel_order
+return product from order 9107,return_product
+refund my order 5596,refund_request
+help me with my order,help
+i need assistance,help
+search for headphones,product_search
+thank you,thanks
+have a good day,goodbye
+i want to cancel my order 2433,cancel_order
+cancel order 5253,cancel_order
+how's your day,small_talk
+cancel order 5341,cancel_order
+thanks,thanks
+track my order,track_order
+appreciate it,thanks
+where is my order,track_order
+track my order,track_order
+how are you,small_talk
+show me keyboard,product_search
+where is my order,track_order
+bye,goodbye
+i need help,help
+how are you,small_talk
+very bad quality product,complaint
+return product from order 3915,return_product
+bye,goodbye
+return product from order 2017,return_product
+delivery is delayed,complaint
+what's up,small_talk
+many thanks,thanks
+have a good day,goodbye
+refund my order 9220,refund_request
+return product from order 8137,return_product
+show me monitor,product_search
+support please,help
+i want a refund for order 2239,refund_request
+return product from order 4104,return_product
+check my order,track_order
+thanks a lot,thanks
+i want to return my item 2423,return_product
+how are you,small_talk
+my order has not arrived yet,complaint
+appreciate it,thanks
+i want a refund for order 8896,refund_request
+can you assist me,help
+goodbye,goodbye
+i want to buy gaming mouse,product_search
+i want a refund for order 7875,refund_request
+return product from order 5262,return_product
+thanks a lot,thanks
+talk later,goodbye
+track order number 2955,track_order
+hey,greeting
+i want to cancel my order 6022,cancel_order
+return product from order 3333,return_product
+request refund for 5487,refund_request
+appreciate it,thanks
+see you,goodbye
+many thanks,thanks
+i need help,help
+i need help,help
+cancel order 5755,cancel_order
+please cancel order 2602,cancel_order
+support please,help
+search for laptop,product_search
+delivery is delayed,complaint
+support please,help
+i want to buy keyboard,product_search
+show me headphones,product_search
+can you assist me,help
+thanks,thanks
+please cancel order 8445,cancel_order
+what's up,small_talk
+talk later,goodbye
+hello there,greeting
+very bad quality product,complaint
+please cancel order 8936,cancel_order
+support please,help
+search for monitor,product_search
+do you have bluetooth speaker,product_search
+see you,goodbye
+request refund for 3688,refund_request
+my order has not arrived yet,complaint
+i need money back for order 9332,refund_request
+please cancel order 3754,cancel_order
+good afternoon,greeting
+i want to return my item 6473,return_product
+support please,help
+bye,goodbye
+how to return order 8952,return_product
+show me laptop,product_search
+do you have headphones,product_search
+return product from order 8905,return_product
+how's it going,small_talk
+how to return order 1397,return_product
+delivery is delayed,complaint
+i need help,help
+looking for laptop,product_search
+hello,greeting
+check my order,track_order
+cancel order 4046,cancel_order
+please cancel order 6265,cancel_order
+how are you,small_talk
+hi,greeting
+i need assistance,help
+are you doing well,small_talk
+are you doing well,small_talk
+order status,track_order
+good evening,greeting
+my product is damaged,complaint
+how are you,small_talk
+i need assistance,help
+thanks a lot,thanks
+track order number 5857,track_order
+appreciate it,thanks
+how's it going,small_talk
+where is my order,track_order
+refund my order 4446,refund_request
+hello there,greeting
+thanks,thanks
+good evening,greeting
+where is my order,track_order
+appreciate it,thanks
+hi support,greeting
+how's it going,small_talk
+talk later,goodbye
+good afternoon,greeting
+appreciate it,thanks
+how's your day,small_talk
+return product from order 5224,return_product
+very bad quality product,complaint
+order status,track_order
+i want to buy monitor,product_search
+are you doing well,small_talk
+can you assist me,help
+how's your day,small_talk
+i need assistance,help
+check my order,track_order
+please cancel order 5523,cancel_order
+order status,track_order
+track order number 6039,track_order
+request refund for 8240,refund_request
+show me keyboard,product_search
+where is my order,track_order
+good afternoon,greeting
+order status,track_order
+show me keyboard,product_search
+i want a refund for order 2534,refund_request
+thanks a lot,thanks
+how are you,small_talk
+i need money back for order 7872,refund_request
+cancel order 3988,cancel_order
+hi support,greeting
+i want to cancel my order 4658,cancel_order
+support please,help
+i need money back for order 6532,refund_request
+do you have laptop,product_search
+have a good day,goodbye
+please cancel order 3320,cancel_order
+i need assistance,help
+support please,help
+are you doing well,small_talk
+i need assistance,help
+cancel order 1679,cancel_order
+hello,greeting
+hi support,greeting
+hey,greeting
+please cancel order 3431,cancel_order
+where is my order,track_order
+do you have gaming mouse,product_search
+do you have monitor,product_search
+i want to return my item 1287,return_product
+i want to buy keyboard,product_search
+my order has not arrived yet,complaint
+looking for phone,product_search
+i want a refund for order 8229,refund_request
+return product from order 7518,return_product
+hey,greeting
+track my order,track_order
+hey team,greeting
+i want a refund for order 6591,refund_request
+please cancel order 3573,cancel_order
+thanks,thanks
+can you assist me,help
+bye,goodbye
+return product from order 6624,return_product
+i want a refund for order 7304,refund_request
+how are you,small_talk
+how to return order 3676,return_product
+i need money back for order 8717,refund_request
+track my order,track_order
+request refund for 4008,refund_request
+appreciate it,thanks
+have a good day,goodbye
+hello,greeting
+i want to cancel my order 9386,cancel_order
+my product is damaged,complaint
+looking for bluetooth speaker,product_search
+how to return order 3506,return_product
+i need help,help
+cancel order 5136,cancel_order
+hey,greeting
+request refund for 5394,refund_request
+how to return order 3383,return_product
+track my order,track_order
+help me with my order,help
+how's your day,small_talk
+my order has not arrived yet,complaint
+where is my order,track_order
+thanks,thanks
+where is my order,track_order
+can you assist me,help
+search for headphones,product_search
+track my order,track_order
+i want a refund for order 9948,refund_request
+request refund for 8140,refund_request
+see you,goodbye
+i need money back for order 9765,refund_request
+do you have laptop,product_search
+looking for gaming mouse,product_search
+what's up,small_talk
+show me gaming mouse,product_search
+looking for headphones,product_search
+goodbye,goodbye
+how are you,small_talk
+looking for monitor,product_search
+help me with my order,help
+request refund for 2643,refund_request
+request refund for 8548,refund_request
+support please,help
+many thanks,thanks
+do you have headphones,product_search
+how to return order 9863,return_product
+package arrived broken,complaint
+cancel order 8668,cancel_order
+track my order,track_order
+package arrived broken,complaint
+i need help,help
+hi support,greeting
+appreciate it,thanks
+goodbye,goodbye
+hello,greeting
+search for keyboard,product_search
+show me monitor,product_search
+please cancel order 5137,cancel_order
+where is my order,track_order
+track order number 7269,track_order
+i want a refund for order 8328,refund_request
+do you have headphones,product_search
+i need help,help
+thanks a lot,thanks
+delivery is delayed,complaint
+support please,help
+goodbye,goodbye
+refund my order 6972,refund_request
+i want to buy gaming mouse,product_search
+i want to cancel my order 6920,cancel_order
+are you doing well,small_talk
+i want to return my item 1231,return_product
+good evening,greeting
+delivery is delayed,complaint
+hi support,greeting
+i need money back for order 6612,refund_request
+hey team,greeting
+many thanks,thanks
+i want a refund for order 3669,refund_request
+what's up,small_talk
+delivery is delayed,complaint
+where is my order,track_order
+i need money back for order 2075,refund_request
+show me phone,product_search
+i want to cancel my order 4889,cancel_order
+bye,goodbye
+hello there,greeting
+track order number 3953,track_order
+order status,track_order
+i need help,help
+package arrived broken,complaint
+bye,goodbye
+hello,greeting
+track my order,track_order
+search for phone,product_search
+how to return order 8326,return_product
+package arrived broken,complaint
+cancel order 9907,cancel_order
+track order number 5132,track_order
+thanks,thanks
+good morning,greeting
+bye,goodbye
+have a good day,goodbye
+see you,goodbye
+track my order,track_order
+help me with my order,help
+order status,track_order
+my product is damaged,complaint
+delivery is delayed,complaint
+refund my order 5315,refund_request
+can you assist me,help
+cancel order 8113,cancel_order
+cancel order 7109,cancel_order
+bye,goodbye
+are you doing well,small_talk
+cancel order 7730,cancel_order
+return product from order 3901,return_product
+i need money back for order 9535,refund_request
+hey team,greeting
+search for keyboard,product_search
+show me gaming mouse,product_search
+i need money back for order 6019,refund_request
+check my order,track_order
+track my order,track_order
+goodbye,goodbye
+do you have gaming mouse,product_search
+do you have headphones,product_search
+bye,goodbye
+help me with my order,help
+cancel order 6807,cancel_order
+how are you,small_talk
+track my order,track_order
+i want to cancel my order 7579,cancel_order
+hi,greeting
+i need assistance,help
+do you have bluetooth speaker,product_search
+hey,greeting
+are you doing well,small_talk
+i need help,help
+are you doing well,small_talk
+package arrived broken,complaint
+help me with my order,help
+request refund for 9592,refund_request
+show me keyboard,product_search
+track my order,track_order
+track order number 3577,track_order
+i want to cancel my order 4177,cancel_order
+i want to buy monitor,product_search
+hello,greeting
+cancel order 5013,cancel_order
+i need help,help
+my order has not arrived yet,complaint
+i want to cancel my order 3019,cancel_order
+request refund for 3657,refund_request
+thanks a lot,thanks
+i want a refund for order 4485,refund_request
+search for keyboard,product_search
+cancel order 9515,cancel_order
+hey team,greeting
+please cancel order 6934,cancel_order
+do you have keyboard,product_search
+what's up,small_talk
+return product from order 8587,return_product
+i want to cancel my order 9959,cancel_order
+i want to return my item 2399,return_product
+hello,greeting
+track order number 7484,track_order
+are you doing well,small_talk
+very bad quality product,complaint
+are you doing well,small_talk
+thanks,thanks
+do you have laptop,product_search
+track my order,track_order
+return product from order 1082,return_product
+looking for keyboard,product_search
+package arrived broken,complaint
+how are you,small_talk
+order status,track_order
+many thanks,thanks
+good morning,greeting
+delivery is delayed,complaint
+where is my order,track_order
+i need money back for order 5558,refund_request
+track order number 7932,track_order
+hi,greeting
+how's your day,small_talk
+package arrived broken,complaint
+how's it going,small_talk
+are you doing well,small_talk
+i want to cancel my order 5567,cancel_order
+order status,track_order
+how's it going,small_talk
+hi,greeting
+hi support,greeting
+goodbye,goodbye
+have a good day,goodbye
+support please,help
+request refund for 5410,refund_request
+my order has not arrived yet,complaint
+i need money back for order 6852,refund_request
+thank you,thanks
+i want to cancel my order 3033,cancel_order
+track order number 1501,track_order
+request refund for 3182,refund_request
+i want to cancel my order 4979,cancel_order
+package arrived broken,complaint
+i need money back for order 3156,refund_request
+where is my order,track_order
+delivery is delayed,complaint
+my order has not arrived yet,complaint
+where is my order,track_order
+package arrived broken,complaint
+can you assist me,help
+i want to cancel my order 4814,cancel_order
+talk later,goodbye
+talk later,goodbye
+good afternoon,greeting
+how's it going,small_talk
+what's up,small_talk
+hey,greeting
+i want to cancel my order 5945,cancel_order
+order status,track_order
+how to return order 9298,return_product
+support please,help
+i want to cancel my order 7073,cancel_order
+i need assistance,help
+thanks a lot,thanks
+i need money back for order 7511,refund_request
+request refund for 7440,refund_request
+refund my order 3364,refund_request
+i want to return my item 4602,return_product
+i want to return my item 6248,return_product
+talk later,goodbye
+support please,help
+return product from order 4693,return_product
+how to return order 4054,return_product
+how's your day,small_talk
+help me with my order,help
+hi,greeting
+good evening,greeting
+cancel order 4336,cancel_order
+my order has not arrived yet,complaint
+request refund for 1955,refund_request
+looking for monitor,product_search
+please cancel order 8738,cancel_order
+talk later,goodbye
+i want to cancel my order 7849,cancel_order
+hey team,greeting
+refund my order 4048,refund_request
+thanks a lot,thanks
+i want to cancel my order 7511,cancel_order
+search for phone,product_search
+return product from order 2286,return_product
+hi,greeting
+what's up,small_talk
+appreciate it,thanks
+i want to cancel my order 8406,cancel_order
+i want to cancel my order 2573,cancel_order
+thanks a lot,thanks
+show me monitor,product_search
+support please,help
+i need help,help
+check my order,track_order
+i need assistance,help
+i want to return my item 1658,return_product
+i want to cancel my order 6425,cancel_order
+request refund for 6183,refund_request
+how's it going,small_talk
+track my order,track_order
+very bad quality product,complaint
+i need assistance,help
+delivery is delayed,complaint
+help me with my order,help
+appreciate it,thanks
+how to return order 5419,return_product
+what's up,small_talk
+support please,help
+see you,goodbye
+i want to buy bluetooth speaker,product_search
+i need money back for order 5736,refund_request
+how to return order 4779,return_product
+track my order,track_order
+how to return order 5737,return_product
+track order number 1844,track_order
+i want to cancel my order 8301,cancel_order
+hello there,greeting
+help me with my order,help
+hello,greeting
+i want a refund for order 1269,refund_request
+refund my order 8869,refund_request
+i need money back for order 2268,refund_request
+i need money back for order 7466,refund_request
+talk later,goodbye
+appreciate it,thanks
+i need help,help
+request refund for 5925,refund_request
+goodbye,goodbye
+track my order,track_order
+how are you,small_talk
+package arrived broken,complaint
+return product from order 5917,return_product
+cancel order 3922,cancel_order
+thanks a lot,thanks
+many thanks,thanks
+looking for keyboard,product_search
+i want to return my item 8606,return_product
+how to return order 2151,return_product
+request refund for 7481,refund_request
+can you assist me,help
+i need help,help
+looking for gaming mouse,product_search
+i want to cancel my order 9254,cancel_order
+track order number 2124,track_order
+i need assistance,help
+can you assist me,help
+how's it going,small_talk
+search for monitor,product_search
+hey team,greeting
+goodbye,goodbye
+i want to buy phone,product_search
+show me monitor,product_search
+i want to return my item 7080,return_product
+refund my order 9403,refund_request
+show me smartwatch,product_search
+i want to buy smartwatch,product_search
+search for smartwatch,product_search
+i want to return my item 1510,return_product
+track order number 7961,track_order
+check my order,track_order
+my product is damaged,complaint
+hi support,greeting
+i want to buy bluetooth speaker,product_search
+thank you,thanks
+looking for gaming mouse,product_search
+very bad quality product,complaint
+delivery is delayed,complaint
+very bad quality product,complaint
+return product from order 1194,return_product
+see you,goodbye
+return product from order 5626,return_product
+search for smartwatch,product_search
+i need help,help
+appreciate it,thanks
+support please,help
+i need money back for order 2911,refund_request
+package arrived broken,complaint
+thanks a lot,thanks
+i want to cancel my order 9166,cancel_order
+i need money back for order 2174,refund_request
+i want to return my item 3643,return_product
+hey,greeting
+how's your day,small_talk
+i want a refund for order 5750,refund_request
+refund my order 7042,refund_request
+request refund for 5487,refund_request
+appreciate it,thanks
+i want to cancel my order 2157,cancel_order
+thanks,thanks
+check my order,track_order
+many thanks,thanks
+track order number 1964,track_order
+i want to return my item 8691,return_product
+cancel order 2702,cancel_order
+how to return order 6941,return_product
+how's your day,small_talk
+i want to return my item 6883,return_product
+i want to buy bluetooth speaker,product_search
+appreciate it,thanks
+return product from order 5776,return_product
+package arrived broken,complaint
+how's your day,small_talk
+track my order,track_order
+support please,help
+how to return order 7260,return_product
+i want a refund for order 9344,refund_request
+cancel order 4437,cancel_order
+thanks,thanks
+how's it going,small_talk
+search for smartwatch,product_search
+what's up,small_talk
+track order number 4408,track_order
+i want to buy keyboard,product_search
+hello,greeting
+good afternoon,greeting
+request refund for 6047,refund_request
+i want to cancel my order 3617,cancel_order
+how's your day,small_talk
+where is my order,track_order
+order status,track_order
+where is my order,track_order
+package arrived broken,complaint
+thank you,thanks
+where is my order,track_order
+support please,help
+cancel order 5941,cancel_order
+how's your day,small_talk
+are you doing well,small_talk
+can you assist me,help
+i want a refund for order 4339,refund_request
+many thanks,thanks
+thank you,thanks
+help me with my order,help
+see you,goodbye
+looking for keyboard,product_search
+where is my order,track_order
+my product is damaged,complaint
+thanks,thanks
+i need assistance,help
+package arrived broken,complaint
+delivery is delayed,complaint
+my order has not arrived yet,complaint
+cancel order 4735,cancel_order
+i want a refund for order 6508,refund_request
+thanks a lot,thanks
+how to return order 7139,return_product
+i want to return my item 5849,return_product
+bye,goodbye
+i want to buy bluetooth speaker,product_search
+check my order,track_order
+very bad quality product,complaint
+search for bluetooth speaker,product_search
+i want to return my item 3814,return_product
+i want to buy monitor,product_search
+thanks,thanks
+please cancel order 4621,cancel_order
+return product from order 6011,return_product
+good afternoon,greeting
+please cancel order 4072,cancel_order
+show me monitor,product_search
+i need help,help
+how to return order 8492,return_product
+do you have bluetooth speaker,product_search
+i want to return my item 4356,return_product
+thanks a lot,thanks
+i need help,help
+my product is damaged,complaint
+are you doing well,small_talk
+i want to return my item 9388,return_product
+hello,greeting
+track order number 7663,track_order
+i need help,help
+goodbye,goodbye
+thanks a lot,thanks
+i need money back for order 2604,refund_request
+check my order,track_order
+track order number 5718,track_order
+i need assistance,help
+looking for keyboard,product_search
+my product is damaged,complaint
+refund my order 1668,refund_request
+my product is damaged,complaint
+request refund for 9057,refund_request
+do you have headphones,product_search
+return product from order 6338,return_product
+how's your day,small_talk
+i need assistance,help
+return product from order 9806,return_product
+appreciate it,thanks
+show me smartwatch,product_search
+how to return order 8612,return_product
+order status,track_order
+where is my order,track_order
+my order has not arrived yet,complaint
+i want to return my item 1705,return_product
+where is my order,track_order
+i need money back for order 2904,refund_request
+have a good day,goodbye
+i want to return my item 8308,return_product
+i need help,help
+support please,help
+i want to cancel my order 6351,cancel_order
+help me with my order,help
+goodbye,goodbye
+very bad quality product,complaint
+i want to cancel my order 7203,cancel_order
+package arrived broken,complaint
+do you have phone,product_search
+show me laptop,product_search
+i want to cancel my order 1710,cancel_order
+good evening,greeting
+request refund for 1759,refund_request
+hello there,greeting
+looking for gaming mouse,product_search
+please cancel order 4047,cancel_order
+are you doing well,small_talk
+how's your day,small_talk
+appreciate it,thanks
+good evening,greeting
+show me smartwatch,product_search
+looking for monitor,product_search
+request refund for 1744,refund_request
+my product is damaged,complaint
+hey team,greeting
+support please,help
+goodbye,goodbye
+delivery is delayed,complaint
+appreciate it,thanks
+show me bluetooth speaker,product_search
+hey,greeting
+how to return order 5474,return_product
+how's your day,small_talk
+return product from order 8725,return_product
+track order number 3270,track_order
+request refund for 4754,refund_request
+show me phone,product_search
+show me laptop,product_search
+how are you,small_talk
+good morning,greeting
+good evening,greeting
+what's up,small_talk
+do you have bluetooth speaker,product_search
+many thanks,thanks
+track order number 4929,track_order
+please cancel order 8329,cancel_order
+looking for bluetooth speaker,product_search
+see you,goodbye
+i want to return my item 1147,return_product
+please cancel order 1816,cancel_order
+where is my order,track_order
+return product from order 1261,return_product
+thanks,thanks
+what's up,small_talk
+thanks,thanks
+return product from order 6667,return_product
+where is my order,track_order
+show me gaming mouse,product_search
+please cancel order 1823,cancel_order
+i want to buy laptop,product_search
+track my order,track_order
+return product from order 4674,return_product
+good morning,greeting
+i want to buy keyboard,product_search
+hey team,greeting
+hey team,greeting
+order status,track_order
+do you have smartwatch,product_search
+return product from order 8299,return_product
+thanks,thanks
+where is my order,track_order
+goodbye,goodbye
+thank you,thanks
+looking for phone,product_search
+bye,goodbye
+my order has not arrived yet,complaint
+bye,goodbye
+return product from order 8190,return_product
+how's your day,small_talk
+hi,greeting
+hello,greeting
+hey,greeting
+track,track_order
+order status,track_order
+status,track_order
+where,track_order
+check,track_order
+cancel,cancel_order
+cancel order,cancel_order
+stop,cancel_order
+abort,cancel_order
+refund,refund_request
+money back,refund_request
+return,return_product
+return item,return_product
+laptop,product_search
+headphones,product_search
+phone,product_search
+product,product_search
+complaint,complaint
+problem,complaint
+help,help
+support,help
+thanks,thanks
+thank you,thanks
+bye,goodbye
+goodbye,goodbye
+how are you,small_talk

@@ -1,0 +1,481 @@
+query,intent
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hi,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hello,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+hey there,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good evening,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+good afternoon,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hello team,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+hey support,greeting
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+where is my order,track_order
+track order 1002,track_order
+track order 1002,track_order
+track order 1002,track_order
+track order 1004,track_order
+track order 1001,track_order
+track order 1002,track_order
+track order 1002,track_order
+track order 1001,track_order
+track order 1001,track_order
+track order 1001,track_order
+track order 1002,track_order
+track order 1002,track_order
+track order 1001,track_order
+track order 1004,track_order
+track order 1002,track_order
+track order 1001,track_order
+track order 1004,track_order
+track order 1003,track_order
+track order 1004,track_order
+track order 1002,track_order
+check status of order 1001,track_order
+check status of order 1001,track_order
+check status of order 1003,track_order
+check status of order 1003,track_order
+check status of order 1002,track_order
+check status of order 1003,track_order
+check status of order 1004,track_order
+check status of order 1003,track_order
+check status of order 1004,track_order
+check status of order 1004,track_order
+check status of order 1002,track_order
+check status of order 1004,track_order
+check status of order 1004,track_order
+check status of order 1001,track_order
+check status of order 1003,track_order
+check status of order 1003,track_order
+check status of order 1002,track_order
+check status of order 1003,track_order
+check status of order 1004,track_order
+check status of order 1003,track_order
+order 1002 status,track_order
+order 1002 status,track_order
+order 1002 status,track_order
+order 1002 status,track_order
+order 1004 status,track_order
+order 1002 status,track_order
+order 1002 status,track_order
+order 1004 status,track_order
+order 1001 status,track_order
+order 1002 status,track_order
+order 1003 status,track_order
+order 1001 status,track_order
+order 1004 status,track_order
+order 1004 status,track_order
+order 1004 status,track_order
+order 1003 status,track_order
+order 1001 status,track_order
+order 1003 status,track_order
+order 1003 status,track_order
+order 1001 status,track_order
+can you track order 1002,track_order
+can you track order 1004,track_order
+can you track order 1001,track_order
+can you track order 1002,track_order
+can you track order 1002,track_order
+can you track order 1001,track_order
+can you track order 1003,track_order
+can you track order 1004,track_order
+can you track order 1003,track_order
+can you track order 1002,track_order
+can you track order 1004,track_order
+can you track order 1001,track_order
+can you track order 1002,track_order
+can you track order 1001,track_order
+can you track order 1003,track_order
+can you track order 1002,track_order
+can you track order 1002,track_order
+can you track order 1003,track_order
+can you track order 1001,track_order
+can you track order 1004,track_order
+cancel my order 1002,cancel_order
+cancel my order 1003,cancel_order
+cancel my order 1003,cancel_order
+cancel my order 1001,cancel_order
+cancel my order 1002,cancel_order
+cancel my order 1003,cancel_order
+cancel my order 1001,cancel_order
+cancel my order 1004,cancel_order
+cancel my order 1003,cancel_order
+cancel my order 1003,cancel_order
+cancel my order 1003,cancel_order
+cancel my order 1002,cancel_order
+cancel my order 1003,cancel_order
+cancel my order 1003,cancel_order
+cancel my order 1003,cancel_order
+cancel my order 1003,cancel_order
+cancel my order 1001,cancel_order
+cancel my order 1001,cancel_order
+cancel my order 1001,cancel_order
+cancel my order 1001,cancel_order
+i want to cancel order 1001,cancel_order
+i want to cancel order 1002,cancel_order
+i want to cancel order 1004,cancel_order
+i want to cancel order 1004,cancel_order
+i want to cancel order 1003,cancel_order
+i want to cancel order 1004,cancel_order
+i want to cancel order 1003,cancel_order
+i want to cancel order 1003,cancel_order
+i want to cancel order 1002,cancel_order
+i want to cancel order 1001,cancel_order
+i want to cancel order 1004,cancel_order
+i want to cancel order 1003,cancel_order
+i want to cancel order 1004,cancel_order
+i want to cancel order 1001,cancel_order
+i want to cancel order 1002,cancel_order
+i want to cancel order 1004,cancel_order
+i want to cancel order 1002,cancel_order
+i want to cancel order 1002,cancel_order
+i want to cancel order 1004,cancel_order
+i want to cancel order 1003,cancel_order
+please cancel order 1001,cancel_order
+please cancel order 1001,cancel_order
+please cancel order 1004,cancel_order
+please cancel order 1003,cancel_order
+please cancel order 1004,cancel_order
+please cancel order 1002,cancel_order
+please cancel order 1002,cancel_order
+please cancel order 1004,cancel_order
+please cancel order 1002,cancel_order
+please cancel order 1002,cancel_order
+please cancel order 1004,cancel_order
+please cancel order 1003,cancel_order
+please cancel order 1001,cancel_order
+please cancel order 1003,cancel_order
+please cancel order 1001,cancel_order
+please cancel order 1001,cancel_order
+please cancel order 1001,cancel_order
+please cancel order 1003,cancel_order
+please cancel order 1001,cancel_order
+please cancel order 1003,cancel_order
+stop order 1001,cancel_order
+stop order 1003,cancel_order
+stop order 1004,cancel_order
+stop order 1001,cancel_order
+stop order 1004,cancel_order
+stop order 1004,cancel_order
+stop order 1004,cancel_order
+stop order 1001,cancel_order
+stop order 1002,cancel_order
+stop order 1002,cancel_order
+stop order 1004,cancel_order
+stop order 1004,cancel_order
+stop order 1003,cancel_order
+stop order 1002,cancel_order
+stop order 1004,cancel_order
+stop order 1001,cancel_order
+stop order 1004,cancel_order
+stop order 1003,cancel_order
+stop order 1001,cancel_order
+stop order 1002,cancel_order
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+i need refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+how do i get refund,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund process,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+refund status,refund_info
+show me headphones,product_search
+show me mobile,product_search
+show me headphones,product_search
+show me shoes,product_search
+show me headphones,product_search
+show me shoes,product_search
+show me laptop,product_search
+show me shoes,product_search
+show me mobile,product_search
+show me shoes,product_search
+show me laptop,product_search
+show me laptop,product_search
+show me shoes,product_search
+show me shoes,product_search
+show me mobile,product_search
+show me headphones,product_search
+show me shoes,product_search
+show me mobile,product_search
+show me shoes,product_search
+show me mobile,product_search
+i need mobile,product_search
+i need shoes,product_search
+i need laptop,product_search
+i need mobile,product_search
+i need laptop,product_search
+i need laptop,product_search
+i need headphones,product_search
+i need shoes,product_search
+i need headphones,product_search
+i need shoes,product_search
+i need laptop,product_search
+i need mobile,product_search
+i need mobile,product_search
+i need headphones,product_search
+i need laptop,product_search
+i need shoes,product_search
+i need shoes,product_search
+i need shoes,product_search
+i need shoes,product_search
+i need laptop,product_search
+do you have shoes,product_search
+do you have mobile,product_search
+do you have shoes,product_search
+do you have headphones,product_search
+do you have headphones,product_search
+do you have headphones,product_search
+do you have shoes,product_search
+do you have shoes,product_search
+do you have mobile,product_search
+do you have mobile,product_search
+do you have shoes,product_search
+do you have shoes,product_search
+do you have shoes,product_search
+do you have headphones,product_search
+do you have mobile,product_search
+do you have headphones,product_search
+do you have laptop,product_search
+do you have laptop,product_search
+do you have shoes,product_search
+do you have headphones,product_search
+looking for headphones,product_search
+looking for mobile,product_search
+looking for headphones,product_search
+looking for headphones,product_search
+looking for laptop,product_search
+looking for mobile,product_search
+looking for headphones,product_search
+looking for shoes,product_search
+looking for mobile,product_search
+looking for laptop,product_search
+looking for laptop,product_search
+looking for shoes,product_search
+looking for shoes,product_search
+looking for headphones,product_search
+looking for mobile,product_search
+looking for shoes,product_search
+looking for headphones,product_search
+looking for laptop,product_search
+looking for mobile,product_search
+looking for shoes,product_search

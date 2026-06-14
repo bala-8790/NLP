@@ -1,0 +1,920 @@
+query,intent
+hello,greeting
+hi,greeting
+hey,greeting
+helo,greeting
+hii,greeting
+hey there,greeting
+good morning,greeting
+good evening,greeting
+yo,greeting
+hello bot,greeting
+hi bot,greeting
+hey assistant,greeting
+hello there,greeting
+hi there,greeting
+hey buddy,greeting
+greetings,greeting
+hello again,greeting
+hlo,greeting
+heyy,greeting
+hiii,greeting
+yo bro,greeting
+sup,greeting
+what's up hello,greeting
+good day,greeting
+hi dude,greeting
+hello friend,greeting
+hey bro,greeting
+hi dear,greeting
+hello system,greeting
+hey chatbot,greeting
+hello ai,greeting
+hi ai,greeting
+hey ai,greeting
+good afternoon,greeting
+hello sir,greeting
+hi sir,greeting
+hey sir,greeting
+hello madam,greeting
+hi madam,greeting
+hey madam,greeting
+hello again bot,greeting
+hi once again,greeting
+hey again,greeting
+good to see you,greeting
+nice to meet you,greeting
+hey what's up,greeting
+hello what's up,greeting
+hi what's up,greeting
+hey hello,greeting
+hi hello,greeting
+yo hello,greeting
+hello hi,greeting
+hey hi,greeting
+greeting,greeting
+start chat,greeting
+begin,greeting
+open chat,greeting
+launch,greeting
+wake up,greeting
+are you there,greeting
+hey you,greeting
+hi you,greeting
+hello you,greeting
+yo man,greeting
+yo dude,greeting
+hi bro,greeting
+hey broo,greeting
+heloo,greeting
+hiiiii,greeting
+heyyyy,greeting
+hiya,greeting
+heyya,greeting
+hello mate,greeting
+hi mate,greeting
+hey mate,greeting
+hello buddy,greeting
+hi buddy,greeting
+hey buddy again,greeting
+greetings bot,greeting
+greetings ai,greeting
+hey assistant hi,greeting
+hi assistant hello,greeting
+hello assistant hi,greeting
+hi system,greeting
+hey system,greeting
+hello system again,greeting
+hi chatbot,greeting
+hey chatbot,greeting
+hello chatbot,greeting
+start conversation,greeting
+begin chat,greeting
+initiate chat,greeting
+hi again,greeting
+hello again again,greeting
+hey again again,greeting
+show my orders,show_orders
+show orders,show_orders
+my orders,show_orders
+list my orders,show_orders
+order history,show_orders
+display my orders,show_orders
+what are my orders,show_orders
+can you show my orders,show_orders
+i want to see my orders,show_orders
+give my order list,show_orders
+show all orders,show_orders
+list all orders,show_orders
+display orders,show_orders
+orders list,show_orders
+my order list,show_orders
+get my orders,show_orders
+fetch my orders,show_orders
+show previous orders,show_orders
+past orders,show_orders
+recent orders,show_orders
+orders i placed,show_orders
+orders info,show_orders
+orders details,show_orders
+view orders,show_orders
+see my orders,show_orders
+see orders,show_orders
+show purchase history,show_orders
+purchase history,show_orders
+my purchases,show_orders
+list purchases,show_orders
+show bought items,show_orders
+what did i order,show_orders
+show order data,show_orders
+orders please,show_orders
+display all my orders,show_orders
+list everything i ordered,show_orders
+show my purchases,show_orders
+show all purchases,show_orders
+see purchase history,show_orders
+order summary,show_orders
+give order summary,show_orders
+show order summary,show_orders
+order records,show_orders
+my order records,show_orders
+get order records,show_orders
+display records,show_orders
+order list please,show_orders
+orders please show,show_orders
+list order details,show_orders
+order information,show_orders
+my order info,show_orders
+display order info,show_orders
+view order history,show_orders
+order history please,show_orders
+see history,show_orders
+purchase list,show_orders
+items i bought,show_orders
+bought items list,show_orders
+order overview,show_orders
+my order overview,show_orders
+show everything i ordered,show_orders
+orders now,show_orders
+check my orders,show_orders
+check orders,show_orders
+list orders now,show_orders
+get orders now,show_orders
+fetch orders now,show_orders
+show orders now,show_orders
+display orders now,show_orders
+orders status list,show_orders
+order items list,show_orders
+show items ordered,show_orders
+list items ordered,show_orders
+my items list,show_orders
+ordered items,show_orders
+display ordered items,show_orders
+show ordered items,show_orders
+orders data,show_orders
+my orders data,show_orders
+fetch order data,show_orders
+show data orders,show_orders
+order report,show_orders
+my order report,show_orders
+show report orders,show_orders
+display report,show_orders
+orders log,show_orders
+my orders log,show_orders
+fetch logs,show_orders
+order logs,show_orders
+orders history list,show_orders
+history orders,show_orders
+show order history list,show_orders
+display order history list,show_orders
+orders history now,show_orders
+track my order,track_order
+where is my order,track_order
+order status,track_order
+track order O12345,track_order
+status of my order,track_order
+check order status,track_order
+where is order O12345,track_order
+track this order,track_order
+locate my order,track_order
+order tracking,track_order
+track package,track_order
+track shipment,track_order
+order location,track_order
+find my order,track_order
+track delivery,track_order
+delivery status,track_order
+shipment status,track_order
+where is my package,track_order
+track order now,track_order
+track my package,track_order
+status update,track_order
+order progress,track_order
+delivery progress,track_order
+track shipping,track_order
+shipping status,track_order
+shipment tracking,track_order
+where is my delivery,track_order
+order tracking info,track_order
+track order details,track_order
+find order status,track_order
+check delivery status,track_order
+track item,track_order
+item tracking,track_order
+delivery tracking,track_order
+track this package,track_order
+locate package,track_order
+locate shipment,track_order
+track order id,track_order
+where is shipment,track_order
+order tracking please,track_order
+shipment location,track_order
+delivery location,track_order
+track it,track_order
+where is it,track_order
+track my item,track_order
+check tracking,track_order
+order current status,track_order
+track order please,track_order
+delivery update,track_order
+shipping update,track_order
+shipment update,track_order
+where is order,track_order
+track order O00012345,track_order
+order tracking O00012345,track_order
+status O00012345,track_order
+track id O00012345,track_order
+order O00012345 status,track_order
+where is O00012345,track_order
+track order id O00012345,track_order
+check O00012345,track_order
+track order number,track_order
+order tracking number,track_order
+shipment number tracking,track_order
+track by id,track_order
+order id tracking,track_order
+track order number now,track_order
+delivery tracking now,track_order
+shipment tracking now,track_order
+track shipment now,track_order
+find shipment now,track_order
+locate shipment now,track_order
+track delivery now,track_order
+find delivery now,track_order
+locate delivery now,track_order
+check order progress,track_order
+track item status,track_order
+item delivery status,track_order
+shipment delivery status,track_order
+order arrival status,track_order
+delivery arrival status,track_order
+track arrival,track_order
+check arrival,track_order
+locate arrival,track_order
+find arrival,track_order
+track parcel,track_order
+parcel tracking,track_order
+parcel status,track_order
+where is parcel,track_order
+parcel location,track_order
+cancel my order,cancel_order
+cancel order O12345,cancel_order
+i want to cancel order,cancel_order
+please cancel my order,cancel_order
+cancel this order,cancel_order
+i need to cancel,cancel_order
+remove my order,cancel_order
+stop my order,cancel_order
+cancel it,cancel_order
+order cancel request,cancel_order
+cancel my purchase,cancel_order
+cancel item,cancel_order
+cancel order now,cancel_order
+cancel order please,cancel_order
+cancel this purchase,cancel_order
+i dont want this order,cancel_order
+abort my order,cancel_order
+delete my order,cancel_order
+terminate order,cancel_order
+cancel order immediately,cancel_order
+stop delivery,cancel_order
+cancel shipment,cancel_order
+cancel product,cancel_order
+i want to stop order,cancel_order
+cancel order id,cancel_order
+cancel O00012345,cancel_order
+remove order O12345,cancel_order
+cancel order number,cancel_order
+cancel order quickly,cancel_order
+cancel order asap,cancel_order
+cancel current order,cancel_order
+cancel my recent order,cancel_order
+cancel my last order,cancel_order
+cancel pending order,cancel_order
+cancel active order,cancel_order
+cancel order right now,cancel_order
+cancel this item,cancel_order
+cancel my item,cancel_order
+cancel placed order,cancel_order
+cancel the order,cancel_order
+cancel the item,cancel_order
+stop my purchase,cancel_order
+cancel order request,cancel_order
+cancel request,cancel_order
+cancel request order,cancel_order
+cancel process,cancel_order
+cancel processing order,cancel_order
+cancel shipping,cancel_order
+cancel delivery,cancel_order
+cancel delivery order,cancel_order
+cancel delivery item,cancel_order
+cancel order delivery,cancel_order
+cancel item delivery,cancel_order
+cancel shipping order,cancel_order
+cancel shipping item,cancel_order
+cancel dispatch,cancel_order
+cancel dispatched order,cancel_order
+cancel dispatched item,cancel_order
+cancel order before shipping,cancel_order
+cancel before delivery,cancel_order
+cancel before dispatch,cancel_order
+cancel before shipping,cancel_order
+cancel item now,cancel_order
+cancel product now,cancel_order
+cancel purchase now,cancel_order
+cancel current purchase,cancel_order
+cancel current item,cancel_order
+cancel current product,cancel_order
+cancel current order now,cancel_order
+cancel my order now,cancel_order
+cancel everything,cancel_order
+cancel all orders,cancel_order
+cancel order list,cancel_order
+cancel all items,cancel_order
+cancel items list,cancel_order
+cancel product list,cancel_order
+cancel items,cancel_order
+cancel products,cancel_order
+cancel orders,cancel_order
+cancel order status,cancel_order
+cancel order process,cancel_order
+cancel order step,cancel_order
+cancel order system,cancel_order
+cancel order details,cancel_order
+cancel order info,cancel_order
+cancel my order please,cancel_order
+cancel it now,cancel_order
+cancel it please,cancel_order
+cancel it asap,cancel_order
+cancel asap,cancel_order
+cancel urgent,cancel_order
+cancel urgently,cancel_order
+cancel fast,cancel_order
+cancel quickly,cancel_order
+refund my order,refund_order
+i want refund,refund_order
+refund order O12345,refund_order
+initiate refund,refund_order
+give me refund,refund_order
+request refund,refund_order
+refund this order,refund_order
+money back,refund_order
+i need refund,refund_order
+refund please,refund_order
+refund my purchase,refund_order
+refund item,refund_order
+refund product,refund_order
+refund order now,refund_order
+refund order please,refund_order
+refund request order,refund_order
+refund request,cancel_order
+refund request now,refund_order
+refund request please,refund_order
+refund amount,refund_order
+return money,refund_order
+get refund,cancel_order
+get money back,refund_order
+refund my money,refund_order
+refund process,refund_order
+refund processing,refund_order
+refund initiated,refund_order
+refund initiation,refund_order
+refund status,refund_order
+refund update,refund_order
+refund tracking,refund_order
+refund details,refund_order
+refund info,refund_order
+refund for order,cancel_order
+refund for product,refund_order
+refund for item,refund_order
+refund order id,cancel_order
+refund O00012345,refund_order
+refund order number,refund_order
+refund amount back,refund_order
+refund cash back,refund_order
+refund payment,refund_order
+refund transaction,refund_order
+refund request transaction,refund_order
+refund request item,refund_order
+refund request product,refund_order
+refund request order id,refund_order
+refund my order now,refund_order
+refund immediately,refund_order
+refund urgently,refund_order
+refund asap,refund_order
+refund quick,refund_order
+refund fast,refund_order
+refund soon,refund_order
+refund process now,refund_order
+refund process please,refund_order
+refund system,refund_order
+refund system request,refund_order
+refund system now,refund_order
+refund system please,refund_order
+refund needed,refund_order
+refund required,refund_order
+refund wanted,refund_order
+refund needed now,refund_order
+refund required now,refund_order
+refund wanted now,refund_order
+refund help,refund_order
+refund support,refund_order
+refund assistance,refund_order
+refund service,refund_order
+refund service request,refund_order
+refund service now,refund_order
+refund service please,refund_order
+refund complaint,refund_order
+refund issue,refund_order
+refund problem,refund_order
+refund concern,refund_order
+refund query,refund_order
+refund question,refund_order
+refund enquiry,refund_order
+refund clarification,refund_order
+refund explanation,refund_order
+i want laptop,product_search
+search laptop,product_search
+find shoes,product_search
+show mobiles,product_search
+i need phone,product_search
+search for tv,product_search
+find products,product_search
+browse items,product_search
+show products,product_search
+looking for headphones,product_search
+search electronics,product_search
+find gadgets,product_search
+search devices,product_search
+show laptops,product_search
+find mobile phones,product_search
+search accessories,product_search
+browse electronics,product_search
+show items,product_search
+find items,product_search
+search items,product_search
+look for laptop,product_search
+look for phone,product_search
+search clothes,product_search
+find shirts,product_search
+find pants,product_search
+search shoes,product_search
+browse shoes,product_search
+show shoes,product_search
+find tv,product_search
+search smart tv,product_search
+browse tv,product_search
+show smart tv,product_search
+find smartwatch,product_search
+search smartwatch,product_search
+browse smartwatch,product_search
+show smartwatch,product_search
+find headphones,product_search
+search headphones,product_search
+browse headphones,product_search
+show headphones,product_search
+find earphones,product_search
+search earphones,product_search
+browse earphones,product_search
+show earphones,product_search
+find speakers,product_search
+search speakers,product_search
+browse speakers,product_search
+show speakers,product_search
+find keyboard,product_search
+search keyboard,product_search
+browse keyboard,product_search
+show keyboard,product_search
+find mouse,product_search
+search mouse,product_search
+browse mouse,product_search
+show mouse,product_search
+find charger,product_search
+search charger,product_search
+browse charger,product_search
+show charger,product_search
+find powerbank,product_search
+search powerbank,product_search
+browse powerbank,product_search
+show powerbank,product_search
+find camera,product_search
+search camera,product_search
+browse camera,product_search
+show camera,product_search
+find gaming laptop,product_search
+search gaming laptop,product_search
+browse gaming laptop,product_search
+show gaming laptop,product_search
+compare 1 2,product_compare
+compare 3 5,product_compare
+compare product 1 and 2,product_compare
+difference between 1 and 2,product_compare
+1 vs 2,product_compare
+2 vs 3,product_compare
+compare items,product_compare
+which is better 1 or 2,product_compare
+compare these products,product_compare
+compare both,product_compare
+compare two items,product_compare
+compare products,product_compare
+compare 4 5,product_compare
+compare 2 5,product_compare
+compare 1 and 3,product_compare
+compare 3 and 4,product_compare
+compare 2 and 4,product_compare
+compare item 1 2,product_compare
+compare item 3 5,product_compare
+compare product 2 3,product_compare
+difference 1 2,product_compare
+difference 3 5,product_compare
+difference product 1 2,product_compare
+difference item 2 3,product_compare
+compare options,product_compare
+compare choices,product_compare
+compare selection,product_compare
+compare selection items,product_compare
+compare available products,product_compare
+compare now,product_compare
+compare please,product_compare
+compare quickly,product_compare
+compare fast,product_compare
+compare items now,product_compare
+compare products now,product_compare
+compare items please,product_compare
+compare products please,product_compare
+compare both items,product_compare
+compare both products,product_compare
+compare pair,product_compare
+compare pair items,product_compare
+compare pair products,product_compare
+compare side by side,product_compare
+side by side compare,product_compare
+product comparison,product_compare
+item comparison,product_compare
+comparison 1 2,product_compare
+comparison 2 3,product_compare
+comparison products,product_compare
+comparison items,product_compare
+which is better,product_compare
+which one is better,product_compare
+best between 1 2,product_compare
+best between 2 3,product_compare
+better option 1 2,product_compare
+better option 2 3,product_compare
+details 1,product_details
+show details of 1,product_details
+product 1 details,product_details
+tell me about product 1,product_details
+more info 1,product_details
+describe item 2,product_details
+info about product,product_details
+details please,product_details
+show info,product_details
+product info,product_details
+details item 1,product_details
+details product 2,product_details
+details product 3,product_details
+details item 2,product_details
+details item 3,product_details
+show details item,product_details
+show details product,product_details
+product description,product_details
+item description,product_details
+describe product,product_details
+describe item,product_details
+full details,product_details
+full product details,product_details
+complete details,product_details
+complete product details,product_details
+more details,product_details
+more product details,product_details
+more item details,product_details
+tell more about product,product_details
+tell more about item,product_details
+explain product,product_details
+explain item,product_details
+price 1,product_price
+what is price of 1,product_price
+cost of product 2,product_price
+how much is item 3,product_price
+price please,product_price
+tell price,product_price
+product cost,product_price
+show price,product_price
+price details,product_price
+how much cost,product_price
+cost 1,product_price
+cost 2,product_price
+cost 3,product_price
+price item 1,product_price
+price product 2,product_price
+price product 3,product_price
+how much item 1,product_price
+how much product 2,product_price
+what is cost item 3,product_price
+what is cost product 1,product_price
+price info,product_price
+cost info,product_price
+pricing details,product_price
+product pricing,product_price
+item pricing,product_price
+buy 1,product_buy
+purchase product 1,product_buy
+i want to buy 2,product_buy
+order this product,product_buy
+buy item 3,product_buy
+add to cart,product_buy
+place order,product_buy
+i want this,product_buy
+purchase item,product_buy
+buy now,product_buy
+buy product 1,product_buy
+buy product 2,product_buy
+buy product 3,product_buy
+purchase item 1,product_buy
+purchase item 2,product_buy
+purchase item 3,product_buy
+order item 1,product_buy
+order item 2,product_buy
+order item 3,product_buy
+add item to cart,product_buy
+add product to cart,product_buy
+checkout now,product_buy
+checkout product,product_buy
+checkout item,product_buy
+place order now,product_buy
+place order item,product_buy
+place order product,product_buy
+buy immediately,product_buy
+buy quickly,product_buy
+buy fast,product_buy
+purchase now,product_buy
+purchase immediately,product_buy
+purchase quickly,product_buy
+order now,product_buy
+order immediately,product_buy
+order quickly,product_buy
+return my product,return_product
+i want to return product,return_product
+return this item,return_product
+initiate return,return_product
+return order O12345,return_product
+replace this product,return_product
+i need replacement,return_product
+return request,return_product
+send back product,return_product
+product return,return_product
+return item,return_product
+return product now,return_product
+return product please,return_product
+return purchase,return_product
+return item please,return_product
+return order now,return_product
+return order please,return_product
+return request product,return_product
+return request item,return_product
+return request order,return_product
+replacement request,return_product
+replacement product,return_product
+replacement item,return_product
+replace item,return_product
+replace order,return_product
+exchange product,return_product
+exchange item,return_product
+exchange order,return_product
+exchange request,return_product
+return damaged product,return_product
+return defective item,return_product
+return broken product,return_product
+return faulty item,return_product
+return wrong item,return_product
+return wrong product,return_product
+return incorrect item,return_product
+return incorrect product,return_product
+return item received wrong,return_product
+return product received wrong,return_product
+return due to defect,return_product
+return due to damage,return_product
+return due to issue,return_product
+return due to problem,return_product
+return order id,return_product
+return O00012345,return_product
+return product id,return_product
+return item id,return_product
+return order number,return_product
+return item number,return_product
+return product number,return_product
+return product urgently,return_product
+return item urgently,return_product
+return order urgently,return_product
+return asap,return_product
+return fast,return_product
+return quickly,return_product
+return immediately,return_product
+return soon,return_product
+return product immediately,return_product
+return item immediately,return_product
+return order immediately,return_product
+return request now,return_product
+return request urgently,return_product
+return request asap,return_product
+return request quickly,return_product
+return product support,return_product
+return product help,return_product
+return product assistance,return_product
+return support,return_product
+return help,return_product
+return assistance,return_product
+return service,return_product
+return service request,return_product
+return service now,return_product
+return service urgently,return_product
+return service asap,return_product
+return service fast,return_product
+return service quickly,return_product
+return service immediately,return_product
+return query,return_product
+return question,return_product
+return issue,return_product
+return problem,return_product
+return concern,return_product
+return complaint,return_product
+return clarification,return_product
+return explanation,return_product
+this product is bad,complaint
+i am not happy,complaint
+bad quality,complaint
+complaint about product,complaint
+this is terrible,complaint
+worst experience,complaint
+not satisfied,complaint
+poor service,complaint
+i want to complain,complaint
+this is unacceptable,complaint
+product is damaged,complaint
+item is broken,complaint
+received wrong item,complaint
+wrong product delivered,complaint
+bad packaging,complaint
+late delivery issue,complaint
+delivery delay complaint,complaint
+product quality issue,complaint
+item quality issue,complaint
+service is bad,complaint
+support is bad,complaint
+very bad experience,complaint
+terrible service,complaint
+worst service ever,complaint
+not good product,complaint
+very poor quality,complaint
+cheap quality,complaint
+defective item,complaint
+faulty product,complaint
+broken item,complaint
+bad item received,complaint
+product not working,complaint
+item not working,complaint
+malfunctioning product,complaint
+issue with product,complaint
+problem with item,complaint
+complaint request,complaint
+complaint now,complaint
+complaint urgently,complaint
+complaint asap,complaint
+complaint fast,complaint
+complaint quickly,complaint
+complaint immediately,complaint
+complaint support,complaint
+complaint help,complaint
+complaint assistance,complaint
+complaint service,complaint
+complaint service request,complaint
+complaint query,complaint
+complaint issue,complaint
+complaint problem,complaint
+complaint concern,complaint
+complaint question,complaint
+complaint explanation,complaint
+complaint clarification,complaint
+help me,help
+i need help,help
+can you help,help
+support needed,help
+assist me,help
+what can you do,help
+help options,help
+i need assistance,help
+guide me,help
+how to use this,help
+help please,help
+help now,help
+help urgently,help
+help asap,help
+help fast,help
+help quickly,help
+help immediately,help
+help support,help
+help assistance,help
+help service,help
+help service request,help
+help query,help
+help question,help
+help issue,help
+help problem,help
+help concern,help
+help clarification,help
+help explanation,help
+assist please,help
+assist now,help
+assist urgently,help
+assist asap,help
+assist fast,help
+assist quickly,help
+assist immediately,help
+support please,help
+support now,help
+support urgently,help
+support asap,help
+support fast,help
+support quickly,help
+support immediately,help
+how are you,small_talk
+what are you doing,small_talk
+tell me something,small_talk
+let's talk,small_talk
+what's up,small_talk
+are you real,small_talk
+who are you,small_talk
+tell joke,small_talk
+chat with me,small_talk
+say something,small_talk
+what is your name,small_talk
+where are you from,small_talk
+are you human,small_talk
+are you ai,small_talk
+tell me a story,small_talk
+tell something interesting,small_talk
+talk to me,small_talk
+let's chat,small_talk
+casual talk,small_talk
+random talk,small_talk
+thanks,thanks
+thank you,thanks
+thanks a lot,thanks
+thank you so much,thanks
+appreciate it,thanks
+great thanks,thanks
+many thanks,thanks
+ok thanks,thanks
+cool thanks,thanks
+thanks buddy,thanks
+thanks bro,thanks
+thanks dude,thanks
+thanks dear,thanks
+thanks friend,thanks
+thanks again,thanks
+thanks a ton,thanks
+thank you again,thanks
+thanks a bunch,thanks
+thanks a lot again,thanks
+thank you very much,thanks
+bye,goodbye
+goodbye,goodbye
+see you,goodbye
+bye bye,goodbye
+see you later,goodbye
+catch you later,goodbye
+i am leaving,goodbye
+exit,goodbye
+quit,goodbye
+talk later,goodbye
+bye for now,goodbye
+see you soon,goodbye
+later,goodbye
+good night,goodbye
+good day bye,goodbye
+see ya,goodbye
+bye buddy,goodbye
+bye friend,goodbye
+bye bro,goodbye
+bye dude,goodbye

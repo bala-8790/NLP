@@ -1,0 +1,38 @@
+import pandas as pd
+from config import PRODUCTS_PATH
+from rag.rag_retriever import retrieve_product_with_score
+from utils.text_utils import correct_query
+
+def load_products():
+    return pd.read_csv(PRODUCTS_PATH)
+
+
+def search_products(query):
+
+    query = correct_query(query)
+
+    results = retrieve_product_with_score(query, top_k=5)
+
+    if results:
+        df = pd.DataFrame([r["product"] for r in results])
+        df = df.sort_values("rating", ascending=False)
+        return df.reset_index(drop=True)
+
+    return pd.DataFrame()
+
+
+def show_products(results):
+
+    response = "Here are some products you might like:\n\n"
+
+    for i, row in results.iterrows():
+        response += (
+            f"{i+1}. {row['product_name']} "
+            f"(Brand: {row['brand']}) "
+            f"– ₹{row['price']} ⭐{row['rating']}\n"
+        )
+
+    response += "\nYou can ask:\n"
+    response += "• details 1\n• price 2\n• buy 1\n• compare 1 2\n"
+
+    return responseervices

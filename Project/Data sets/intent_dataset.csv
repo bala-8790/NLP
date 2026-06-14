@@ -1,0 +1,21 @@
+query,intent
+hi,greeting
+hello,greeting
+good morning,greeting
+where is my order,track_order
+track my order,track_order
+check order status,track_order
+cancel my order,cancel_order
+i want to cancel my order,cancel_order
+return my product,return_order
+i want to return item,return_order
+show product details,product_info
+tell me about this product,product_info
+what is return policy,faq_return_policy
+how long is delivery,faq_delivery
+how to get refund,refund_info
+do you have laptops,product_search
+show available mobiles,product_search
+i need headphones,product_search
+connect me to agent,human_support
+talk to customer support,human_support

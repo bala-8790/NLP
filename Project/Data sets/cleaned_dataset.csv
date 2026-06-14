@@ -1,0 +1,303 @@
+query,intent
+i need money back for order 3197,refund_order
+delivery is delayed,track_order
+hello,greeting
+how are you,greeting
+good evening,greeting
+what's up,greeting
+can I know where is my order,track_order
+track order number 1528,track_order
+i want a refund for order 8954,refund_order
+package arrived broken,track_order
+i want to cancel my order 1719,cancel_order
+order status,track_order
+please cancel order 2099,cancel_order
+how's it going,greeting
+i want to cancel my order 1991,cancel_order
+i want to cancel my order 9365,cancel_order
+cancel order 8586,cancel_order
+looking for bluetooth speaker,product_search
+track my order,track_order
+do you have monitor,product_search
+hey,greeting
+show me monitor,product_search
+good afternoon,greeting
+cancel order 8207,cancel_order
+my product is damaged,track_order
+track order number 1462,track_order
+show me bluetooth speaker,product_search
+i need money back for order 4691,refund_order
+track order number 7171,track_order
+do you have phone,product_search
+track order number 6625,track_order
+looking for monitor,product_search
+please cancel order 4071,cancel_order
+cancel order 6582,cancel_order
+are you doing well,greeting
+please cancel order 9017,cancel_order
+hello there,greeting
+refund my order 7330,refund_order
+check my order,track_order
+how's your day,greeting
+i want to buy phone,product_search
+looking for keyboard,product_search
+hi,greeting
+where is my order,track_order
+hi support,greeting
+i want to buy gaming mouse,product_search
+i want to buy keyboard,product_search
+cancel order 8287,cancel_order
+i want a refund for order 6070,refund_order
+search for phone,product_search
+hey team,greeting
+cancel order 7704,cancel_order
+search for monitor,product_search
+i need money back for order 9677,refund_order
+cancel order 1156,cancel_order
+track order number 1200,track_order
+show me keyboard,product_search
+show me smartwatch,product_search
+do you have keyboard,product_search
+do you have laptop,product_search
+good morning,greeting
+cancel order 3737,cancel_order
+i need money back for order 7200,refund_order
+i want a refund for order 1764,refund_order
+refund my order 6596,refund_order
+i want to cancel my order 4925,cancel_order
+my order has not arrived yet,track_order
+i want to buy headphones,product_search
+request refund for 1651,refund_order
+i want a refund for order 7712,refund_order
+cancel order 6130,cancel_order
+please cancel order 9663,cancel_order
+please cancel order 9975,cancel_order
+request refund for 7991,refund_order
+track order number 8754,track_order
+track order number 4753,track_order
+show me laptop,product_search
+cancel order 7683,cancel_order
+cancel order 1320,cancel_order
+request refund for 9571,refund_order
+search for headphones,product_search
+request refund for 9298,refund_order
+request refund for 9782,refund_order
+i want a refund for order 2219,refund_order
+please cancel order 6194,cancel_order
+request refund for 3134,refund_order
+please cancel order 5996,cancel_order
+i need money back for order 9726,refund_order
+cancel order 4111,cancel_order
+track order number 8423,track_order
+refund my order 9829,refund_order
+i want a refund for order 8407,refund_order
+i need money back for order 2326,refund_order
+please cancel order 1823,cancel_order
+i want a refund for order 8261,refund_order
+i want to buy monitor,product_search
+refund my order 1948,refund_order
+track order number 5567,track_order
+i need money back for order 6856,refund_order
+i want to cancel my order 7388,cancel_order
+i want to cancel my order 4598,cancel_order
+i need money back for order 3827,refund_order
+i need money back for order 7497,refund_order
+show me headphones,product_search
+please cancel order 5765,cancel_order
+cancel order 3152,cancel_order
+cancel order 4510,cancel_order
+do you have headphones,product_search
+search for gaming mouse,product_search
+i want to cancel my order 6849,cancel_order
+i need money back for order 1457,refund_order
+track order number 7830,track_order
+track order number 6987,track_order
+i need money back for order 4952,refund_order
+i want to cancel my order 4178,cancel_order
+refund my order 5114,refund_order
+request refund for 7418,refund_order
+please cancel order 1016,cancel_order
+cancel order 7710,cancel_order
+refund my order 5596,refund_order
+i want to cancel my order 2433,cancel_order
+cancel order 5253,cancel_order
+cancel order 5341,cancel_order
+refund my order 9220,refund_order
+i want a refund for order 2239,refund_order
+i want a refund for order 8896,refund_order
+i want a refund for order 7875,refund_order
+track order number 2955,track_order
+i want to cancel my order 6022,cancel_order
+request refund for 5487,refund_order
+cancel order 5755,cancel_order
+please cancel order 2602,cancel_order
+search for laptop,product_search
+please cancel order 8445,cancel_order
+please cancel order 8936,cancel_order
+do you have bluetooth speaker,product_search
+request refund for 3688,refund_order
+i need money back for order 9332,refund_order
+please cancel order 3754,cancel_order
+looking for laptop,product_search
+cancel order 4046,cancel_order
+please cancel order 6265,cancel_order
+track order number 5857,track_order
+refund my order 4446,refund_order
+please cancel order 5523,cancel_order
+track order number 6039,track_order
+request refund for 8240,refund_order
+i want a refund for order 2534,refund_order
+i need money back for order 7872,refund_order
+cancel order 3988,cancel_order
+i want to cancel my order 4658,cancel_order
+i need money back for order 6532,refund_order
+please cancel order 3320,cancel_order
+cancel order 1679,cancel_order
+please cancel order 3431,cancel_order
+do you have gaming mouse,product_search
+looking for phone,product_search
+i want a refund for order 8229,refund_order
+i want a refund for order 6591,refund_order
+please cancel order 3573,cancel_order
+i want a refund for order 7304,refund_order
+i need money back for order 8717,refund_order
+request refund for 4008,refund_order
+i want to cancel my order 9386,cancel_order
+cancel order 5136,cancel_order
+request refund for 5394,refund_order
+i want a refund for order 9948,refund_order
+request refund for 8140,refund_order
+i need money back for order 9765,refund_order
+looking for gaming mouse,product_search
+show me gaming mouse,product_search
+looking for headphones,product_search
+request refund for 2643,refund_order
+request refund for 8548,refund_order
+cancel order 8668,cancel_order
+search for keyboard,product_search
+please cancel order 5137,cancel_order
+track order number 7269,track_order
+i want a refund for order 8328,refund_order
+refund my order 6972,refund_order
+i want to cancel my order 6920,cancel_order
+i need money back for order 6612,refund_order
+i want a refund for order 3669,refund_order
+i need money back for order 2075,refund_order
+show me phone,product_search
+i want to cancel my order 4889,cancel_order
+track order number 3953,track_order
+cancel order 9907,cancel_order
+track order number 5132,track_order
+refund my order 5315,refund_order
+cancel order 8113,cancel_order
+cancel order 7109,cancel_order
+cancel order 7730,cancel_order
+i need money back for order 9535,refund_order
+i need money back for order 6019,refund_order
+cancel order 6807,cancel_order
+i want to cancel my order 7579,cancel_order
+request refund for 9592,refund_order
+track order number 3577,track_order
+i want to cancel my order 4177,cancel_order
+cancel order 5013,cancel_order
+i want to cancel my order 3019,cancel_order
+request refund for 3657,refund_order
+i want a refund for order 4485,refund_order
+cancel order 9515,cancel_order
+please cancel order 6934,cancel_order
+i want to cancel my order 9959,cancel_order
+track order number 7484,track_order
+i need money back for order 5558,refund_order
+track order number 7932,track_order
+i want to cancel my order 5567,cancel_order
+request refund for 5410,refund_order
+i need money back for order 6852,refund_order
+i want to cancel my order 3033,cancel_order
+track order number 1501,track_order
+request refund for 3182,refund_order
+i want to cancel my order 4979,cancel_order
+i need money back for order 3156,refund_order
+i want to cancel my order 4814,cancel_order
+i want to cancel my order 5945,cancel_order
+i want to cancel my order 7073,cancel_order
+i need money back for order 7511,refund_order
+request refund for 7440,refund_order
+refund my order 3364,refund_order
+cancel order 4336,cancel_order
+request refund for 1955,refund_order
+please cancel order 8738,cancel_order
+i want to cancel my order 7849,cancel_order
+refund my order 4048,refund_order
+i want to cancel my order 7511,cancel_order
+i want to cancel my order 8406,cancel_order
+i want to cancel my order 2573,cancel_order
+i want to cancel my order 6425,cancel_order
+request refund for 6183,refund_order
+i want to buy bluetooth speaker,product_search
+i need money back for order 5736,refund_order
+track order number 1844,track_order
+i want to cancel my order 8301,cancel_order
+i want a refund for order 1269,refund_order
+refund my order 8869,refund_order
+i need money back for order 2268,refund_order
+i need money back for order 7466,refund_order
+request refund for 5925,refund_order
+cancel order 3922,cancel_order
+request refund for 7481,refund_order
+i want to cancel my order 9254,cancel_order
+track order number 2124,track_order
+refund my order 9403,refund_order
+i want to buy smartwatch,product_search
+search for smartwatch,product_search
+track order number 7961,track_order
+i need money back for order 2911,refund_order
+i want to cancel my order 9166,cancel_order
+i need money back for order 2174,refund_order
+i want a refund for order 5750,refund_order
+refund my order 7042,refund_order
+i want to cancel my order 2157,cancel_order
+track order number 1964,track_order
+cancel order 2702,cancel_order
+i want a refund for order 9344,refund_order
+cancel order 4437,cancel_order
+track order number 4408,track_order
+request refund for 6047,refund_order
+i want to cancel my order 3617,cancel_order
+cancel order 5941,cancel_order
+i want a refund for order 4339,refund_order
+cancel order 4735,cancel_order
+i want a refund for order 6508,refund_order
+search for bluetooth speaker,product_search
+please cancel order 4621,cancel_order
+please cancel order 4072,cancel_order
+track order number 7663,track_order
+i need money back for order 2604,refund_order
+track order number 5718,track_order
+refund my order 1668,refund_order
+request refund for 9057,refund_order
+i need money back for order 2904,refund_order
+i want to cancel my order 6351,cancel_order
+i want to cancel my order 7203,cancel_order
+i want to cancel my order 1710,cancel_order
+request refund for 1759,refund_order
+please cancel order 4047,cancel_order
+request refund for 1744,refund_order
+track order number 3270,track_order
+request refund for 4754,refund_order
+track order number 4929,track_order
+please cancel order 8329,cancel_order
+please cancel order 1816,cancel_order
+i want to buy laptop,product_search
+do you have smartwatch,product_search
+track,track_order
+status,track_order
+where,track_order
+check,track_order
+cancel,cancel_order
+refund,refund_order
+laptop,product_search
+headphones,product_search
+phone,product_search
+product,product_search
+where is my order,track_order
+show my order status,track_order

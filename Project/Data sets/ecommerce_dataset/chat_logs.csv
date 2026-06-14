@@ -1,0 +1,1034 @@
+user_id,conversation_id,user_message,bot_reply
+U02,web_session_default,hello,"Hello 👋 How can I assist you today? (Search products, track orders, etc.)"
+U02,web_session_default,hello,"Hello 👋 How can I assist you today? (Search products, track orders, etc.)"
+U02,web_session_default,track orders,Do you know the Order ID you want to track? (yes/no)
+U02,web_session_default,no,"📦 Recent Orders:
+
+1. O00043626 | Product P001185
+2. O00043629 | Product P000019
+3. O00043627 | Product P001693
+4. O00043629 | Product P001683
+5. O00043630 | Product P001400
+
+👉 Reply like: track 1"
+U02,web_session_default,track 4,"
+📦 Order ID: O00043629
+Status: Processing
+Expected delivery in 3-5 days 🚚"
+U02,web_session_default,can you repeat my last order,"🤖 I understand you want to order again, but I'm still learning how to do that!"
+U02,web_session_default,can you repeat my last order,"📦 Recent Orders:
+
+1. O00043626 | Product P001185
+2. O00043629 | Product P000019
+3. O00043627 | Product P001693
+4. O00043629 | Product P001683
+5. O00043630 | Product P001400
+
+👉 Reply like: repeat 1"
+U02,web_session_default,repeat  1 2,"🔁 Reorder successful
+New Order ID: O00043631"
+U02,web_session_default,hello,"Hello 👋 How can I assist you today? (Search products, track orders, etc.)"
+U02,web_session_default,i want bag,"Here are some products you might like:
+
+1. Nimbus Bag (Brand: Nimbus) – ₹70.34 ⭐4.55
+2. Orion Bag (Brand: Orion) – ₹86.41 ⭐4.22
+3. GreenLeaf Carry (Brand: GreenLeaf) – ₹232.34 ⭐3.92
+4. Nimbus Wish (Brand: Nimbus) – ₹37.11 ⭐3.92
+5. Harbor Pick (Brand: Harbor) – ₹21.74 ⭐3.28
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U02,web_session_default,info 3,"
+📦 Product Details
+
+Name: GreenLeaf Carry
+Brand: GreenLeaf
+Category: Clothing
+Price: ₹232.34
+Rating: ⭐3.92
+"
+U02,web_session_default,statistic 4,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U02,web_session_default,statistics 1,"
+📦 Product Details
+
+Name: Nimbus Bag
+Brand: Nimbus
+Category: Beauty
+Price: ₹70.34
+Rating: ⭐4.55
+"
+U02,web_session_default,recommend me some products,"Here are some products you might like:
+
+1. GreenLeaf Next (Brand: GreenLeaf) – ₹21.06 ⭐3.57
+2. NeoTech Make (Brand: NeoTech) – ₹71.52 ⭐4.54
+3. Orion Bag (Brand: Orion) – ₹86.41 ⭐4.22
+4. Harbor Pick (Brand: Harbor) – ₹21.74 ⭐3.28
+5. Acme Live (Brand: Acme) – ₹225.87 ⭐3.04
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U02,web_session_default,info 3,"
+📦 Product Details
+
+Name: Orion Bag
+Brand: Orion
+Category: Beauty
+Price: ₹86.41
+Rating: ⭐4.22
+"
+U02,web_session_default,price 5,💰 The price of Acme Live is ₹225.87.
+U02,web_session_default,buy 2,How many units of 'NeoTech Make' would you like to order?
+U02,web_session_default,12,Do you know the Order ID you want to track? (yes/no)
+U02,web_session_default,no,"📦 Recent Orders:
+
+1. O00043629 | Product P000019
+2. O00043627 | Product P001693
+3. O00043629 | Product P001683
+4. O00043630 | Product P001400
+5. O00043631 | Product P001185
+
+👉 Reply like: track 1"
+U02,web_session_default,track 5,"
+📦 Order ID: O00043631
+Status: Processing
+Expected delivery in 3-5 days 🚚"
+U02,web_session_default,can you cancel my order,Do you know the Order ID you want to cancel? (yes/no)
+U02,web_session_default,yes,Please provide the Order ID
+U02,web_session_default,O00043631,Please provide reason for cancellation
+U02,web_session_default,not intrested,"❌ Cancelled orders: O00043631
+Reason: not intrested"
+U02,web_session_default,show me cars,"Here are some products you might like:
+
+1. NeoTech Song (Brand: NeoTech) – ₹286.31 ⭐4.73
+2. NeoTech Car (Brand: NeoTech) – ₹19.55 ⭐4.17
+3. Solace Show (Brand: Solace) – ₹874.11 ⭐3.87
+4. Solace Car (Brand: Solace) – ₹135.38 ⭐3.3
+5. NeoTech Reveal (Brand: NeoTech) – ₹229.68 ⭐2.97
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U02,web_session_default,info 2,"
+📦 Product Details
+
+Name: NeoTech Car
+Brand: NeoTech
+Category: Home & Kitchen
+Price: ₹19.55
+Rating: ⭐4.17
+"
+U02,web_session_default,buy 2,How many units of 'NeoTech Car' would you like to order?
+U02,web_session_default,12,Do you know the Order ID you want to track? (yes/no)
+U02,web_session_default,buy again,"📦 Recent Orders:
+
+1. O00043626 | Product P001185
+2. O00043629 | Product P000019
+3. O00043627 | Product P001693
+4. O00043629 | Product P001683
+5. O00043630 | Product P001400
+
+👉 Reply like: repeat 1"
+U02,web_session_default,repeat 4,"🔁 Reorder successful
+New Order ID: O00043631"
+U02,web_session_default,show cars,"Here are some products you might like:
+
+1. NeoTech Car (Brand: NeoTech) – ₹19.55 ⭐4.17
+2. Solace Show (Brand: Solace) – ₹874.11 ⭐3.87
+3. NeoTech Camera (Brand: NeoTech) – ₹74.61 ⭐3.79
+4. Solace Car (Brand: Solace) – ₹135.38 ⭐3.3
+5. NeoTech Reveal (Brand: NeoTech) – ₹229.68 ⭐2.97
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U02,web_session_default,buy 4,How many units of 'Solace Car' would you like to order?
+U02,web_session_default,12,Do you know the Order ID you want to track? (yes/no)
+U02,web_session_default,show cars,"Here are some products you might like:
+
+1. NeoTech Car (Brand: NeoTech) – ₹19.55 ⭐4.17
+2. Solace Show (Brand: Solace) – ₹874.11 ⭐3.87
+3. NeoTech Camera (Brand: NeoTech) – ₹74.61 ⭐3.79
+4. Solace Car (Brand: Solace) – ₹135.38 ⭐3.3
+5. NeoTech Reveal (Brand: NeoTech) – ₹229.68 ⭐2.97
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U02,web_session_default,buy 4,How many units of 'Solace Car' would you like to order?
+U02,web_session_default,12,"✅ Order Successful!
+Order ID: O00043632
+Product: Solace Car
+Quantity: 12"
+U05,web_session_default,hello buddy,"Hello 👋 How can I assist you today? (Search products, track orders, etc.)"
+U05,web_session_default,i want to know my orders,"📦 Your Orders:
+
+O00043529 | Product P000349 | Qty: 1
+O00043530 | Product P001103 | Qty: 1
+O00043531 | Product P000052 | Qty: 1
+O00043532 | Product P001100 | Qty: 1
+O00043533 | Product P000516 | Qty: 1
+O00043534 | Product P000098 | Qty: 1
+O00043535 | Product P000002 | Qty: 1
+O00043536 | Product P000002 | Qty: 1
+O00043537 | Product P000002 | Qty: 1
+O00043538 | Product P001242 | Qty: 1
+O00043539 | Product P001242 | Qty: 1
+O00043540 | Product P001242 | Qty: 1
+O00043541 | Product P001242 | Qty: 1
+O00043542 | Product P001242 | Qty: 1
+O00043621 | Product P000728 | Qty: 15
+O00043622 | Product P000283 | Qty: 12
+"
+U05,web_session_default,can you repeat the last one,"📦 Recent Orders:
+
+1. O00043540 | Product P001242
+2. O00043541 | Product P001242
+3. O00043542 | Product P001242
+4. O00043621 | Product P000728
+5. O00043622 | Product P000283
+
+👉 Reply like: repeat 1"
+U05,web_session_default,repeat 4,"🔁 Reorder successful
+New Order ID: O00043633"
+U05,web_session_default,track my order,Do you know the Order ID you want to track? (yes/no)
+U05,web_session_default,yes,Please provide your Order ID
+U05,web_session_default,O00043633,"
+📦 Order ID: O00043633
+Status: Processing
+Expected delivery in 3-5 days 🚚"
+U05,web_session_default,cancel my last order,Do you know the Order ID you want to cancel? (yes/no)
+U05,web_session_default,no,"📦 Recent Orders:
+
+1. O00043541 | Product P001242
+2. O00043542 | Product P001242
+3. O00043621 | Product P000728
+4. O00043622 | Product P000283
+5. O00043633 | Product P000728
+
+👉 Reply like: cancel 1"
+U05,web_session_default,cancel 5,Please provide reason for cancellation
+U05,web_session_default,not liked,"❌ Cancelled orders: O00043633
+Reason: not liked"
+U05,web_session_default,show my cancelled orders,"📦 Your Orders:
+
+O00043529 | Product P000349 | Qty: 1
+O00043530 | Product P001103 | Qty: 1
+O00043531 | Product P000052 | Qty: 1
+O00043532 | Product P001100 | Qty: 1
+O00043533 | Product P000516 | Qty: 1
+O00043534 | Product P000098 | Qty: 1
+O00043535 | Product P000002 | Qty: 1
+O00043536 | Product P000002 | Qty: 1
+O00043537 | Product P000002 | Qty: 1
+O00043538 | Product P001242 | Qty: 1
+O00043539 | Product P001242 | Qty: 1
+O00043540 | Product P001242 | Qty: 1
+O00043541 | Product P001242 | Qty: 1
+O00043542 | Product P001242 | Qty: 1
+O00043621 | Product P000728 | Qty: 15
+O00043622 | Product P000283 | Qty: 12
+"
+U05,web_session_default,search for laptops,"Here are some products you might like:
+
+1. Acme Computer (Brand: Acme) – ₹401.3 ⭐4.38
+2. Nimbus Computer (Brand: Nimbus) – ₹63.31 ⭐3.94
+3. Nimbus Run (Brand: Nimbus) – ₹1077.43 ⭐3.79
+4. Nimbus For (Brand: Nimbus) – ₹704.46 ⭐2.96
+5. Astra Computer (Brand: Astra) – ₹121.03 ⭐2.74
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U05,web_session_default,info 4,"
+📦 Product Details
+
+Name: Nimbus For
+Brand: Nimbus
+Category: Electronics
+Price: ₹704.46
+Rating: ⭐2.96
+"
+U05,web_session_default,price 3,💰 The price of Nimbus Run is ₹1077.43.
+U05,web_session_default,compare 3 1,"
+📊 Product Comparison
+
+Nimbus Run  VS  Acme Computer
+-------------------------------------------
+Brand:   Nimbus | Acme
+Price:   ₹1077.43 | ₹401.3
+Rating:  ⭐3.79 | ⭐4.38
+Category:Electronics | Electronics
+"
+U05,web_session_default,buy 5,How many units of 'Astra Computer' would you like to order?
+U05,web_session_default,5,🤖 I'm not quite sure I understood. Could you rephrase that?
+U05,web_session_default,search for laptops,"Here are some products you might like:
+
+1. Acme Computer (Brand: Acme) – ₹401.3 ⭐4.38
+2. Nimbus Computer (Brand: Nimbus) – ₹63.31 ⭐3.94
+3. Nimbus Run (Brand: Nimbus) – ₹1077.43 ⭐3.79
+4. Nimbus For (Brand: Nimbus) – ₹704.46 ⭐2.96
+5. Astra Computer (Brand: Astra) – ₹121.03 ⭐2.74
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U05,web_session_default,buy 5,How many units of 'Astra Computer' would you like to order?
+U05,web_session_default,5,"✅ **Order Successful!**
+Order ID: O00043633
+Product: Astra Computer
+Quantity: 5
+
+Thank you for shopping! 🛍️"
+U05,web_session_default,recommend some products,"Here are some products you might like:
+
+1. Nimbus Threat (Brand: Nimbus) – ₹253.68 ⭐4.64
+2. NeoTech Someone (Brand: NeoTech) – ₹21.46 ⭐3.87
+3. Nimbus Computer (Brand: Nimbus) – ₹63.31 ⭐3.94
+4. GreenLeaf Old (Brand: GreenLeaf) – ₹117.92 ⭐4.09
+5. Everest Image (Brand: Everest) – ₹42.47 ⭐4.42
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U05,web_session_default,hey,Hello 👋 How can I assist you today?
+U05,web_session_default,i want my orders,"📦 Your Orders:
+
+O00043529 | Product P000349 | Qty: 1
+O00043530 | Product P001103 | Qty: 1
+O00043531 | Product P000052 | Qty: 1
+O00043532 | Product P001100 | Qty: 1
+O00043533 | Product P000516 | Qty: 1
+O00043534 | Product P000098 | Qty: 1
+O00043535 | Product P000002 | Qty: 1
+O00043536 | Product P000002 | Qty: 1
+O00043537 | Product P000002 | Qty: 1
+O00043538 | Product P001242 | Qty: 1
+O00043539 | Product P001242 | Qty: 1
+O00043540 | Product P001242 | Qty: 1
+O00043541 | Product P001242 | Qty: 1
+O00043542 | Product P001242 | Qty: 1
+O00043621 | Product P000728 | Qty: 15
+O00043622 | Product P000283 | Qty: 12
+O00043633 | Product P000574 | Qty: 5
+"
+U05,web_session_default,repeat last one,"📦 Recent Orders:
+
+1. O00043541 | Product P001242
+2. O00043542 | Product P001242
+3. O00043621 | Product P000728
+4. O00043622 | Product P000283
+5. O00043633 | Product P000574
+
+👉 Reply like: repeat 1"
+U05,web_session_default,repeat 3,"🔁 Reorder successful
+New Order ID: O00043634"
+U05,web_session_default,cancel,Do you know the Order ID you want to cancel? (yes/no)
+U05,web_session_default,no,"📦 Recent Orders:
+
+1. O00043542 | Product P001242
+2. O00043621 | Product P000728
+3. O00043622 | Product P000283
+4. O00043633 | Product P000574
+5. O00043634 | Product P000728
+
+👉 Reply like: cancel 1"
+U05,web_session_default,cancel 5,Please provide reason for cancellation
+U05,web_session_default,jsgbkfsjbfksj,"❌ Cancelled orders: O00043634
+Reason: jsgbkfsjbfksj"
+U05,web_session_default,cancel last one,Do you know the Order ID you want to cancel? (yes/no)
+U05,web_session_default,yes,Please provide the Order ID
+U05,web_session_default,O00043634,Please provide reason for cancellation
+U05,web_session_default,safgkadfjgkj,I couldn't find those orders in your history.
+U05,web_session_default,track,Do you know the Order ID you want to track? (yes/no)
+U05,web_session_default,yes,Please provide your Order ID
+U05,web_session_default,O00043624,Order not found.
+U05,web_session_default,show me info of cars,"🤖 I understand you want to product details, but I'm still learning how to do that!"
+U05,web_session_default,show me books,"Here are some products you might like:
+
+1. Willow West (Brand: Willow) – ₹38.32 ⭐3.68
+2. GreenLeaf Next (Brand: GreenLeaf) – ₹21.06 ⭐3.57
+3. Acme Must (Brand: Acme) – ₹47.06 ⭐3.54
+4. Acme Provide (Brand: Acme) – ₹14.99 ⭐3.14
+5. Acme Far (Brand: Acme) – ₹10.45 ⭐2.74
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U05,web_session_default,info 4,"
+📦 Product Details
+
+Name: Acme Provide
+Brand: Acme
+Category: Books
+Price: ₹14.99
+Rating: ⭐3.14
+"
+U05,web_session_default,price 3,💰 The price of Acme Must is ₹47.06.
+U05,web_session_default,recommend me some products,"Here are some products you might like:
+
+1. GreenLeaf Old (Brand: GreenLeaf) – ₹117.92 ⭐4.09
+2. Nimbus To (Brand: Nimbus) – ₹138.89 ⭐3.17
+3. Nimbus Threat (Brand: Nimbus) – ₹253.68 ⭐4.64
+4. Astra Collection (Brand: Astra) – ₹99.47 ⭐3.84
+5. Nimbus Investment (Brand: Nimbus) – ₹322.77 ⭐3.8
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U02,web_session_default,hi,Hello 👋 How can I assist you today?
+U02,web_session_default,show my orders,"📦 Your Orders:
+
+O00043624 | Product P000864 | Qty: 123
+O00043626 | Product P001185 | Qty: 15
+O00043629 | Product P000019 | Qty: 55
+O00043627 | Product P001693 | Qty: 151
+O00043629 | Product P001683 | Qty: 21
+O00043630 | Product P001400 | Qty: 9
+O00043631 | Product P001683 | Qty: 21
+O00043632 | Product P000614 | Qty: 12
+"
+U02,web_session_default,track,Do you know the Order ID you want to track? (yes/no)
+U02,web_session_default,no,"📦 Recent Orders:
+
+1. O00043627 | Product P001693
+2. O00043629 | Product P001683
+3. O00043630 | Product P001400
+4. O00043631 | Product P001683
+5. O00043632 | Product P000614
+
+👉 Reply like: track 1"
+U02,web_session_default,track 4,"
+📦 Order ID: O00043631
+Status: Processing
+Expected delivery in 3-5 days 🚚"
+U02,web_session_default,recommend some products,"Here are some products you might like:
+
+1. Acme Live (Brand: Acme) – ₹225.87 ⭐3.04
+2. Orion Bag (Brand: Orion) – ₹86.41 ⭐4.22
+3. NeoTech Make (Brand: NeoTech) – ₹71.52 ⭐4.54
+4. NeoTech Decide (Brand: NeoTech) – ₹168.44 ⭐3.48
+5. Solace Car (Brand: Solace) – ₹135.38 ⭐3.3
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U02,web_session_default,show me details of 4,"
+📦 Product Details
+
+Name: NeoTech Decide
+Brand: NeoTech
+Category: Clothing
+Price: ₹168.44
+Rating: ⭐3.48
+"
+U02,web_session_default,can you repeat my last order,"📦 Recent Orders:
+
+1. O00043627 | Product P001693
+2. O00043629 | Product P001683
+3. O00043630 | Product P001400
+4. O00043631 | Product P001683
+5. O00043632 | Product P000614
+
+👉 Reply like: repeat 1"
+U02,web_session_default,repeat 5,"🔁 Reorder successful
+New Order ID: O00043634"
+U05,web_session_default,hello,Hello 👋 How can I assist you today?
+U05,web_session_default,i want know about my orders,"📦 Your Orders:
+
+O00043529 | Product P000349 | Qty: 1
+O00043530 | Product P001103 | Qty: 1
+O00043531 | Product P000052 | Qty: 1
+O00043532 | Product P001100 | Qty: 1
+O00043533 | Product P000516 | Qty: 1
+O00043534 | Product P000098 | Qty: 1
+O00043535 | Product P000002 | Qty: 1
+O00043536 | Product P000002 | Qty: 1
+O00043537 | Product P000002 | Qty: 1
+O00043538 | Product P001242 | Qty: 1
+O00043539 | Product P001242 | Qty: 1
+O00043540 | Product P001242 | Qty: 1
+O00043541 | Product P001242 | Qty: 1
+O00043542 | Product P001242 | Qty: 1
+O00043621 | Product P000728 | Qty: 15
+O00043622 | Product P000283 | Qty: 12
+O00043633 | Product P000574 | Qty: 5
+"
+U05,web_session_default,track my order,Do you know the Order ID you want to track? (yes/no)
+U05,web_session_default,yes,Please provide your Order ID
+U05,web_session_default,O00043633,"
+📦 Order ID: O00043633
+Status: Processing
+Expected delivery in 3-5 days 🚚"
+U05,web_session_default,track my order,Do you know the Order ID you want to track? (yes/no)
+U05,web_session_default,no,"📦 Recent Orders:
+
+1. O00043541 | Product P001242
+2. O00043542 | Product P001242
+3. O00043621 | Product P000728
+4. O00043622 | Product P000283
+5. O00043633 | Product P000574
+
+👉 Reply like: track 1"
+U05,web_session_default,track 2,"
+📦 Order ID: O00043542
+Status: Processing
+Expected delivery in 3-5 days 🚚"
+U05,web_session_default,repeat my last order,"📦 Recent Orders:
+
+1. O00043541 | Product P001242
+2. O00043542 | Product P001242
+3. O00043621 | Product P000728
+4. O00043622 | Product P000283
+5. O00043633 | Product P000574
+
+👉 Reply like: repeat 1"
+U05,web_session_default,repeat 4,"🔁 Reorder successful
+New Order ID: O00043635"
+U05,web_session_default,i want to cancel a order,Do you know the Order ID you want to cancel? (yes/no)
+U05,web_session_default,no,"📦 Recent Orders:
+
+1. O00043542 | Product P001242
+2. O00043621 | Product P000728
+3. O00043622 | Product P000283
+4. O00043633 | Product P000574
+5. O00043635 | Product P000283
+
+👉 Reply like: cancel 1"
+U03,web_session_default,hi,Hello 👋 How can I assist you today?
+U03,web_session_default,how are you,Hello 👋 How can I assist you today?
+U03,web_session_default,show my orders,"📦 Your Orders:
+
+O00043543 | Product P000937 | Qty: 1
+O00043544 | Product P000937 | Qty: 1
+O00043545 | Product P000937 | Qty: 1
+O00043546 | Product P000937 | Qty: 1
+O00043547 | Product P000937 | Qty: 1
+O00043548 | Product P000937 | Qty: 1
+O00043549 | Product P001593 | Qty: 1
+O00043550 | Product P001593 | Qty: 1
+O00043551 | Product P001593 | Qty: 1
+O00043552 | Product P001593 | Qty: 1
+O00043553 | Product P001593 | Qty: 1
+O00043554 | Product P001593 | Qty: 1
+O00043555 | Product P001593 | Qty: 1
+O00043556 | Product P001593 | Qty: 1
+O00043557 | Product P001593 | Qty: 1
+O00043558 | Product P001593 | Qty: 1
+O00043559 | Product P001593 | Qty: 1
+O00043560 | Product P001593 | Qty: 1
+O00043561 | Product P001593 | Qty: 1
+O00043562 | Product P001593 | Qty: 1
+O00043563 | Product P001593 | Qty: 1
+O00043564 | Product P001059 | Qty: 1
+O00043565 | Product P001059 | Qty: 1
+O00043566 | Product P001059 | Qty: 1
+O00043567 | Product P001059 | Qty: 1
+O00043568 | Product P001059 | Qty: 1
+O00043569 | Product P001059 | Qty: 1
+O00043570 | Product P001059 | Qty: 1
+O00043571 | Product P001059 | Qty: 1
+O00043572 | Product P001059 | Qty: 1
+O00043573 | Product P001059 | Qty: 1
+O00043574 | Product P001059 | Qty: 1
+O00043575 | Product P001059 | Qty: 1
+O00043576 | Product P001059 | Qty: 1
+O00043577 | Product P001059 | Qty: 1
+O00043578 | Product P001059 | Qty: 1
+O00043579 | Product P001059 | Qty: 1
+O00043580 | Product P001059 | Qty: 1
+O00043581 | Product P001059 | Qty: 1
+O00043582 | Product P001059 | Qty: 1
+O00043583 | Product P001059 | Qty: 1
+O00043584 | Product P001059 | Qty: 1
+O00043585 | Product P001059 | Qty: 1
+O00043586 | Product P001059 | Qty: 1
+O00043587 | Product P001059 | Qty: 1
+O00043588 | Product P001059 | Qty: 1
+O00043589 | Product P001059 | Qty: 1
+O00043590 | Product P001059 | Qty: 1
+O00043591 | Product P001059 | Qty: 1
+O00043592 | Product P001059 | Qty: 1
+O00043593 | Product P001059 | Qty: 1
+O00043594 | Product P001059 | Qty: 1
+O00043595 | Product P001059 | Qty: 1
+O00043596 | Product P001059 | Qty: 1
+O00043597 | Product P001059 | Qty: 1
+O00043598 | Product P001059 | Qty: 1
+O00043599 | Product P001059 | Qty: 1
+O00043600 | Product P001059 | Qty: 1
+O00043601 | Product P001059 | Qty: 1
+O00043602 | Product P001059 | Qty: 1
+O00043603 | Product P001059 | Qty: 1
+O00043604 | Product P001059 | Qty: 1
+O00043605 | Product P001059 | Qty: 1
+O00043606 | Product P001059 | Qty: 1
+O00043607 | Product P001059 | Qty: 1
+O00043608 | Product P001059 | Qty: 1
+O00043609 | Product P001059 | Qty: 1
+O00043610 | Product P001059 | Qty: 1
+O00043611 | Product P001059 | Qty: 1
+O00043612 | Product P001059 | Qty: 1
+O00043613 | Product P001059 | Qty: 1
+O00043614 | Product P001059 | Qty: 1
+O00043615 | Product P001059 | Qty: 1
+O00043616 | Product P001059 | Qty: 1
+O00043617 | Product P001059 | Qty: 1
+O00043618 | Product P001059 | Qty: 1
+O00043619 | Product P000732 | Qty: 16
+O00043620 | Product P001400 | Qty: 55
+O00043631 | Product P000966 | Qty: 15
+O00043631 | Product P000966 | Qty: 15
+O00043631 | Product P000937 | Qty: 1
+"
+U03,web_session_default,cancel O00043543,Do you know the Order ID you want to cancel? (yes/no)
+U03,web_session_default,no,"📦 Recent Orders:
+
+1. O00043619 | Product P000732
+2. O00043620 | Product P001400
+3. O00043631 | Product P000966
+4. O00043631 | Product P000966
+5. O00043631 | Product P000937
+
+👉 Reply like: cancel 1"
+U03,web_session_default,cancel 3,Please provide reason for cancellation
+U03,web_session_default,iudsagfiaugflaeiufkwuqefgkqwiu,"❌ Cancelled orders: O00043631
+Reason: iudsagfiaugflaeiufkwuqefgkqwiu"
+U03,web_session_default,where is my order,Do you know the Order ID you want to track? (yes/no)
+U03,web_session_default,yes,Please provide your Order ID
+U03,web_session_default,O00043631,Order not found.
+U03,web_session_default,track my orders,Do you know the Order ID you want to track? (yes/no)
+U03,web_session_default,no,"📦 Recent Orders:
+
+1. O00043616 | Product P001059
+2. O00043617 | Product P001059
+3. O00043618 | Product P001059
+4. O00043619 | Product P000732
+5. O00043620 | Product P001400
+
+👉 Reply like: track 1"
+U03,web_session_default,track 5,"
+📦 Order ID: O00043620
+Status: Processing
+Expected delivery in 3-5 days 🚚"
+U03,web_session_default,my order got delayed,Do you know the Order ID you want to track? (yes/no)
+U01,web_session_default,hello,Hello 👋 How can I assist you today?
+U01,web_session_default,i want to track orders,Do you know the Order ID you want to track? (yes/no)
+U01,web_session_default,nope,Do you know the Order ID you want to track? (yes/no)
+U01,web_session_default,nope,Do you know the Order ID you want to track? (yes/no)
+U01,web_session_default,no,You have no recent orders.
+U01,web_session_default,list my orders,You have no orders yet.
+A01,web_session_default,hi,Hello 👋 How can I assist you today?
+A01,web_session_default,show my orders,You have no orders yet.
+U05,web_session_default,hello,Hello 👋 How can I assist you today?
+U05,web_session_default,show my orders,"📦 Your Orders:
+
+O00043529 | Product P000349 | Qty: 1
+O00043530 | Product P001103 | Qty: 1
+O00043531 | Product P000052 | Qty: 1
+O00043532 | Product P001100 | Qty: 1
+O00043533 | Product P000516 | Qty: 1
+O00043534 | Product P000098 | Qty: 1
+O00043535 | Product P000002 | Qty: 1
+O00043536 | Product P000002 | Qty: 1
+O00043537 | Product P000002 | Qty: 1
+O00043538 | Product P001242 | Qty: 1
+O00043539 | Product P001242 | Qty: 1
+O00043540 | Product P001242 | Qty: 1
+O00043541 | Product P001242 | Qty: 1
+O00043542 | Product P001242 | Qty: 1
+O00043621 | Product P000728 | Qty: 15
+O00043622 | Product P000283 | Qty: 12
+O00043633 | Product P000574 | Qty: 5
+O00043635 | Product P000283 | Qty: 12
+"
+U05,web_session_default,show coffee,"Here are some products you might like:
+
+1. Pulse Look (Brand: Pulse) – ₹11.71 ⭐4.78
+2. Pulse Direction (Brand: Pulse) – ₹214.62 ⭐4.62
+3. Pulse Goal (Brand: Pulse) – ₹140.3 ⭐4.5
+4. Pulse Debate (Brand: Pulse) – ₹112.79 ⭐3.35
+5. Harbor Cup (Brand: Harbor) – ₹18.37 ⭐2.99
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U05,web_session_default,compare 3 5,"
+📊 Product Comparison
+
+Pulse Goal  VS  Harbor Cup
+-------------------------------------------
+Brand:   Pulse | Harbor
+Price:   ₹140.3 | ₹18.37
+Rating:  ⭐4.5 | ⭐2.99
+Category:Home & Kitchen | Groceries
+"
+U05,efaf3bda-c8cf-4fa7-9811-fba7da32850b,hello,Hello 👋 How can I assist you today?
+U05,efaf3bda-c8cf-4fa7-9811-fba7da32850b,fb.ldsjfnd.kjsn,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,45c85625-f708-44e5-a896-c96eaf010ad2,LKHFLKSLFKJLSKDFLKSFLKSJGLKGJLGK,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,45c85625-f708-44e5-a896-c96eaf010ad2,SNLKNGLSKNGLWLGHLWKGHLKWEJGLKHLKWHELGKLKGLWKEGLKEWLGKWJEGKJEWLKGJLWEKG,"🤖 I understand you want to fallback, but I'm still learning how to do that!"
+U05,efaf3bda-c8cf-4fa7-9811-fba7da32850b,HI,Hello 👋 How can I assist you today?
+U05,efaf3bda-c8cf-4fa7-9811-fba7da32850b,KLJ/LXGIJLK,"🤖 I understand you want to fallback, but I'm still learning how to do that!"
+U05,76a24ceb-6538-45ce-a507-ac6afd38e361,hello,Hello 👋 How can I assist you today?
+U05,76a24ceb-6538-45ce-a507-ac6afd38e361,show my orders,"📦 Your Orders:
+
+O00043529 | Product P000349 | Qty: 1
+O00043530 | Product P001103 | Qty: 1
+O00043531 | Product P000052 | Qty: 1
+O00043532 | Product P001100 | Qty: 1
+O00043533 | Product P000516 | Qty: 1
+O00043534 | Product P000098 | Qty: 1
+O00043535 | Product P000002 | Qty: 1
+O00043536 | Product P000002 | Qty: 1
+O00043537 | Product P000002 | Qty: 1
+O00043538 | Product P001242 | Qty: 1
+O00043539 | Product P001242 | Qty: 1
+O00043540 | Product P001242 | Qty: 1
+O00043541 | Product P001242 | Qty: 1
+O00043542 | Product P001242 | Qty: 1
+O00043621 | Product P000728 | Qty: 15
+O00043622 | Product P000283 | Qty: 12
+O00043633 | Product P000574 | Qty: 5
+O00043635 | Product P000283 | Qty: 12
+"
+U05,76a24ceb-6538-45ce-a507-ac6afd38e361,show me cars,"Here are some products you might like:
+
+1. NeoTech Song (Brand: NeoTech) – ₹286.31 ⭐4.73
+2. NeoTech Car (Brand: NeoTech) – ₹19.55 ⭐4.17
+3. Solace Show (Brand: Solace) – ₹874.11 ⭐3.87
+4. Solace Car (Brand: Solace) – ₹135.38 ⭐3.3
+5. NeoTech Reveal (Brand: NeoTech) – ₹229.68 ⭐2.97
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U05,2d7f98e2-fe86-4e77-85f5-3bacc10484be,hello,Hello 👋 How can I assist you today?
+U05,2d7f98e2-fe86-4e77-85f5-3bacc10484be,gfhjgfjhfmjdh,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,2d7f98e2-fe86-4e77-85f5-3bacc10484be,"kdsh,dgsbjfhbdsj","🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,2d7f98e2-fe86-4e77-85f5-3bacc10484be,uadfkjshygfkjhgfkjagskjfga,"🤖 I understand you want to fallback, but I'm still learning how to do that!"
+U05,a3cab43c-3ae3-4c34-950f-8cd5396a67e3,hello,Hello 👋 How can I assist you today?
+U05,a3cab43c-3ae3-4c34-950f-8cd5396a67e3,KJAhfkjhakjahdfkjahkjhfkjhlkajf;klj;ajf;kjflkadjlkj;akjf;ksjflkajlhgfjagfgjGFHJGF,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,d342b59a-747f-4bb5-a36e-834476683d17,hello,Hello 👋 How can I assist you today?
+U05,766e15e3-534b-4982-b559-8e1f7aa5acc9,show my orders,"📦 Your Orders:
+
+O00043529 | Product P000349 | Qty: 1
+O00043530 | Product P001103 | Qty: 1
+O00043531 | Product P000052 | Qty: 1
+O00043532 | Product P001100 | Qty: 1
+O00043533 | Product P000516 | Qty: 1
+O00043534 | Product P000098 | Qty: 1
+O00043535 | Product P000002 | Qty: 1
+O00043536 | Product P000002 | Qty: 1
+O00043537 | Product P000002 | Qty: 1
+O00043538 | Product P001242 | Qty: 1
+O00043539 | Product P001242 | Qty: 1
+O00043540 | Product P001242 | Qty: 1
+O00043541 | Product P001242 | Qty: 1
+O00043542 | Product P001242 | Qty: 1
+O00043621 | Product P000728 | Qty: 15
+O00043622 | Product P000283 | Qty: 12
+O00043633 | Product P000574 | Qty: 5
+O00043635 | Product P000283 | Qty: 12
+"
+U05,24d36619-95fa-4c1f-a44a-8757f2c27ffe,gfxdfdfx,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,2f1ad869-0cdb-424c-a82e-0b60a30e1b31,gfxhgfdcjgfdhgfdhgfshfdsfhdzfd,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,a2d15f06-49ee-43dd-8fac-ba629c31c00d,fkuyfytfty,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,d08fc884-2ebb-4240-b159-3523172f9179,show cars,"Here are some products you might like:
+
+1. NeoTech Car (Brand: NeoTech) – ₹19.55 ⭐4.17
+2. Solace Show (Brand: Solace) – ₹874.11 ⭐3.87
+3. NeoTech Camera (Brand: NeoTech) – ₹74.61 ⭐3.79
+4. Solace Car (Brand: Solace) – ₹135.38 ⭐3.3
+5. NeoTech Reveal (Brand: NeoTech) – ₹229.68 ⭐2.97
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U05,dee84082-41df-4b1f-9385-19a7dc008b68,hello,Hello 👋 How can I assist you today?
+U05,0fb88baf-540b-4ac3-b9e0-0a9f8a21062a,show cars,"Here are some products you might like:
+
+1. NeoTech Car (Brand: NeoTech) – ₹19.55 ⭐4.17
+2. Solace Show (Brand: Solace) – ₹874.11 ⭐3.87
+3. NeoTech Camera (Brand: NeoTech) – ₹74.61 ⭐3.79
+4. Solace Car (Brand: Solace) – ₹135.38 ⭐3.3
+5. NeoTech Reveal (Brand: NeoTech) – ₹229.68 ⭐2.97
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U05,8e6c6db1-aaf2-4f3d-be66-cf2c200f0eda,hello,Hello 👋 How can I assist you today?
+U05,c5cee976-4a60-469c-a15e-5f182bdf99d8,dhhADHJAB,🤖 I'm not quite sure I understood. Could you rephrase that?
+U05,6da28672-abd7-47ef-ac20-41ebda730d89,HELLO,Hello 👋 How can I assist you today?
+U05,c1a91c42-62c2-4d45-92ae-b4cc8ad05561,GKJHGJHG,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,3030012b-a506-44c3-93cf-7a7f5ca5d419,HI,Hello 👋 How can I assist you today?
+U05,284f13df-4f41-403c-adb3-06180807b29f,SHOW ORDERS,"📦 Your Orders:
+
+O00043529 | Product P000349 | Qty: 1
+O00043530 | Product P001103 | Qty: 1
+O00043531 | Product P000052 | Qty: 1
+O00043532 | Product P001100 | Qty: 1
+O00043533 | Product P000516 | Qty: 1
+O00043534 | Product P000098 | Qty: 1
+O00043535 | Product P000002 | Qty: 1
+O00043536 | Product P000002 | Qty: 1
+O00043537 | Product P000002 | Qty: 1
+O00043538 | Product P001242 | Qty: 1
+O00043539 | Product P001242 | Qty: 1
+O00043540 | Product P001242 | Qty: 1
+O00043541 | Product P001242 | Qty: 1
+O00043542 | Product P001242 | Qty: 1
+O00043621 | Product P000728 | Qty: 15
+O00043622 | Product P000283 | Qty: 12
+O00043633 | Product P000574 | Qty: 5
+O00043635 | Product P000283 | Qty: 12
+"
+U05,6ab6b6df-c7d7-4222-a83a-cc88317563fe,HELLO,Hello 👋 How can I assist you today?
+U05,af115043-bd73-4762-985b-5aad731efbd8,SHOW CARS,"Here are some products you might like:
+
+1. NeoTech Car (Brand: NeoTech) – ₹19.55 ⭐4.17
+2. Solace Show (Brand: Solace) – ₹874.11 ⭐3.87
+3. NeoTech Camera (Brand: NeoTech) – ₹74.61 ⭐3.79
+4. Solace Car (Brand: Solace) – ₹135.38 ⭐3.3
+5. NeoTech Reveal (Brand: NeoTech) – ₹229.68 ⭐2.97
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U05,9c209191-f27b-4502-8a7c-26483789e871,HI,Hello 👋 How can I assist you today?
+U05,9c209191-f27b-4502-8a7c-26483789e871,UHSKBDKJH,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,9c209191-f27b-4502-8a7c-26483789e871,SHOW CARS,"Here are some products you might like:
+
+1. NeoTech Car (Brand: NeoTech) – ₹19.55 ⭐4.17
+2. Solace Show (Brand: Solace) – ₹874.11 ⭐3.87
+3. NeoTech Camera (Brand: NeoTech) – ₹74.61 ⭐3.79
+4. Solace Car (Brand: Solace) – ₹135.38 ⭐3.3
+5. NeoTech Reveal (Brand: NeoTech) – ₹229.68 ⭐2.97
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U05,7fd71c36-e7a6-4456-8652-f9bd2dfc62fb,HELLO,Hello 👋 How can I assist you today?
+U05,654498c4-0f2a-43d2-a0d1-098b5b330766,"KKDJBJ,HB","🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,63d650bf-1cc1-4bda-862a-4da106b47ff1,BKDBWJH,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,63d650bf-1cc1-4bda-862a-4da106b47ff1,DEWLJ,"Here are some products you might like:
+
+1. Nimbus Foreign (Brand: Nimbus) – ₹40.7 ⭐4.62
+2. Solace Evening (Brand: Solace) – ₹43.13 ⭐4.51
+3. Harbor Difference (Brand: Harbor) – ₹51.52 ⭐4.34
+4. Nimbus Who (Brand: Nimbus) – ₹36.16 ⭐4.07
+5. NeoTech Person (Brand: NeoTech) – ₹19.14 ⭐3.04
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U05,63d650bf-1cc1-4bda-862a-4da106b47ff1,hey,Hello 👋 How can I assist you today?
+U05,63d650bf-1cc1-4bda-862a-4da106b47ff1,show orders,"📦 Your Orders:
+
+O00043529 | Product P000349 | Qty: 1
+O00043530 | Product P001103 | Qty: 1
+O00043531 | Product P000052 | Qty: 1
+O00043532 | Product P001100 | Qty: 1
+O00043533 | Product P000516 | Qty: 1
+O00043534 | Product P000098 | Qty: 1
+O00043535 | Product P000002 | Qty: 1
+O00043536 | Product P000002 | Qty: 1
+O00043537 | Product P000002 | Qty: 1
+O00043538 | Product P001242 | Qty: 1
+O00043539 | Product P001242 | Qty: 1
+O00043540 | Product P001242 | Qty: 1
+O00043541 | Product P001242 | Qty: 1
+O00043542 | Product P001242 | Qty: 1
+O00043621 | Product P000728 | Qty: 15
+O00043622 | Product P000283 | Qty: 12
+O00043633 | Product P000574 | Qty: 5
+O00043635 | Product P000283 | Qty: 12
+"
+U05,63d650bf-1cc1-4bda-862a-4da106b47ff1,track,Do you know the Order ID you want to track? (yes/no)
+U05,63d650bf-1cc1-4bda-862a-4da106b47ff1,no,"📦 Recent Orders:
+
+1. O00043542 | Product P001242
+2. O00043621 | Product P000728
+3. O00043622 | Product P000283
+4. O00043633 | Product P000574
+5. O00043635 | Product P000283
+
+👉 Reply like: track 1"
+U05,63d650bf-1cc1-4bda-862a-4da106b47ff1,track 2,"
+📦 Order ID: O00043621
+Status: Processing
+Expected delivery in 3-5 days 🚚"
+U05,63d650bf-1cc1-4bda-862a-4da106b47ff1,track 3 4,Do you know the Order ID you want to track? (yes/no)
+U05,63d650bf-1cc1-4bda-862a-4da106b47ff1,.zdvkakn.kak.fask.,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U05,e74ccacf-2a25-41ce-8264-a12e0fb90d72,hello,Hello 👋 How can I assist you today?
+U05,e74ccacf-2a25-41ce-8264-a12e0fb90d72,show orders,"📦 Your Orders:
+
+O00043529 | Product P000349 | Qty: 1
+O00043530 | Product P001103 | Qty: 1
+O00043531 | Product P000052 | Qty: 1
+O00043532 | Product P001100 | Qty: 1
+O00043533 | Product P000516 | Qty: 1
+O00043534 | Product P000098 | Qty: 1
+O00043535 | Product P000002 | Qty: 1
+O00043536 | Product P000002 | Qty: 1
+O00043537 | Product P000002 | Qty: 1
+O00043538 | Product P001242 | Qty: 1
+O00043539 | Product P001242 | Qty: 1
+O00043540 | Product P001242 | Qty: 1
+O00043541 | Product P001242 | Qty: 1
+O00043542 | Product P001242 | Qty: 1
+O00043621 | Product P000728 | Qty: 15
+O00043622 | Product P000283 | Qty: 12
+O00043633 | Product P000574 | Qty: 5
+O00043635 | Product P000283 | Qty: 12
+"
+U05,e74ccacf-2a25-41ce-8264-a12e0fb90d72,track O00043529,Do you know the Order ID you want to track? (yes/no)
+U05,e74ccacf-2a25-41ce-8264-a12e0fb90d72,no,"📦 Recent Orders:
+
+1. O00043542 | Product P001242
+2. O00043621 | Product P000728
+3. O00043622 | Product P000283
+4. O00043633 | Product P000574
+5. O00043635 | Product P000283
+
+👉 Reply like: track 1"
+U05,e74ccacf-2a25-41ce-8264-a12e0fb90d72,track 2,"
+📦 Order ID: O00043621
+Status: Processing
+Expected delivery in 3-5 days 🚚"
+U03,9712242c-3202-4bcf-9ce5-5d0e37a05f4f,hi,Hello 👋 How can I assist you today?
+U03,9712242c-3202-4bcf-9ce5-5d0e37a05f4f,how are you,Hello 👋 How can I assist you today?
+U02,conv_06a3fdbf,helllo,"Here are some products you might like:
+
+1. Everest Image (Brand: Everest) – ₹42.47 ⭐4.42
+2. Everest Fire (Brand: Everest) – ₹257.15 ⭐4.37
+3. Solace Everyone (Brand: Solace) – ₹242.11 ⭐3.76
+4. Everest Truth (Brand: Everest) – ₹104.12 ⭐3.57
+5. Nimbus Risk (Brand: Nimbus) – ₹69.68 ⭐3.41
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U02,conv_06a3fdbf,hello,Hello 👋 How can I assist you today?
+U05,4959c2fd-7abf-4f94-9a04-b3b0354b766b,heello,"Here are some products you might like:
+
+1. Nimbus Foot (Brand: Nimbus) – ₹299.8 ⭐4.4
+2. Solace Down (Brand: Solace) – ₹114.24 ⭐4.22
+3. Solace Education (Brand: Solace) – ₹180.9 ⭐3.95
+4. Solace Foot (Brand: Solace) – ₹12.79 ⭐3.48
+5. Harbor Foot (Brand: Harbor) – ₹14.81 ⭐3.0
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U02,conv_ff9bae0d,hi,Hello 👋 How can I assist you today?
+U03,bfb201af-d807-494a-a646-792808c9ebdd,hello,Hello 👋 How can I assist you today?
+U03,029dff4d-ea78-4d62-b13b-9611a9307ed1,hello,Hello 👋 How can I assist you today?
+U02,2e9acd9b-73d4-45de-9086-7e2326e0be8a,hello,Hello 👋 How can I assist you today?
+U02,2e9acd9b-73d4-45de-9086-7e2326e0be8a,i ant my orders,"📦 Your Orders:
+
+O00043624 | Product P000864 | Qty: 123
+O00043626 | Product P001185 | Qty: 15
+O00043629 | Product P000019 | Qty: 55
+O00043627 | Product P001693 | Qty: 151
+O00043629 | Product P001683 | Qty: 21
+O00043630 | Product P001400 | Qty: 9
+O00043631 | Product P001683 | Qty: 21
+O00043632 | Product P000614 | Qty: 12
+O00043634 | Product P000614 | Qty: 12
+"
+U02,2e9acd9b-73d4-45de-9086-7e2326e0be8a,show me cars,"Here are some products you might like:
+
+1. NeoTech Song (Brand: NeoTech) – ₹286.31 ⭐4.73
+2. NeoTech Car (Brand: NeoTech) – ₹19.55 ⭐4.17
+3. Solace Show (Brand: Solace) – ₹874.11 ⭐3.87
+4. Solace Car (Brand: Solace) – ₹135.38 ⭐3.3
+5. NeoTech Reveal (Brand: NeoTech) – ₹229.68 ⭐2.97
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U02,2e9acd9b-73d4-45de-9086-7e2326e0be8a,price 4,💰 The price of Solace Car is ₹135.38.
+U02,ae510ee7-b712-4ba3-be69-eec60d0a5f62,hello,Hello 👋 How can I assist you today?
+U02,ae510ee7-b712-4ba3-be69-eec60d0a5f62,how are you,Hello 👋 How can I assist you today?
+U02,ae510ee7-b712-4ba3-be69-eec60d0a5f62,jL>KJAcb.k,"Here are some products you might like:
+
+1. Harbor Pick (Brand: Harbor) – ₹14.7 ⭐3.58
+2. Astra Key (Brand: Astra) – ₹475.65 ⭐3.43
+3. NeoTech Person (Brand: NeoTech) – ₹19.14 ⭐3.04
+4. Astra Who (Brand: Astra) – ₹46.57 ⭐2.93
+5. Astra Player (Brand: Astra) – ₹1.72 ⭐2.6
+
+You can ask:
+• details 1
+• price 2
+• buy 1
+• compare 1 2
+"
+U02,ae510ee7-b712-4ba3-be69-eec60d0a5f62,uaduhkjfhskjdfhwklhflaskjdhafljsahglkhdslkghlskghlsdgk,"🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U02,ae510ee7-b712-4ba3-be69-eec60d0a5f62,"k.UGFBAJdshfb,jbf.kjbdf.ksjbdvkjbjldksh","🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U02,ae510ee7-b712-4ba3-be69-eec60d0a5f62,"hjsavfjshagvkhbjhgcagshvbkjdshgcsdvbf,jdsdhcdvfbbd,smhvzdfbds,jmhvndzv,nmvnSb","🤖 I understand you want to compare product, but I'm still learning how to do that!"
+U02,ffda6580-4f76-4868-aa22-b2a78dfe994d,zdfbdzfbzdfbzdbdfdfbD,"🤖 I understand you want to compare product, but I'm still learning how to do that!"

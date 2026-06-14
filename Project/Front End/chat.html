@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NLP AI | Pro Edition</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root{
+    --bg-body:#05070a;
+    --chat-bg:rgba(13,17,23,.82);
+    --accent:#3b82f6;
+    --accent2:#8b5cf6;
+    --success:#10b981;
+    --text:#f0f6fc;
+    --dim:#8b949e;
+    --border:rgba(255,255,255,.08);
+}
+.light-mode{
+    --bg-body:#eef2f7;
+    --chat-bg:rgba(255,255,255,.92);
+    --accent:#2563eb;
+    --accent2:#7c3aed;
+    --text:#1f2328;
+    --dim:#586069;
+    --border:rgba(0,0,0,.08);
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Plus Jakarta Sans',sans-serif;
+    background:var(--bg-body);
+    color:var(--text);
+    height:100vh;
+    display:flex;
+    gap:18px;
+    padding:18px;
+    overflow:hidden;
+}
+body::before{
+    content:"";
+    position:fixed;
+    inset:-50%;
+    background:radial-gradient(circle,rgba(59,130,246,.05),transparent 40%);
+    animation:spin 40s linear infinite;
+    z-index:-1;
+}
+@keyframes spin{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:290px;
+    background:var(--chat-bg);
+    border:1px solid var(--border);
+    border-radius:26px;
+    padding:24px 18px;
+    display:flex;
+    flex-direction:column;
+    backdrop-filter:blur(20px);
+}
+.logo{
+    font-size:1.2rem;
+    font-weight:800;
+    margin-bottom:26px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+.logo-dot{
+    width:12px;
+    height:12px;
+    border-radius:4px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+}
+.btn-new,.btn-logout{
+    border:none;
+    cursor:pointer;
+    border-radius:16px;
+    padding:14px;
+    font-weight:800;
+    transition:.25s;
+}
+.btn-new{
+    color:#fff;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    margin-bottom:18px;
+}
+.btn-new:hover{
+    transform:translateY(-2px);
+}
+.btn-logout{
+    margin-top:auto;
+    background:transparent;
+    color:#ef4444;
+    border:1px solid rgba(239,68,68,.25);
+}
+.btn-logout:hover{
+    background:#ef4444;
+    color:#fff;
+}
+
+.history-list{
+    flex:1;
+    overflow:auto;
+    padding-right:4px;
+}
+.history-item{
+    padding:12px 14px;
+    border-radius:14px;
+    margin-bottom:10px;
+    cursor:pointer;
+    font-size:.88rem;
+    color:var(--dim);
+    border:1px solid transparent;
+    background:rgba(255,255,255,.02);
+    transition:.2s;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+}
+.history-item:hover{
+    color:var(--text);
+    transform:translateX(4px);
+}
+.history-item.active{
+    color:var(--accent);
+    border-color:var(--accent);
+}
+
+/* MAIN */
+.main{
+    flex:1;
+}
+.chat{
+    height:100%;
+    background:var(--chat-bg);
+    border:1px solid var(--border);
+    border-radius:26px;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+    backdrop-filter:blur(20px);
+}
+.header{
+    padding:18px 28px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid var(--border);
+}
+.status{
+    font-size:.8rem;
+    font-weight:800;
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+.status-dot{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:var(--success);
+}
+.btn-mode{
+    border:none;
+    cursor:pointer;
+    border-radius:18px;
+    padding:10px 18px;
+    background:rgba(255,255,255,.05);
+    color:var(--text);
+}
+
+.messages{
+    flex:1;
+    overflow:auto;
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+.user{
+    align-self:flex-end;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;
+    padding:14px 22px;
+    border-radius:22px 22px 8px 22px;
+    max-width:75%;
+    white-space:pre-wrap;
+}
+.bot-wrap{
+    display:flex;
+    gap:14px;
+    max-width:90%;
+}
+.bot-avatar{
+    width:42px;
+    height:42px;
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    flex-shrink:0;
+}
+.bot-card{
+    background:rgba(255,255,255,.03);
+    border:1px solid var(--border);
+    border-radius:20px;
+    padding:18px 22px;
+    line-height:1.7;
+    white-space:pre-wrap;
+}
+
+.footer{
+    border-top:1px solid var(--border);
+    padding:22px 28px;
+    display:flex;
+    gap:14px;
+}
+.input-shell{
+    flex:1;
+    border:1px solid var(--border);
+    border-radius:20px;
+    padding:0 18px;
+}
+.input-shell input{
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    color:var(--text);
+    padding:16px 0;
+}
+.btn-send{
+    border:none;
+    cursor:pointer;
+    border-radius:18px;
+    padding:0 26px;
+    color:#fff;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+}
+.typing{
+    padding:0 30px 14px 88px;
+    color:var(--accent);
+    display:none;
+    font-size:.85rem;
+    font-weight:700;
+}
+</style>
+</head>
+<body>
+
+<aside class="sidebar">
+    <div class="logo">
+        <div class="logo-dot"></div>
+        NLP AI
+    </div>
+
+    <button class="btn-new" onclick="app.newChat()">
+        <i class="fas fa-plus"></i> NEW SESSION
+    </button>
+
+    <div id="conversationList" class="history-list"></div>
+
+    <button class="btn-logout" onclick="app.logout()">
+        <i class="fas fa-power-off"></i> LOGOUT
+    </button>
+</aside>
+
+<main class="main">
+<div class="chat">
+
+<header class="header">
+    <div class="status">
+        <div class="status-dot"></div>
+        NLP DRIVEN CONVERSATIONAL AI
+    </div>
+
+    <button class="btn-mode" id="themeBtn" onclick="app.toggleTheme()">
+        <i class="fas fa-moon"></i> DARK MODE
+    </button>
+</header>
+
+<div id="messages" class="messages"></div>
+
+<div id="typing" class="typing">
+    AI thinking...
+</div>
+
+<div class="footer">
+    <div class="input-shell">
+        <input id="messageInput" placeholder="Type your message..." autocomplete="off">
+    </div>
+
+    <button class="btn-send" onclick="app.sendMessage()">
+        <i class="fas fa-paper-plane"></i>
+    </button>
+</div>
+
+</div>
+</main>
+
+<script>
+
+if(!localStorage.getItem("user_id")){
+    window.location.href="login.html";
+}
+
+class AIAssistant{
+
+    constructor(){
+        this.user_id = localStorage.getItem("user_id");
+        this.currentChat = null;
+        this.chats = {};
+        this.init();
+    }
+
+    async init(){
+
+        const savedTheme = localStorage.getItem("theme");
+        if(savedTheme === "light"){
+            document.body.classList.add("light-mode");
+        }
+        this.updateThemeButton();
+
+        document.getElementById("messageInput")
+        .addEventListener("keypress",(e)=>{
+            if(e.key==="Enter") this.sendMessage();
+        });
+
+        await this.loadConversations();
+
+        if(!this.currentChat){
+            await this.newChat();
+        }
+    }
+
+    escapeHTML(text){
+        return String(text)
+        .replace(/&/g,"&amp;")
+        .replace(/</g,"&lt;")
+        .replace(/>/g,"&gt;")
+        .replace(/"/g,"&quot;")
+        .replace(/'/g,"&#039;");
+    }
+
+    appendMessage(text,type){
+
+        const box = document.getElementById("messages");
+
+        if(type==="user"){
+
+            const div=document.createElement("div");
+            div.className="user";
+            div.innerHTML=this.escapeHTML(text);
+            box.appendChild(div);
+
+        }else{
+
+            const wrap=document.createElement("div");
+            wrap.className="bot-wrap";
+
+            wrap.innerHTML=
+            `<div class="bot-avatar">
+                <i class="fas fa-brain"></i>
+            </div>
+            <div class="bot-card">${this.escapeHTML(text)}</div>`;
+
+            box.appendChild(wrap);
+        }
+
+        box.scrollTop = box.scrollHeight;
+    }
+
+    async loadConversations(){
+
+        try{
+
+            const res = await fetch(
+                `http://127.0.0.1:8000/user/conversations/${this.user_id}`
+            );
+
+            const data = await res.json();
+
+            this.chats = {};
+
+            data.forEach(conv=>{
+
+                const id = conv.conversation_id || conv;
+
+                this.chats[id] = {
+                    title: conv.title || "New Chat"
+                };
+
+            });
+
+            const saved = localStorage.getItem("currentChat");
+
+            if(saved && this.chats[saved]){
+                this.currentChat = saved;
+            }else{
+                const first = Object.keys(this.chats)[0];
+                this.currentChat = first || null;
+            }
+
+            this.renderSidebar();
+
+            if(this.currentChat){
+                await this.openChat(this.currentChat);
+            }
+
+        }catch(err){
+            console.log(err);
+        }
+    }
+
+    renderSidebar(){
+
+        const list=document.getElementById("conversationList");
+        list.innerHTML="";
+
+        Object.keys(this.chats).reverse().forEach(id=>{
+
+            const item=document.createElement("div");
+
+            item.className =
+                "history-item " +
+                (id===this.currentChat ? "active":"");
+
+            item.innerHTML =
+                `<i class="fas fa-comments"></i> ${this.escapeHTML(this.chats[id].title)}`;
+
+            item.onclick = ()=>this.openChat(id);
+
+            list.appendChild(item);
+
+        });
+    }
+
+    async openChat(id){
+
+        this.currentChat = id;
+        localStorage.setItem("currentChat",id);
+
+        const box=document.getElementById("messages");
+        box.innerHTML="";
+
+        try{
+
+            const res = await fetch(
+                `http://127.0.0.1:8000/user/conversation/${id}`
+            );
+
+            const data = await res.json();
+
+            data.forEach(row=>{
+
+                const userMsg = row.message || row.text || "";
+
+                if(userMsg.trim()!==""){
+                    this.appendMessage(userMsg,"user");
+                }
+
+                if((row.reply || "").trim()!==""){
+                    this.appendMessage(row.reply,"bot");
+                }
+
+            });
+
+        }catch(err){
+            console.log(err);
+        }
+
+        this.renderSidebar();
+    }
+
+    async newChat(){
+
+        try{
+
+            const res = await fetch(
+                `http://127.0.0.1:8000/conversation/new/${this.user_id}`,
+                {method:"POST"}
+            );
+
+            const data = await res.json();
+
+            this.currentChat = data.conversation_id;
+
+            this.chats[this.currentChat] = {
+                title:"New Chat"
+            };
+
+            localStorage.setItem("currentChat",this.currentChat);
+
+            document.getElementById("messages").innerHTML="";
+
+            this.renderSidebar();
+
+        }catch(err){
+            console.log(err);
+        }
+    }
+
+    async sendMessage(){
+
+        const input=document.getElementById("messageInput");
+        const text=input.value.trim();
+
+        if(!text) return;
+
+        if(!this.currentChat){
+            await this.newChat();
+        }
+
+        this.appendMessage(text,"user");
+        input.value="";
+
+        document.getElementById("typing").style.display="block";
+
+        try{
+
+            const res = await fetch(
+                "http://127.0.0.1:8000/chat",
+                {
+                    method:"POST",
+                    headers:{
+                        "Content-Type":"application/json"
+                    },
+                    body:JSON.stringify({
+                        user_id:this.user_id,
+                        text:text,
+                        conversation_id:this.currentChat
+                    })
+                }
+            );
+
+            const data = await res.json();
+
+            document.getElementById("typing").style.display="none";
+
+            this.appendMessage(data.reply,"bot");
+
+            if(this.chats[this.currentChat].title === "New Chat"){
+                this.chats[this.currentChat].title = text.slice(0,30);
+            }
+
+            this.renderSidebar();
+
+        }catch(err){
+
+            document.getElementById("typing").style.display="none";
+
+            this.appendMessage("Connection error.","bot");
+        }
+    }
+
+    updateThemeButton(){
+
+        const btn=document.getElementById("themeBtn");
+
+        if(document.body.classList.contains("light-mode")){
+            btn.innerHTML =
+            '<i class="fas fa-sun"></i> LIGHT MODE';
+        }else{
+            btn.innerHTML =
+            '<i class="fas fa-moon"></i> DARK MODE';
+        }
+    }
+
+    toggleTheme(){
+
+        document.body.classList.toggle("light-mode");
+
+        localStorage.setItem(
+            "theme",
+            document.body.classList.contains("light-mode")
+            ? "light"
+            : "dark"
+        );
+
+        this.updateThemeButton();
+    }
+
+    logout(){
+
+        if(confirm("Logout now?")){
+
+            localStorage.removeItem("user_id");
+            localStorage.removeItem("role");
+            localStorage.removeItem("currentChat");
+
+            window.location.href="login.html";
+        }
+    }
+}
+
+const app = new AIAssistant();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+[
+  {
+    "intent": "greeting",
+    "examples": [
+      "hi","hello","hey","hey there","hello there",
+      "hi bot","hello bot","good morning","good evening","good afternoon",
+      "yo","hi dude","hey assistant","hello friend","hi buddy",
+      "hey bro","hello bro","hi there","hey chatbot","hello chatbot"
+    ]
+  },
+
+  {
+    "intent": "product_search",
+    "examples": [
+      "show me laptops","find laptops","search for laptops",
+      "i need a laptop","i want a laptop","show laptops",
+      "find phones","search phones","i need a phone","show mobiles",
+      "find shoes","search shoes","i want shoes","show watches",
+      "find headphones","search headphones","show electronics",
+      "browse products","show items","find products",
+      "i need something","what do you have","show me items",
+      "search for bags","i want a bag","find backpacks"
+    ]
+  },
+
+  {
+    "intent": "product_details",
+    "examples": [
+      "details 1","show details 2","tell me about 1",
+      "product 1 details","show info of 2","details of item 3",
+      "more info 1","give details 2","tell me details",
+      "show full details 1","explain product 2"
+    ]
+  },
+
+  {
+    "intent": "product_price",
+    "examples": [
+      "price 1","what is price of 2","cost of 1",
+      "how much is 2","tell price 1","price of item 3",
+      "show cost 2","what is the cost","price please",
+      "how much does it cost"
+    ]
+  },
+
+  {
+    "intent": "buy_product",
+    "examples": [
+      "buy 1","i want to buy 2","purchase 1",
+      "order product 2","i will take 1","buy this",
+      "i want this item","purchase item","order this",
+      "i want to order","place order"
+    ]
+  },
+
+  {
+    "intent": "provide_quantity",
+    "examples": [
+      "1","2","3","i want 2","give me 3",
+      "quantity 2","make it 4","buy 5 units",
+      "i need 2 pieces","send 3 items"
+    ]
+  },
+
+  {
+    "intent": "compare_products",
+    "examples": [
+      "compare 1 2","compare product 1 and 2",
+      "difference between 1 and 2","which is better 1 or 2",
+      "compare these two","show comparison",
+      "compare item 1 with item 2"
+    ]
+  },
+
+  {
+    "intent": "show_orders",
+    "examples": [
+      "show my orders","my orders","order history",
+      "list my orders","what did i order",
+      "show order list","display my orders",
+      "can you show my orders"
+    ]
+  },
+
+  {
+    "intent": "track_order",
+    "examples": [
+      "track my order","where is my order",
+      "order status","track order 12345",
+      "check order status","where is order",
+      "track my package","order tracking",
+      "status of my order"
+    ]
+  },
+
+  {
+    "intent": "cancel_order",
+    "examples": [
+      "cancel my order","cancel order",
+      "i want to cancel","stop my order",
+      "abort order","cancel this order",
+      "cancel order 12345","please cancel order",
+      "i dont want this order"
+    ]
+  },
+
+  {
+    "intent": "cancel_reason",
+    "examples": [
+      "i changed my mind","ordered by mistake",
+      "not needed anymore","wrong product",
+      "found cheaper","no longer required",
+      "i dont want it","product not needed",
+      "cancel because mistake"
+    ]
+  },
+
+  {
+    "intent": "refund_order",
+    "examples": [
+      "i want refund","refund my order",
+      "return my money","i need my money back",
+      "initiate refund","refund order",
+      "give my money back","money refund please",
+      "i want my refund","refund please"
+    ]
+  },
+
+  {
+    "intent": "reorder",
+    "examples": [
+      "reorder this","order again",
+      "buy again","repeat my order",
+      "reorder order","order same item again",
+      "i want same order","repeat purchase"
+    ]
+  },
+
+  {
+    "intent": "recommend_products",
+    "examples": [
+      "recommend products","suggest me something",
+      "what should i buy","give recommendations",
+      "show recommended items","suggest products",
+      "what do you suggest","recommend me items"
+    ]
+  }
+
+ 
+]
